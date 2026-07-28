@@ -3,1235 +3,1440 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>お仕事タイプ診断｜あなたに向いてる業種、見つけます</title>
-<!-- OGP / SNSシェア用 -->
-<meta property="og:title" content="お仕事タイプ診断｜あなたに向いてる業種、見つけます">
-<meta property="og:description" content="かんたんな質問に答えるだけ。希望条件と接客タイプから、あなたにピッタリの業種をランキングでご提案します。">
+<title>水商売適性タイプ診断 | あなたの光り方が分かる16タイプ</title>
+<link rel="canonical" href="https://mikky8184-oss.github.io/">
+<meta name="description" content="水商売適性タイプ診断（無料）。24問で、あなたに向いた店の系統（キャバクラ・ラウンジ・クラブ・ガールズバー等）と接客スタイルが分かる自己診断。16タイプの“光り方”を今すぐチェック。登録不要・約5分。">
+<meta name="keywords" content="水商売適性タイプ診断,水商売 診断,水商売 適性,夜職 診断,キャバクラ 向いてる,自分に合う店 診断,16タイプ 診断">
+<!-- SNSシェア用OGP。og-image.png(1200×630)はこのHTMLと同じ場所に同梱済み。
+     公開時は https://example.com の部分だけ実際のドメインに置換すればOK（ファイル名 og-image.png はそのまま）。
+     ※SNSのプレビュー画像は絶対URLが必須なので、ローカル(file://)閲覧では画像は表示されません。 -->
 <meta property="og:type" content="website">
-<meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="og-image.png">
+<meta property="og:title" content="水商売適性タイプ診断 | あなたの光り方が分かる16タイプ">
+<meta property="og:description" content="32の質問で、あなたに向いた店の系統と接客スタイルが分かる無料診断。16タイプの“光り方”をチェック。">
+<meta property="og:image" content="https://mikky8184-oss.github.io/og-image.png">
+<meta property="og:url" content="https://mikky8184-oss.github.io/">
+<meta property="og:site_name" content="水商売適性タイプ診断">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="お仕事タイプ診断">
-<meta name="twitter:description" content="あなたに向いてる業種、無料でチェック。">
-<meta name="twitter:image" content="og-image.png">
-<script>
-/* ===== 運営者が設定するリンク・ID（下を差し替えてください） ===== */
-const CONFIG = {
-  lineUrl: "https://line.me/ti/p/kSwRo-8TMz", // ← LINE相談の公式URL
-  recruitUrl: "", // 求人ボタンは非表示
-  safetyUrl: "",                       // ← 相談窓口/安全情報ページ（空なら汎用文のみ表示）
-  gaId: "",                            // ← GA4測定ID（例 "G-XXXXXXXXXX"）。空なら計測しない
-  shareUrl: location.href.split("#")[0] // シェア時のURL（通常このままでOK）
-};
-/* ===== GA4（gaIdを設定したときだけ有効） ===== */
-window.dataLayer = window.dataLayer || [];
-function gtag(){ dataLayer.push(arguments); }
-if (CONFIG.gaId && /^G-/.test(CONFIG.gaId)) {
-  const s=document.createElement("script"); s.async=true;
-  s.src="https://www.googletagmanager.com/gtag/js?id="+CONFIG.gaId;
-  document.head.appendChild(s);
-  gtag("js", new Date());
-  gtag("config", CONFIG.gaId);
+<meta name="twitter:title" content="水商売適性タイプ診断 | 16タイプ">
+<meta name="twitter:description" content="24問であなたの水商売適性タイプを診断。向いてる業態と相性タイプが分かる。">
+<meta name="twitter:image" content="https://mikky8184-oss.github.io/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="theme-color" content="#160a24">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "水商売適性タイプ診断",
+      "url": "https://mikky8184-oss.github.io/",
+      "description": "24問で、あなたに向いた店の系統（キャバクラ・ラウンジ・クラブ・ガールズバー等）と接客スタイルが分かる無料の自己診断。16タイプの“光り方”をチェック。",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ja",
+      "isFamilyFriendly": "false",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "水商売適性タイプ診断とは何ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "24問の質問で、水商売の適性タイプ（全16種）と、あなたに向いた店の系統・接客スタイルが分かる無料の自己診断コンテンツです。" }
+        },
+        {
+          "@type": "Question",
+          "name": "何問あって、どのくらい時間がかかりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "全24問、所要時間は約5分です。登録不要ですぐに診断できます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "どんな業態がわかりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "キャバクラ・ラウンジ・クラブ・ガールズバー・スナックなど、あなたが活躍しやすい店の系統を提案します。" }
+        },
+        {
+          "@type": "Question",
+          "name": "料金はかかりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "完全無料・登録不要でご利用いただけます。" }
+        }
+      ]
+    }
+  ]
 }
-function track(name, params){ try{ if(CONFIG.gaId) gtag("event", name, params||{}); }catch(e){} }
 </script>
 <style>
   :root{
-    --pink:#ff6f9c; --pink-d:#ff4f86; --coral:#ff8a65;
-    --cream:#fff6f9; --card:#ffffff; --ink:#3d2b33; --sub:#8a7079;
-    --line:#ffd9e5; --good:#4caf82; --shadow:0 10px 30px rgba(255,111,156,.18);
+    --bg:#0a0410;
+    --bg2:#160a24;
+    --neon-pink:#ff2ea6;
+    --neon-purple:#a24bff;
+    --neon-cyan:#25e6ff;
+    --neon-gold:#ffd24a;
+    --text:#f4eaff;
+    --muted:#b79fd6;
+    --card:rgba(30,12,52,.72);
   }
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;
-    background:linear-gradient(160deg,#fff0f5 0%,#fff6ef 100%);color:var(--ink);
-    min-height:100vh;line-height:1.7}
-  .wrap{max-width:560px;margin:0 auto;padding:20px 16px 60px}
-  .card{background:var(--card);border-radius:24px;box-shadow:var(--shadow);
-    padding:26px 22px;border:2px solid #fff}
-  h1{font-size:1.5rem;margin:.2em 0;text-align:center;line-height:1.4}
-  h2{font-size:1.15rem;margin:.2em 0 .6em}
-  .lead{color:var(--sub);text-align:center;font-size:.92rem;margin-bottom:6px}
-  .badge{display:inline-block;background:var(--pink);color:#fff;border-radius:999px;
-    padding:4px 14px;font-size:.78rem;font-weight:700;letter-spacing:.03em}
-  .hero-emoji{font-size:3.4rem;text-align:center;margin:4px 0}
-  .btn{display:block;width:100%;border:none;cursor:pointer;font-weight:800;
-    background:linear-gradient(135deg,var(--pink),var(--coral));color:#fff;
-    padding:16px;border-radius:16px;font-size:1.05rem;box-shadow:var(--shadow);
-    transition:transform .08s;margin-top:18px}
-  .btn:active{transform:scale(.98)}
-  .btn.ghost{background:#fff;color:var(--pink-d);border:2px solid var(--line);box-shadow:none}
-  .progress{height:10px;background:#ffe3ec;border-radius:999px;overflow:hidden;margin:0 0 18px}
-  .progress>span{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--coral));
-    width:0;transition:width .3s}
-  .step-label{font-size:.8rem;color:var(--sub);text-align:center;margin-bottom:6px}
-  .q{font-size:1.12rem;font-weight:800;margin:6px 0 16px;line-height:1.5}
-  .q .scene{display:block;font-size:.82rem;color:var(--pink-d);font-weight:700;margin-bottom:6px}
-  .opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;
-    background:#fff;border:2px solid var(--line);border-radius:16px;padding:15px 16px;
-    margin-bottom:11px;cursor:pointer;font-size:.98rem;color:var(--ink);
-    transition:.12s;font-weight:600}
-  .opt:hover{border-color:var(--pink)}
-  .opt.sel{border-color:var(--pink-d);background:#fff0f5;box-shadow:0 4px 14px rgba(255,79,134,.18)}
-  .opt .dot{flex:0 0 22px;height:22px;border-radius:50%;border:2px solid var(--line);
-    display:grid;place-items:center;font-size:.7rem;color:#fff}
-  .opt.sel .dot{background:var(--pink-d);border-color:var(--pink-d)}
-  .opt.sel .dot::after{content:"✓"}
-  .backlink{background:none;border:none;color:var(--pink-d);font-weight:700;
-    font-size:.82rem;cursor:pointer;padding:0 0 10px}
-  .mini{font-size:.78rem;color:var(--sub);text-align:center;margin-top:14px}
-  /* 5段階スケール */
-  .pole{font-size:.95rem;font-weight:700;padding:12px 14px;border-radius:14px;margin:4px 0;line-height:1.5}
-  .pole.pa{background:#fff0f6;border:2px solid var(--line)}
-  .pole.pb{background:#fff5ee;border:2px solid #ffe0c2}
-  .pole b{color:var(--pink-d);margin-right:5px}
-  .pole.pb b{color:var(--coral)}
-  .dots{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:14px 4px 4px}
-  .d{border:none;background:none;cursor:pointer;display:grid;place-items:center;flex:1;padding:6px 0}
-  .d span{display:block;border-radius:50%;border:3px solid;transition:.12s;background:#fff}
-  .d.s2 span{width:42px;height:42px}
-  .d.s1 span{width:33px;height:33px}
-  .d.s0 span{width:25px;height:25px}
-  .d.a span{border-color:var(--pink)}
-  .d.b span{border-color:var(--coral)}
-  .d.n span{border-color:#d3c0c8}
-  .d.sel.a span{background:var(--pink);border-color:var(--pink-d);box-shadow:0 0 0 4px #ffd9e5}
-  .d.sel.b span{background:var(--coral);border-color:#ff6f43;box-shadow:0 0 0 4px #ffe0c2}
-  .d.sel.n span{background:#b7a2ab;border-color:#9c8791;box-shadow:0 0 0 4px #eadfe3}
-  .d:active span{transform:scale(.88)}
-  .dlbl{display:flex;justify-content:space-between;font-size:.66rem;color:var(--sub);
-    padding:0 2px 6px;font-weight:600}
-  .dlbl span{flex:1;text-align:center}
-  /* result */
-  .chara-wrap{display:flex;flex-direction:column;align-items:center;gap:8px;margin:6px 0 4px}
-  .chara-svg{width:186px;height:217px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.12);border:4px solid #fff}
-  .chara-img{width:210px;aspect-ratio:941/1672;object-fit:cover;border-radius:20px;box-shadow:0 10px 28px rgba(0,0,0,.16);border:4px solid #fff;display:block}
-  .ref-sec{margin-top:24px}
-  .ref-lead{font-size:.86rem;color:var(--sub);line-height:1.55;margin:2px 0 10px}
-  .ref-lead b{color:var(--pink-d)}
-  .legend{display:flex;flex-direction:column;gap:8px}
-  .legend-row{display:flex;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .legend-pos{flex:0 0 40px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;color:#fff;background:linear-gradient(160deg,#ff9ec4,#ff6f9c)}
-  .legend-body{flex:1;padding:9px 12px;font-size:.88rem;line-height:1.5}
-  .legend-cap{font-size:.74rem;font-weight:800;color:var(--sub);letter-spacing:.04em;margin-bottom:4px}
-  .lg-pair{display:block}
-  .lg-pair b{display:inline-block;min-width:1.5em;color:var(--pink-d);font-weight:900}
-  .typelist{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px}
-  .typelist>summary{cursor:pointer;list-style:none;padding:14px 14px;font-weight:800;color:var(--ink)}
-  .typelist>summary::-webkit-details-marker{display:none}
-  .typelist>summary::after{content:"▼";float:right;font-size:.78rem;color:var(--sub);transition:transform .2s}
-  .typelist[open]>summary::after{transform:rotate(180deg)}
-  .tl-body{padding:2px 12px 14px}
-  .tg-group{margin-top:12px}
-  .tg-gh{font-weight:900;font-size:.9rem;margin:6px 2px}
-  .typegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
-  .tg-item{display:flex;gap:9px;align-items:center;background:#fff;border:1px solid var(--line);border-left:5px solid #ff8ab0;border-radius:12px;padding:7px}
-  .tg-item.on{background:#fff4f8;box-shadow:0 2px 10px rgba(255,120,150,.2)}
-  .tg-thumb{width:44px;height:62px;object-fit:cover;border-radius:8px;flex:0 0 auto;background:#f4eef1}
-  .tg-emo{display:flex;align-items:center;justify-content:center;font-size:1.6rem}
-  .tg-meta{min-width:0}
-  .tg-code{font-weight:900;font-size:.76rem;letter-spacing:.05em}
-  .tg-name{font-size:.8rem;font-weight:700;line-height:1.25;color:var(--ink)}
-  .tg-you{display:inline-block;margin-left:5px;font-size:.62rem;background:#ff6f9c;color:#fff;padding:1px 6px;border-radius:999px;vertical-align:middle}
-  .group-tag{display:inline-flex;align-items:center;gap:6px;color:#fff;border-radius:999px;
-    padding:4px 14px;font-weight:800;font-size:.86rem;letter-spacing:.02em}
-  .group-tag small{font-weight:700;opacity:.85;font-size:.7rem;letter-spacing:.12em}
-  .group-desc{text-align:center;color:var(--sub);font-size:.86rem;margin:-2px 0 8px;padding:0 6px}
-  .chara-box{border-radius:16px;padding:13px 16px;margin:10px 0 4px;font-size:.95rem;
-    line-height:1.7;font-weight:600}
-  .compat{display:flex;gap:10px;margin-top:4px}
-  .compat .cc{flex:1;border:2px solid var(--line);border-radius:14px;padding:10px 8px;text-align:center;background:#fff}
-  .compat .cc .cc-emo{font-size:1.5rem}
-  .compat .cc .cc-role{font-size:.72rem;color:var(--sub);font-weight:700;margin-bottom:2px}
-  .compat .cc .cc-name{font-weight:800;font-size:.9rem;line-height:1.3}
-  .compat .cc .cc-code{font-size:.68rem;letter-spacing:.2em;color:var(--pink-d);margin-top:2px}
-  .type-code{text-align:center;font-size:.9rem;letter-spacing:.35em;color:var(--pink-d);font-weight:800}
-  .type-name{text-align:center;font-size:1.55rem;font-weight:900;margin:2px 0 2px;line-height:1.35}
-  .type-catch{text-align:center;color:var(--sub);font-size:.95rem;margin-bottom:14px}
-  .axis{margin:12px 0}
-  .axis-row{display:flex;justify-content:space-between;font-size:.78rem;color:var(--sub);margin-bottom:4px}
-  .axis-bar{height:12px;background:#ffe3ec;border-radius:999px;position:relative;overflow:hidden}
-  .axis-bar>span{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,var(--pink),var(--coral))}
-  .sec-title{font-weight:900;margin:22px 0 10px;font-size:1.05rem;display:flex;align-items:center;gap:8px}
-  .sec-title::before{content:"";width:6px;height:20px;background:var(--pink);border-radius:4px}
-  .job{border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:12px;background:#fff}
-  .job.top{border-color:var(--pink-d);background:linear-gradient(180deg,#fff,#fff4f8)}
-  .job-head{display:flex;align-items:center;gap:10px;justify-content:space-between}
-  .job-name{font-weight:900;font-size:1.05rem;display:flex;align-items:center;gap:8px}
-  .rank{font-size:.72rem;background:var(--pink);color:#fff;border-radius:999px;padding:3px 9px;font-weight:800}
-  .rank.g{background:#ffb84d}
-  .match{font-weight:900;color:var(--pink-d);font-size:1.05rem}
-  .job-why{font-size:.86rem;color:var(--sub);margin-top:8px}
-  .tag{display:inline-block;font-size:.72rem;background:#fff0f5;color:var(--pink-d);
-    border-radius:999px;padding:2px 9px;margin:4px 4px 0 0;font-weight:700}
-  .axis-desc{font-size:.78rem;color:var(--pink-d);font-weight:700;margin-top:5px}
-  .pers-real{font-size:.95rem;color:var(--ink);line-height:1.85;font-weight:600;
-    background:linear-gradient(180deg,#fff0f6,#ffe9f1);border:2px solid var(--pink);
-    border-radius:16px;padding:16px 18px;margin:0 0 12px;position:relative}
-  .pers-real::before{content:"“ あなたって、こんな人 ”";display:block;font-size:.72rem;
-    color:var(--pink-d);font-weight:800;margin-bottom:6px;letter-spacing:.02em}
-  .pers-long{font-size:.9rem;color:var(--sub);background:#fff6fa;border:2px solid var(--line);
-    border-radius:16px;padding:14px 16px;margin:0 0 12px}
-  .pbox{border-radius:16px;padding:12px 15px;margin-bottom:11px;border:2px solid var(--line);background:#fff}
-  .pbox.tip{background:#fff8ef;border-color:#ffe0c2}
-  .pbox-h{font-weight:900;font-size:.92rem;margin-bottom:6px}
-  .plist{margin:0;padding-left:0;list-style:none}
-  .plist li{position:relative;padding-left:22px;font-size:.9rem;margin:5px 0;font-weight:600}
-  .plist.good li::before{content:"◎";position:absolute;left:0;color:var(--good);font-weight:900}
-  .plist.warn li::before{content:"！";position:absolute;left:2px;color:#ff9e3d;font-weight:900}
-  .pers-tip{margin:0;font-size:.9rem;font-weight:600}
-  .note{font-size:.78rem;color:var(--sub);background:#fff8fb;border:1px dashed var(--line);
-    border-radius:14px;padding:12px 14px;margin-top:18px}
-  .disc{font-size:.72rem;color:#b39aa3;text-align:center;margin-top:22px;line-height:1.6}
-  .hidden{display:none}
-  .center{text-align:center}
-  /* 年齢確認 */
-  .gate-emoji{font-size:3rem;text-align:center;margin:2px 0}
-  .gate-q{font-size:1.15rem;font-weight:800;text-align:center;margin:10px 0 4px}
-  .gate-row{display:flex;gap:12px;margin-top:16px}
-  .gate-row .btn{margin-top:0}
-  .gate-block{text-align:center;color:var(--sub);font-size:.95rem;line-height:1.9}
-  /* CTA */
-  .cta-wrap{margin-top:20px;border-top:2px dashed var(--line);padding-top:18px}
-  .cta-h{font-weight:900;font-size:1rem;text-align:center;margin-bottom:4px}
-  .cta-sub{font-size:.82rem;color:var(--sub);text-align:center;margin-bottom:12px}
-  .cta-line{background:linear-gradient(135deg,#06c755,#22d36a)}
-  .share-btn{background:#fff;color:var(--pink-d);border:2px solid var(--line);box-shadow:none}
-  .sns-row{display:flex;gap:8px;margin-top:10px}
-  .sns-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
-    padding:13px 6px;border-radius:14px;border:none;cursor:pointer;
-    font-weight:800;font-size:.9rem;color:#fff;line-height:1}
-  .sns-line{background:#06c755}
-  .sns-x{background:#000}
-  .sns-ig{background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
-  .balanced{font-size:.82rem;color:var(--pink-d);font-weight:700;background:#fff0f6;
-    border:2px solid var(--line);border-radius:14px;padding:11px 14px;margin:10px 0 4px}
-  .job-detail{font-size:.8rem;color:var(--ink);background:#fff6fa;border:1px solid var(--line);
-    border-radius:12px;padding:9px 12px;margin-top:8px;line-height:1.7;font-weight:600}
-  /* 折りたたみ */
-  details.pbox{padding:0;overflow:hidden}
-  details.pbox>summary{list-style:none;cursor:pointer;font-weight:900;font-size:.92rem;
-    padding:12px 15px;display:flex;align-items:center;justify-content:space-between}
-  details.pbox>summary::-webkit-details-marker{display:none}
-  details.pbox>summary::after{content:"＋";color:var(--pink-d);font-weight:900;margin-left:8px}
-  details.pbox[open]>summary::after{content:"−"}
-  details.pbox .pbody{padding:0 15px 13px}
-  /* 安全・相談 */
-  .safety{background:#f2fbf6;border:2px solid #bfe8d3;border-radius:16px;
-    padding:14px 16px;margin-top:16px;font-size:.86rem;line-height:1.8}
-  .safety-h{font-weight:900;color:#2f9b6a;margin-bottom:5px}
-  .safety a{color:#2f9b6a;font-weight:800}
-  /* 質問中の励まし */
-  .cheer{font-size:.82rem;font-weight:800;color:var(--pink-d);text-align:center;
-    background:#fff0f6;border-radius:12px;padding:8px 10px;margin:0 0 12px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",-apple-system,sans-serif;
+    background:radial-gradient(1200px 800px at 20% -10%,#3a0f5e 0%,transparent 55%),
+               radial-gradient(1000px 700px at 100% 0%,#12405e 0%,transparent 50%),
+               linear-gradient(160deg,var(--bg),var(--bg2));
+    color:var(--text);
+    min-height:100vh;
+    overflow-x:hidden;
+    position:relative;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(2px 2px at 15% 30%,rgba(255,255,255,.35),transparent),
+      radial-gradient(2px 2px at 70% 20%,rgba(255,210,74,.5),transparent),
+      radial-gradient(1.5px 1.5px at 40% 70%,rgba(37,230,255,.5),transparent),
+      radial-gradient(2px 2px at 85% 60%,rgba(255,46,166,.45),transparent),
+      radial-gradient(1.5px 1.5px at 25% 85%,rgba(255,255,255,.3),transparent);
+    animation:twinkle 4s ease-in-out infinite alternate;
+  }
+  @keyframes twinkle{from{opacity:.5}to{opacity:1}}
+  .wrap{position:relative;z-index:1;max-width:680px;margin:0 auto;padding:28px 20px 60px}
+  .screen{display:none;animation:fade .5s ease}
+  .screen.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+  /* ---------- Intro ---------- */
+  .badge{
+    display:inline-block;font-size:12px;letter-spacing:.25em;color:var(--neon-cyan);
+    border:1px solid rgba(37,230,255,.5);border-radius:999px;padding:6px 16px;margin-bottom:22px;
+    text-shadow:0 0 8px rgba(37,230,255,.7);
+  }
+  h1{
+    font-size:38px;line-height:1.25;font-weight:800;margin-bottom:16px;
+    background:linear-gradient(90deg,#ff2ea6,#a24bff 45%,#25e6ff);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 0 18px rgba(162,75,255,.45));
+  }
+  .lead{color:var(--muted);font-size:16px;line-height:1.9;margin-bottom:8px}
+  .neon-line{height:2px;width:100%;margin:26px 0;border-radius:2px;
+    background:linear-gradient(90deg,transparent,var(--neon-pink),var(--neon-purple),var(--neon-cyan),transparent);
+    box-shadow:0 0 16px rgba(255,46,166,.6)}
+  .feature{display:flex;gap:14px;margin:16px 0;align-items:flex-start}
+  .feature .ic{font-size:22px;filter:drop-shadow(0 0 8px rgba(255,210,74,.6))}
+  .feature b{color:var(--neon-gold)}
+  .feature p{color:var(--muted);font-size:14px;line-height:1.7}
+  .btn{
+    display:block;width:100%;border:none;cursor:pointer;font-family:inherit;
+    font-size:18px;font-weight:800;letter-spacing:.05em;color:#fff;
+    padding:18px;border-radius:16px;margin-top:30px;
+    background:linear-gradient(90deg,var(--neon-pink),var(--neon-purple));
+    box-shadow:0 0 24px rgba(255,46,166,.55),inset 0 0 12px rgba(255,255,255,.15);
+    transition:transform .15s,box-shadow .15s;
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 0 36px rgba(255,46,166,.8)}
+  .btn:active{transform:translateY(0)}
+  .btn.ghost{background:transparent;border:1px solid rgba(183,159,214,.5);box-shadow:none;color:var(--muted);font-size:15px}
+  .btn:disabled{opacity:.4;cursor:not-allowed;filter:grayscale(.3);box-shadow:none}
+  .xbtn{background:#000;box-shadow:0 0 18px rgba(255,255,255,.18),inset 0 0 0 1px rgba(255,255,255,.28)}
+  .xbtn:hover{box-shadow:0 0 28px rgba(255,255,255,.32)}
+  .igbtn{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
+    box-shadow:0 0 22px rgba(214,41,118,.55)}
+  .igbtn:hover{box-shadow:0 0 32px rgba(214,41,118,.8)}
+  .linebtn{background:#06c755;box-shadow:0 0 18px rgba(6,199,85,.45),inset 0 0 0 1px rgba(255,255,255,.25);color:#fff}
+  .linebtn:hover{box-shadow:0 0 30px rgba(6,199,85,.7)}
+  .pfield{margin:24px 0}
+  .plabel{display:block;font-size:13px;letter-spacing:.15em;color:var(--neon-cyan);margin-bottom:12px}
+  .pchips{display:flex;flex-wrap:wrap;gap:10px}
+  .pchip{font-family:inherit;cursor:pointer;font-size:15px;color:var(--text);
+    background:var(--card);border:1px solid rgba(162,75,255,.4);border-radius:12px;
+    padding:12px 18px;transition:all .16s}
+  .pchip:hover{border-color:var(--neon-pink)}
+  .pchip.on{border-color:var(--neon-pink);background:rgba(255,46,166,.18);
+    box-shadow:0 0 16px rgba(255,46,166,.45);color:#fff;font-weight:700}
+  .note{text-align:center;color:var(--muted);font-size:12px;margin-top:14px;opacity:.75}
+
+  /* ---------- Quiz ---------- */
+  .qtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+  .qcount{font-size:13px;color:var(--muted);letter-spacing:.1em}
+  .qcount b{color:var(--neon-cyan);font-size:20px}
+  .bar{height:8px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden;margin-bottom:30px}
+  .bar>i{display:block;height:100%;width:0;border-radius:999px;
+    background:linear-gradient(90deg,var(--neon-pink),var(--neon-cyan));
+    box-shadow:0 0 12px rgba(37,230,255,.7);transition:width .4s ease}
+  .qtext{font-size:23px;font-weight:800;line-height:1.5;margin-bottom:28px;min-height:70px}
+  .qtext .em{color:var(--neon-gold)}
+  .opt{
+    display:flex;align-items:center;gap:14px;width:100%;text-align:left;cursor:pointer;
+    font-family:inherit;font-size:16px;color:var(--text);line-height:1.5;
+    background:var(--card);border:1px solid rgba(162,75,255,.35);
+    border-radius:14px;padding:18px 18px;margin-bottom:14px;
+    transition:all .18s;backdrop-filter:blur(4px);
+  }
+  .opt:hover{border-color:var(--neon-pink);box-shadow:0 0 20px rgba(255,46,166,.4);transform:translateX(4px)}
+  .opt .dot{flex:0 0 26px;height:26px;border-radius:50%;border:2px solid var(--neon-purple);
+    display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--neon-cyan)}
+  .opt.likert{padding:15px 18px}
+  .opt.selected{border-color:var(--neon-pink);box-shadow:0 0 20px rgba(255,46,166,.55)}
+  .opt.selected .dot{background:var(--neon-pink);color:#fff;border-color:var(--neon-pink)}
+  .backlink{margin-top:8px;text-align:center;color:var(--muted);font-size:13px;cursor:pointer;background:none;border:none;font-family:inherit}
+  .backlink:hover{color:var(--neon-pink)}
+
+  /* ---------- Result ---------- */
+  .rcard{background:var(--card);border:1px solid rgba(162,75,255,.4);border-radius:22px;
+    padding:30px 24px;backdrop-filter:blur(6px);box-shadow:0 0 40px rgba(80,20,120,.5)}
+  .rtype{font-size:13px;letter-spacing:.35em;color:var(--neon-cyan);text-align:center;margin-bottom:8px}
+  .rpersona{text-align:center;margin-bottom:12px}
+  .rpersona span{display:inline-block;font-size:15px;font-weight:700;color:#fff;
+    background:rgba(255,46,166,.16);border:1px solid rgba(255,46,166,.5);border-radius:999px;
+    padding:7px 18px;letter-spacing:.03em;box-shadow:0 0 14px rgba(255,46,166,.35)}
+  .rname{font-size:32px;font-weight:800;text-align:center;line-height:1.3;margin-bottom:6px;
+    background:linear-gradient(90deg,var(--neon-gold),var(--neon-pink));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 0 14px rgba(255,46,166,.5))}
+  .rcatch{text-align:center;color:var(--muted);font-size:15px;font-style:italic;margin-bottom:20px}
+  .remoji{font-size:64px;text-align:center;margin:6px 0 18px;filter:drop-shadow(0 0 18px rgba(255,210,74,.6))}
+  .ravatar{width:190px;height:190px;margin:10px auto 16px;filter:drop-shadow(0 0 22px rgba(162,75,255,.5))}
+  .ravatar svg,.ravatar img{display:block;width:100%;height:100%}
+  .genderToggle{display:flex;gap:8px;justify-content:center;margin:2px 0 16px}
+  .gtbtn{flex:0 0 auto;padding:9px 20px;border-radius:999px;border:1px solid rgba(183,159,214,.45);background:rgba(255,255,255,.04);color:var(--muted);font-size:14px;font-weight:700;cursor:pointer;transition:.2s}
+  .gtbtn.on{background:linear-gradient(135deg,var(--neon-pink),var(--neon-purple));border-color:transparent;color:#fff;box-shadow:0 4px 16px rgba(162,75,255,.4)}
+  .gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:6px 0 22px}
+  .gcard{background:linear-gradient(160deg,rgba(162,75,255,.12),rgba(37,230,255,.06));border:1px solid rgba(162,75,255,.35);border-radius:16px;padding:12px 8px 14px;text-align:center;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s}
+  .gcard:hover{transform:translateY(-3px);border-color:var(--neon-pink);box-shadow:0 6px 22px rgba(255,46,166,.28)}
+  .gcard .gav{width:96px;height:96px;margin:0 auto 8px;filter:drop-shadow(0 0 12px rgba(162,75,255,.45))}
+  .gcard .gav svg,.gcard .gav img{display:block;width:100%;height:100%}
+
+  /* ---------- 早見表（タイプコードの読み方） ---------- */
+  .keycard{background:var(--card);border:1px solid rgba(162,75,255,.4);border-radius:18px;
+    padding:20px 16px;backdrop-filter:blur(6px);box-shadow:0 0 30px rgba(80,20,120,.4);margin-bottom:24px}
+  .keyhint{color:var(--muted);font-size:13.5px;line-height:1.8;margin-bottom:14px;text-align:center}
+  .keyhint b{color:var(--neon-gold)}
+  .keycode{display:flex;justify-content:center;gap:8px;margin:2px 0 6px}
+  .keycode span{width:40px;height:46px;display:flex;align-items:center;justify-content:center;
+    font-size:23px;font-weight:800;color:#fff;border-radius:10px;
+    background:rgba(255,46,166,.14);border:1px solid rgba(255,46,166,.55);
+    box-shadow:0 0 12px rgba(255,46,166,.35)}
+  .keynums{display:flex;justify-content:center;gap:8px;margin-bottom:16px}
+  .keynums span{width:40px;text-align:center;font-size:11px;color:var(--neon-cyan);letter-spacing:.05em}
+  .axrow2{border-top:1px solid rgba(162,75,255,.22);padding:13px 0}
+  .axlabel{font-size:11px;letter-spacing:.18em;color:var(--neon-cyan);margin-bottom:9px}
+  .axlabel b{color:var(--neon-gold);font-size:13px;letter-spacing:normal}
+  .poles{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .pole{background:rgba(255,255,255,.04);border:1px solid rgba(162,75,255,.3);border-radius:11px;padding:9px 11px}
+  .pole .pl{font-size:19px;font-weight:800;color:var(--neon-gold);margin-right:6px;
+    text-shadow:0 0 10px rgba(255,210,74,.5)}
+  .pole .pn{font-size:14.5px;font-weight:700;color:#fff}
+  .pole .pd{display:block;font-size:11.5px;color:var(--muted);line-height:1.55;margin-top:4px}
+  .gcard .gcode{font:700 12px/1 monospace;letter-spacing:1px;color:var(--neon-cyan)}
+  .gcard .gname{font-size:13px;font-weight:700;color:var(--text);margin:4px 0 2px}
+  .gcard .gpersona{font-size:11px;color:var(--muted);line-height:1.4}
+  @media(min-width:520px){.gallery-grid{grid-template-columns:repeat(4,1fr)}}
+  .rdesc{font-size:15px;line-height:2;color:var(--text);margin-bottom:22px}
+  .rtruth{position:relative;background:linear-gradient(135deg,rgba(255,46,166,.14),rgba(162,75,255,.14));
+    border:1px solid rgba(255,46,166,.45);border-radius:16px;padding:20px 20px 18px;margin-bottom:22px;
+    box-shadow:0 0 26px rgba(255,46,166,.22)}
+  .rtruthlabel{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#0a0410;
+    background:linear-gradient(90deg,var(--neon-gold),var(--neon-pink));border-radius:999px;
+    padding:5px 14px;margin-bottom:12px}
+  .rtruth p{font-size:15px;line-height:2;color:#fff}
+  .whynote{font-size:13px;color:var(--muted);line-height:1.9;margin-top:12px}
+  .axrow{margin-bottom:15px}
+  .axhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+  .axhead span{font-size:13px;color:var(--muted)}
+  .axhead b{font-size:14px;color:var(--neon-gold)}
+  .axhead em{font-size:11px;color:var(--neon-cyan);font-style:normal;margin-left:6px}
+  .axbar{height:10px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden}
+  .axbar>i{display:block;height:100%;border-radius:999px;
+    background:linear-gradient(90deg,var(--neon-pink),var(--neon-cyan));
+    box-shadow:0 0 10px rgba(37,230,255,.5);transition:width .6s ease}
+  .axpoles{display:flex;justify-content:space-between;margin-top:4px}
+  .axpoles small{font-size:11px;color:var(--muted);opacity:.75}
+  .advice{font-size:14px;line-height:1.9;border-radius:12px;padding:12px 14px;padding-left:38px;position:relative}
+  .advice::before{position:absolute;left:14px;top:12px;font-size:15px}
+  .advice.grow{background:rgba(37,230,255,.08);border:1px solid rgba(37,230,255,.3);color:var(--text)}
+  .advice.grow::before{content:"↑";color:var(--neon-cyan);font-weight:800}
+  .advice.ng{background:rgba(255,130,70,.09);border:1px solid rgba(255,150,80,.35);color:var(--text)}
+  .advice.ng::before{content:"!";color:#ffb45a;font-weight:800}
+  .sharedcta{background:rgba(162,75,255,.16);border:1px solid rgba(162,75,255,.5);border-radius:12px;
+    padding:12px 14px;margin-bottom:18px;font-size:13px;color:var(--text);text-align:center;line-height:1.7}
+  .sharedcta button{margin-top:8px;display:inline-block;cursor:pointer;font-family:inherit;
+    background:linear-gradient(90deg,var(--neon-pink),var(--neon-purple));color:#fff;border:none;
+    border-radius:999px;padding:8px 18px;font-size:13px;font-weight:700}
+  .opt:focus-visible,.pchip:focus-visible,.btn:focus-visible,.backlink:focus-visible,.sharedcta button:focus-visible{
+    outline:2px solid var(--neon-cyan);outline-offset:2px}
+  .rsec{margin-bottom:20px}
+  .rsec h3{font-size:14px;letter-spacing:.1em;color:var(--neon-gold);margin-bottom:10px;
+    display:flex;align-items:center;gap:8px}
+  .rsec h3::before{content:"";width:20px;height:2px;background:var(--neon-gold);box-shadow:0 0 8px var(--neon-gold)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:13px;padding:7px 14px;border-radius:999px;background:rgba(162,75,255,.18);
+    border:1px solid rgba(162,75,255,.5);color:var(--text)}
+  .rlist{list-style:none}
+  .rlist li{font-size:14px;line-height:1.8;color:var(--text);padding-left:22px;position:relative;margin-bottom:6px}
+  .rlist li::before{content:"◆";position:absolute;left:0;color:var(--neon-cyan);font-size:11px;top:3px}
+  .match{display:flex;gap:12px;align-items:center;background:rgba(37,230,255,.08);
+    border:1px solid rgba(37,230,255,.3);border-radius:14px;padding:14px 16px}
+  .match .mi{font-size:32px}
+  .match b{color:var(--neon-cyan)}
+  .match p{font-size:13px;color:var(--muted);line-height:1.6;margin-top:2px}
+  .match.clash{background:rgba(255,130,70,.09);border-color:rgba(255,150,80,.4)}
+  .match.clash b{color:#ffb45a}
+  .clashnote{font-size:12px;color:var(--muted);line-height:1.7;margin-top:10px}
+  .rmeta{display:flex;gap:10px;margin:20px 0 8px}
+  .rmeta .box{flex:1;text-align:center;background:rgba(255,255,255,.04);border-radius:12px;padding:12px 8px}
+  .rmeta .box small{display:block;color:var(--muted);font-size:11px;margin-bottom:4px;letter-spacing:.1em}
+  .rmeta .box span{font-size:15px;font-weight:800;color:var(--neon-gold)}
+  .biasnote{margin:4px 0 0;padding:12px 14px;border-radius:12px;font-size:13px;line-height:1.7;color:#ffe0a3;background:rgba(255,160,60,.12);border:1px solid rgba(255,160,60,.35)}
+  .share{display:flex;gap:10px;margin-top:8px}
+  .share .btn{margin-top:0;font-size:15px;padding:14px}
+  .toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);
+    background:rgba(162,75,255,.95);color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;
+    opacity:0;transition:all .3s;z-index:20;box-shadow:0 0 24px rgba(162,75,255,.7)}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .ctabox{margin-top:22px;padding:20px;border-radius:16px;background:linear-gradient(135deg,rgba(255,46,166,.14),rgba(162,75,255,.14));border:1px solid rgba(255,46,166,.4);box-shadow:0 0 24px rgba(162,75,255,.2)}
+  .ctabox h3{margin:0 0 8px;font-size:17px;color:var(--neon-gold)}
+  .ctabox p{margin:0 0 14px;font-size:14px;line-height:1.8;color:var(--fg)}
+  .cta-link{display:flex;align-items:center;justify-content:center;text-decoration:none}
+  .footer{text-align:center;color:var(--muted);font-size:11px;margin-top:28px;opacity:.6;line-height:1.7}
+  @media(max-width:480px){
+    h1{font-size:30px}.qtext{font-size:20px}.rname{font-size:26px}.remoji{font-size:52px}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <!-- ===== INTRO ===== -->
-  <section id="intro" class="card">
-    <div class="center"><span class="badge">お仕事タイプ診断</span></div>
-    <div class="hero-emoji">💖</div>
-    <h1>あなたに向いてる<br>お仕事、見つけます</h1>
-    <p class="lead">かんたんな質問に答えるだけ。<br>希望条件と接客タイプから、あなたにピッタリの業種をランキングでご提案します。</p>
-    <div class="note" style="margin-top:16px">
-      ✔ 全部で約3分／スマホでサクッと<br>
-      ✔ 実際の接客シーンをもとにした質問<br>
-      ✔ 結果はあなただけに表示。保存も送信もしません
+  <section id="intro" class="screen active">
+    <span class="badge">NIGHT WORK APTITUDE</span>
+    <h1>水商売適性<br>タイプ診断</h1>
+    <p class="lead">32の質問で分かる、あなたの<b style="color:var(--neon-gold)">“光り方”</b>。<br>16タイプの中から、あなたに向いた店の系統とスタイルを診断します。</p>
+    <div class="neon-line"></div>
+    <div class="feature"><span class="ic">💎</span><p><b>強みが分かる</b><br>あなたが自然と輝ける接客スタイルと武器を言語化します。</p></div>
+    <div class="feature"><span class="ic">🥂</span><p><b>向いてる業態が分かる</b><br>キャバ・ラウンジ・ガールズバー・ホストなど、活躍しやすい場所を提案。</p></div>
+    <div class="feature"><span class="ic">💘</span><p><b>相性タイプも分かる</b><br>一緒に働くと伸びる、相性の良いタイプも表示します。</p></div>
+    <button class="btn" onclick="goProfile()">診断をはじめる ▶</button>
+    <button class="backlink" onclick="openGallery()">全16タイプを見る 🔮</button>
+    <p class="note">所要時間 約5分 / 全24問 / 登録不要</p>
+  </section>
+
+  <!-- ===== PROFILE ===== -->
+  <section id="profile" class="screen">
+    <span class="badge">YOUR PROFILE</span>
+    <h1 style="font-size:30px">まずは、あなたのこと</h1>
+    <p class="lead">あなたのことを教えてもらうほど、<b style="color:var(--neon-gold)">あなたに合う店の系統と稼ぎ方</b>まで踏み込んで診断できます。</p>
+    <div class="neon-line"></div>
+    <div class="pfield">
+      <span class="plabel">性別</span>
+      <div class="pchips" id="genderChips">
+        <button class="pchip" data-g="F">女性</button>
+        <button class="pchip" data-g="M">男性</button>
+        <button class="pchip" data-g="N">その他 / 回答しない</button>
+      </div>
     </div>
-    <button class="btn" onclick="app.start()">診断をはじめる →</button>
-    <p class="disc">※ 18歳以上（高校生を除く）の方が対象です。<br>本診断は職業選びの参考情報です。応募や契約を保証するものではありません。</p>
+    <div class="pfield">
+      <span class="plabel">年齢</span>
+      <div class="pchips" id="ageChips">
+        <button class="pchip" data-a="18-19">18〜19</button>
+        <button class="pchip" data-a="20-24">20〜24</button>
+        <button class="pchip" data-a="25-29">25〜29</button>
+        <button class="pchip" data-a="30-39">30〜39</button>
+        <button class="pchip" data-a="40+">40〜</button>
+      </div>
+    </div>
+    <div class="pfield">
+      <span class="plabel">水商売の経験年数</span>
+      <div class="pchips" id="expChips">
+        <button class="pchip" data-exp="none">未経験・これから</button>
+        <button class="pchip" data-exp="u1">1年未満</button>
+        <button class="pchip" data-exp="1-3">1〜3年</button>
+        <button class="pchip" data-exp="3+">3年以上</button>
+      </div>
+    </div>
+    <div class="pfield">
+      <span class="plabel">お酒の強さ</span>
+      <div class="pchips" id="drinkChips">
+        <button class="pchip" data-drink="none">飲めない</button>
+        <button class="pchip" data-drink="light">少しだけ</button>
+        <button class="pchip" data-drink="mid">そこそこ</button>
+        <button class="pchip" data-drink="strong">強い</button>
+      </div>
+    </div>
+    <div class="pfield">
+      <span class="plabel">希望の働き方</span>
+      <div class="pchips" id="workChips">
+        <button class="pchip" data-work="short">短期・単発でゆるく</button>
+        <button class="pchip" data-work="week12">週1〜2日</button>
+        <button class="pchip" data-work="week34">週3〜4日</button>
+        <button class="pchip" data-work="long">がっつり本業で</button>
+      </div>
+    </div>
+    <div class="pfield">
+      <span class="plabel">月に稼ぎたい金額</span>
+      <div class="pchips" id="goalChips">
+        <button class="pchip" data-goal="10">〜10万円</button>
+        <button class="pchip" data-goal="30">〜30万円</button>
+        <button class="pchip" data-goal="50">〜50万円</button>
+        <button class="pchip" data-goal="100">〜100万円</button>
+        <button class="pchip" data-goal="100+">100万円以上</button>
+      </div>
+    </div>
+    <button class="btn" id="toQuizBtn" onclick="startQuiz()" disabled>診断スタート ▶</button>
+    <button class="backlink" onclick="switchScreen('intro')">← もどる</button>
+    <p class="note">※本診断は18歳以上（高校生を除く）を対象としたエンタメコンテンツです。</p>
   </section>
 
   <!-- ===== QUIZ ===== -->
-  <section id="quiz" class="card hidden">
-    <button class="backlink" id="backBtn" onclick="app.back()">← 前の質問にもどる</button>
-    <div class="step-label" id="stepLabel"></div>
-    <div class="progress"><span id="bar"></span></div>
-    <div id="qbody"></div>
-    <p class="mini" id="hint"></p>
+  <section id="quiz" class="screen">
+    <div class="qtop">
+      <span class="qcount">Q<b id="qnum">1</b> <span style="opacity:.5">/ 32</span></span>
+      <span class="qcount" id="qaxis">接客スタイル</span>
+    </div>
+    <div class="bar"><i id="progress"></i></div>
+    <div class="qtext" id="qtext"></div>
+    <div id="opts"></div>
+    <button class="backlink" id="backBtn" onclick="back()">← 前の質問にもどる</button>
   </section>
 
   <!-- ===== RESULT ===== -->
-  <section id="result" class="card hidden"></section>
+  <section id="result" class="screen">
+    <div class="rcard">
+      <div class="sharedcta" id="sharedcta" style="display:none">
+        シェアされた診断結果を見ています。<button onclick="restart()">あなたも診断する ▶</button>
+      </div>
+      <div class="rtype" id="rtype"></div>
+      <div class="ravatar" id="ravatar"></div>
+      <div class="rpersona" id="rpersona"></div>
+      <div class="rname" id="rname"></div>
+      <div class="rcatch" id="rcatch"></div>
+      <p class="rdesc" id="rdesc"></p>
+
+      <div class="rtruth"><div class="rtruthlabel">ここ、当たってませんか？</div><p id="rtruth"></p></div>
+
+      <div class="rmeta" id="rmeta"></div>
+
+      <p class="biasnote" id="rbiasnote" style="display:none"></p>
+
+      <div class="rsec" id="rscoresec">
+        <h3>あなたの傾向スコア</h3>
+        <div id="rscore"></div>
+      </div>
+      <div class="rsec">
+        <h3>あなたの武器</h3>
+        <ul class="rlist" id="rstrength"></ul>
+      </div>
+      <div class="rsec">
+        <h3>気をつけたいこと</h3>
+        <ul class="rlist" id="rcaution"></ul>
+      </div>
+      <div class="rsec">
+        <h3>恋愛・人との距離感</h3>
+        <p class="rdesc" id="rlove" style="margin-bottom:0"></p>
+      </div>
+      <div class="rsec">
+        <h3>プライベートの素顔</h3>
+        <p class="rdesc" id="rprivate" style="margin-bottom:0"></p>
+      </div>
+      <div class="rsec">
+        <h3>ストレス・メンタルの傾向</h3>
+        <p class="rdesc" id="rmental" style="margin-bottom:0"></p>
+      </div>
+      <div class="rsec">
+        <h3>あなたの“あるある”・口ぐせ</h3>
+        <ul class="rlist" id="raruaru"></ul>
+      </div>
+      <div class="rsec">
+        <h3>相性の良いタイプ（両想い）</h3>
+        <div class="match" id="rmatch"></div>
+        <p class="whynote" id="rmatchwhy"></p>
+      </div>
+      <div class="rsec">
+        <h3>ちょっと注意なタイプ</h3>
+        <div class="match clash" id="rclash"></div>
+        <p class="clashnote" id="rclashwhy"></p>
+      </div>
+      <div class="rsec" id="rpersonalizesec">
+        <h3>あなた専用のアドバイス</h3>
+        <ul class="rlist" id="rpersonalize"></ul>
+      </div>
+      <div class="rsec">
+        <h3>今日から伸ばす一手</h3>
+        <p class="advice grow" id="rgrow"></p>
+        <h3 style="margin-top:14px">やりがちなNG</h3>
+        <p class="advice ng" id="rng"></p>
+      </div>
+
+      <div style="text-align:center;color:var(--muted);font-size:12px;letter-spacing:.08em;margin:30px 0 4px;opacity:.8">− − − ここからお仕事・働き方のヒント − − −</div>
+
+      <div class="rsec">
+        <h3 id="rshopstitle">向いてる業態</h3>
+        <div class="chips" id="rshops"></div>
+      </div>
+      <div class="rsec">
+        <h3>面接で気をつけること</h3>
+        <ul class="rlist" id="rinterview"></ul>
+        <h3 style="margin-top:14px">体入で気をつけること</h3>
+        <ul class="rlist" id="rtrial"></ul>
+        <h3 style="margin-top:14px">あなたのタイプならではの注意</h3>
+        <ul class="rlist" id="rtaikentype"></ul>
+      </div>
+      <div class="rsec">
+        <h3>年齢×タイプのワンポイント</h3>
+        <p class="rdesc" id="ragenote" style="margin-bottom:0"></p>
+      </div>
+    </div>
+    <div class="share">
+      <button class="btn linebtn" onclick="shareLine()">LINE で送る</button>
+      <button class="btn xbtn" onclick="shareX()">𝕏 でポスト</button>
+      <button class="btn igbtn" onclick="shareIG()">Instagram でシェア</button>
+    </div>
+    <div class="share">
+      <button class="btn igbtn" onclick="saveImage('story')">ストーリー画像を写真に保存 📲</button>
+      <button class="btn" onclick="saveImage('square')">正方形画像を写真に保存 📸</button>
+    </div>
+    <div class="share">
+      <button class="btn" onclick="copyResult()">結果をコピー 📋</button>
+      <button class="btn ghost" onclick="restart()">もう一度診断する</button>
+    </div>
+    <div class="share">
+      <button class="btn ghost" onclick="openGallery()">全16タイプ図鑑を見る 🔮</button>
+    </div>
+    <div class="ctabox">
+      <h3>この結果を活かすなら</h3>
+      <p>気になる業態が見つかったら、<b>体入・無料相談</b>で“お店の空気”を実際に確かめるのが失敗しないコツ。まずは1つ試してみるところから。</p>
+      <div class="share">
+        <button class="btn igbtn" onclick="saveImage('square')">結果画像を写真に保存 📸</button>
+        <a class="btn cta-link" id="ctaLink" href="#" target="_blank" rel="noopener" style="display:none">相談・お店を探す ▶</a>
+      </div>
+    </div>
+    <p class="footer">※本診断はエンタメ目的の自己分析コンテンツです。<br>結果は特定の職業や働き方を強制・推奨するものではありません。</p>
+  </section>
+
+  <!-- ===== GALLERY（16タイプ一覧） ===== -->
+  <section id="gallery" class="screen">
+    <span class="badge">16 TYPES</span>
+    <h1 style="font-size:30px">全16タイプ図鑑</h1>
+    <p class="lead">水商売適性診断に登場する<b style="color:var(--neon-gold)">16の“光り方”</b>。<br>気になるタイプをタップすると、詳しい解説が見られます。</p>
+    <div class="neon-line"></div>
+
+    <div class="keycard">
+      <div class="keyhint">タイプコードの<b>4文字</b>は、4つの軸の組み合わせ。<br>各軸で2タイプのどちらか＝2×2×2×2で<b>16タイプ</b>になります。</div>
+      <div class="keycode"><span>E</span><span>P</span><span>A</span><span>K</span></div>
+      <div class="keynums"><span>①</span><span>②</span><span>③</span><span>④</span></div>
+
+      <div class="axrow2">
+        <div class="axlabel">① 接客スタイル <b>E / I</b></div>
+        <div class="poles">
+          <div class="pole"><span class="pl">E</span><span class="pn">外交型</span><span class="pd">場を回す・盛り上げ役</span></div>
+          <div class="pole"><span class="pl">I</span><span class="pn">密着型</span><span class="pd">1対1でじっくり深める</span></div>
+        </div>
+      </div>
+
+      <div class="axrow2">
+        <div class="axlabel">② モチベーション <b>P / C</b></div>
+        <div class="poles">
+          <div class="pole"><span class="pl">P</span><span class="pn">情熱型</span><span class="pd">感情で動く</span></div>
+          <div class="pole"><span class="pl">C</span><span class="pn">冷静型</span><span class="pd">計算で動く</span></div>
+        </div>
+      </div>
+
+      <div class="axrow2">
+        <div class="axlabel">③ 営業スタイル <b>A / R</b></div>
+        <div class="poles">
+          <div class="pole"><span class="pl">A</span><span class="pn">攻め型</span><span class="pd">自分から攻める営業</span></div>
+          <div class="pole"><span class="pl">R</span><span class="pn">受け型</span><span class="pd">聞き役タイプの営業</span></div>
+        </div>
+      </div>
+
+      <div class="axrow2">
+        <div class="axlabel">④ 働き方 <b>K / F</b></div>
+        <div class="poles">
+          <div class="pole"><span class="pl">K</span><span class="pn">計画型</span><span class="pd">目標を管理して積み上げる</span></div>
+          <div class="pole"><span class="pl">F</span><span class="pn">自由型</span><span class="pd">マイペースに動く</span></div>
+        </div>
+      </div>
+
+      <div class="keyhint" style="margin:16px 0 0;font-size:12.5px">例）<b>EPAK</b>＝外交×情熱×攻め×計画＝高級クラブの女王型 👑</div>
+    </div>
+
+    <div class="genderToggle">
+      <button id="galFemaleBtn" class="gtbtn on" onclick="setGalleryGender('F')">👠 女性タイプ</button>
+      <button id="galMaleBtn" class="gtbtn" onclick="setGalleryGender('M')">🕴 男性タイプ</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <button class="btn" id="galBackResult" onclick="backToResult()" style="display:none">← 自分の診断結果にもどる</button>
+    <button class="btn" onclick="goProfile()">自分のタイプを診断する ▶</button>
+    <button class="backlink" onclick="switchScreen('intro')">← トップにもどる</button>
+  </section>
 
 </div>
+<div class="toast" id="toast">結果をコピーしました！</div>
 
 <script>
-/* ============================================================
-   データ定義
-   ============================================================ */
+/* ===== 4軸 =====
+   E 外交型 / I 密着型      … 場を回すか、1対1で深めるか
+   P 情熱型 / C 冷静型      … 感情で動くか、計算で動くか
+   A 攻め型 / R 受け型      … 攻めの営業か、聞き役の営業か
+   K 計画型 / F 自由型      … 目標管理型か、マイペース型か
+*/
+const AXES={
+  EI:{plus:"E",minus:"I",label:"接客スタイル"},
+  PC:{plus:"P",minus:"C",label:"モチベーション"},
+  AR:{plus:"A",minus:"R",label:"営業スタイル"},
+  KF:{plus:"K",minus:"F",label:"働き方"}
+};
+// 5段階リッカート（当てはまる度合い）
+const LIKERT=[
+  {t:"すごく当てはまる",v:2},
+  {t:"やや当てはまる",v:1},
+  {t:"どちらとも言えない",v:0},
+  {t:"あまり当てはまらない",v:-1},
+  {t:"全く当てはまらない",v:-2}
+];
+const SCALE_ICON=["◎","○","△","▽","✕"];
 
-// --- 事前絞り込み設問 ---
-const PRE = [
-  { key:"age", q:"あなたの年齢は？", scene:"まずは基本から",
-    opts:[
-      {t:"18〜20歳", v:"a1"},{t:"21〜25歳", v:"a2"},
-      {t:"26〜30歳", v:"a3"},{t:"31〜35歳", v:"a4"},{t:"36歳以上", v:"a5"}
-    ]},
-  { key:"income", q:"目標にしたい月収は？", scene:"どのくらい稼ぎたい？",
-    opts:[
-      {t:"〜30万円（無理なく）", v:"low"},
-      {t:"30〜60万円（しっかり）", v:"mid"},
-      {t:"60〜100万円（がっつり）", v:"high"},
-      {t:"100万円〜（トップを狙う）", v:"vhigh"}
-    ]},
-  { key:"contact", q:"身体的な接客は、どこまでOK？", scene:"無理はしないのが一番",
-    opts:[
-      {t:"フルサービスまでOK", v:"full"},
-      {t:"ソフトな接触・密着まで", v:"soft"},
-      {t:"直接の接触はナシがいい", v:"none"}
-    ]},
-  { key:"faceout", q:"ネットやSNSでの顔出しは？", scene:"配信・撮影系の可否に関わります",
-    opts:[
-      {t:"顔出しOK・むしろ得意", v:"ok"},
-      {t:"できれば顔は出したくない", v:"ng"}
-    ]},
-  { key:"overseas", q:"語学や海外・出稼ぎへの意欲は？", scene:"選択肢がぐっと広がります",
-    opts:[
-      {t:"あり（英語や海外に興味）", v:"yes"},
-      {t:"今はなし・地元中心で", v:"no"}
-    ]},
-  { key:"mobility", q:"働くスタイルの希望は？", scene:"通い方のイメージ",
-    opts:[
-      {t:"地元のお店に通勤中心", v:"local"},
-      {t:"出稼ぎ・短期スポットもOK", v:"spot"}
-    ]}
+// 各設問は axis(軸) と lean(どちらの極に寄る文か) を持つ。全24問（各軸6問・左右均等）。現場の具体シーンで判定。
+const QUESTIONS=[
+  // 接客スタイル EI（E:外交/場を回す, I:密着/1対1）
+  {axis:"EI", lean:"E", q:"卓が急に静まった瞬間、すかさず話題を振って空気を温めにいく"},
+  {axis:"EI", lean:"E", q:"複数のお客様がいる席では、全員に話を振ってワイワイ回すのが楽しい"},
+  {axis:"EI", lean:"E", q:"新人の子が緊張して固まっていたら、自分が前に出て場を持たせる"},
+  {axis:"EI", lean:"I", q:"指名のお客様と2人でゆっくり話す時間が、何より落ち着く"},
+  {axis:"EI", lean:"I", q:"大勢の卓より、サシで本音をじっくり聞ける席のほうが得意だ"},
+  {axis:"EI", lean:"I", q:"広く薄くより、数人の“濃い常連”との関係を深めたい"},
+
+  // モチベーション PC（P:情熱/感情, C:冷静/計算）
+  {axis:"PC", lean:"P", q:"お客様の元気がないと、売上より先に本気で心配になってしまう"},
+  {axis:"PC", lean:"P", q:"『楽しい！』とハマった席は、時間や指名を忘れて夢中になる"},
+  {axis:"PC", lean:"P", q:"本当に好きだと思ったお客様には、計算抜きで尽くしたくなる"},
+  {axis:"PC", lean:"C", q:"席についたら、まず“この人はいくら使う客か”を無意識に見立てている"},
+  {axis:"PC", lean:"C", q:"同伴やボトルは、その場の情より“今月の数字”を見て提案する"},
+  {axis:"PC", lean:"C", q:"自分の売上や店内順位を、こまめに数字でチェックしている"},
+
+  // 営業スタイル AR（A:攻め, R:受け）
+  {axis:"AR", lean:"A", q:"気になるお客様には、翌日自分から『また会いたい』と連絡する"},
+  {axis:"AR", lean:"A", q:"同伴やアフターは、待つより自分から誘って予定を取りにいく"},
+  {axis:"AR", lean:"A", q:"沈黙が続いたら、自分から質問を重ねて距離を詰める"},
+  {axis:"AR", lean:"R", q:"押すより、お客様が話したいことをとことん聞く側に回る"},
+  {axis:"AR", lean:"R", q:"連絡は自分から追わず、来た時に丁寧に返すスタンスだ"},
+  {axis:"AR", lean:"R", q:"ガツガツ営業するより、“居心地の良さ”で自然と通わせたい"},
+
+  // 働き方 KF（K:計画, F:自由）
+  {axis:"KF", lean:"K", q:"月初に売上目標を決めて、逆算して出勤や営業を組む"},
+  {axis:"KF", lean:"K", q:"衣装・美容などの自己投資に、毎月いくらと決めて使っている"},
+  {axis:"KF", lean:"K", q:"同伴やイベントの予定を、手帳やアプリでしっかり管理している"},
+  {axis:"KF", lean:"F", q:"その日の気分やお客様のノリで、柔軟に動くほうが自分らしい"},
+  {axis:"KF", lean:"F", q:"細かい目標を立てるより、“今日を楽しむ”を大事にしている"},
+  {axis:"KF", lean:"F", q:"無理な出勤はせず、マイペースに長く続けたい"}
 ];
 
-// --- 4軸・タイプ設問（実際の接客シーンベース） ---
-// axis: E/I(対人エネルギー) D/C(距離感) H/L(稼ぎ方・接触) P/M(働き方)
-// side: 選ぶと最初の文字に+1
-const QUES = [
-  {axis:"EI", scene:"出勤〜待機", q:"指名が途切れず、休憩なしで接客が続いた日。終わったあとの自分は？",
-    a:{t:"まだいける！人と話すと逆に元気が出る", s:"E"},
-    b:{t:"どっと疲れた…早く一人になりたい", s:"I"}},
-  {axis:"DC", scene:"接客中", q:"お客様に「彼女みたいに甘えていい？」と言われたら？",
-    a:{t:"うれしい。疑似恋愛モードは得意なほう", s:"D"},
-    b:{t:"お仕事として、ほどよい距離を保ちたい", s:"C"}},
-  {axis:"HL", scene:"働き方の選択", q:"どちらの働き方が理想？",
-    a:{t:"短時間でも高単価でガッと稼ぎたい", s:"H"},
-    b:{t:"負担が軽いぶん、長く続けて安定したい", s:"L"}},
-  {axis:"PM", scene:"シフトの決め方", q:"来月の予定、どう組む？",
-    a:{t:"曜日を固定して計画的に入れる", s:"P"},
-    b:{t:"その日の気分と体調で自由に決めたい", s:"M"}},
-
-  {axis:"EI", scene:"バックヤード", q:"待機所でほかの女の子やスタッフと過ごす時間は？",
-    a:{t:"わいわい楽しい。会話で元気をもらえる", s:"E"},
-    b:{t:"気をつかう。正直ひとりが落ち着く", s:"I"}},
-  {axis:"DC", scene:"アフター", q:"接客後に「ごはん行かない？」と誘われたら？",
-    a:{t:"関係が深まるのはうれしい。行きたい", s:"D"},
-    b:{t:"プライベートは分けたい派", s:"C"}},
-  {axis:"HL", scene:"サービス内容", q:"密着や本番に近いサービスについては？",
-    a:{t:"収入に見合うなら割り切ってできる", s:"H"},
-    b:{t:"できるだけソフトな内容で働きたい", s:"L"}},
-  {axis:"PM", scene:"お客様づくり", q:"どちらのスタイルが好き？",
-    a:{t:"常連さんをコツコツ育てて指名を増やす", s:"P"},
-    b:{t:"一期一会でどんどん新規を回したい", s:"M"}},
-
-  {axis:"EI", scene:"初対面", q:"初めてのお客様との会話、正直なところ？",
-    a:{t:"自然と盛り上げられる。人見知りしない", s:"E"},
-    b:{t:"最初は緊張する。慣れるまで時間がいる", s:"I"}},
-  {axis:"DC", scene:"営業連絡", q:"常連さんへのLINEやメールは？",
-    a:{t:"気持ちを込めてマメに送れる", s:"D"},
-    b:{t:"必要最低限。営業っぽいのは苦手", s:"C"}},
-  {axis:"HL", scene:"1日の使い方", q:"どっちの日がいい？",
-    a:{t:"拘束は長くても、一気に大きく稼ぐ日", s:"H"},
-    b:{t:"短時間でサクッと、軽めに稼ぐ日", s:"L"}},
-  {axis:"PM", scene:"環境の変化", q:"短期の出稼ぎやイベントのお誘い、どう感じる？",
-    a:{t:"通い慣れたお店で安定して働きたい", s:"P"},
-    b:{t:"場所が変わるのはむしろワクワクする", s:"M"}},
-
-  {axis:"EI", scene:"連勤のあと", q:"忙しい週が終わった休みの日は？",
-    a:{t:"友達と遊んだり外に出てリフレッシュ", s:"E"},
-    b:{t:"家でゆっくり充電したい", s:"I"}},
-  {axis:"DC", scene:"リピーター対応", q:"あなたを気に入ってくれた常連さんへの気持ちは？",
-    a:{t:"『私だけの人』みたいに大切にしたい", s:"D"},
-    b:{t:"ありがたいけど、依存されすぎるのは困る", s:"C"}},
-  {axis:"HL", scene:"体への負担", q:"稼ぎと体への負担、どう天秤にかける？",
-    a:{t:"多少ハードでも稼ぎを優先したい", s:"H"},
-    b:{t:"体がいちばん。ムリのない範囲で", s:"L"}},
-  {axis:"PM", scene:"自己管理", q:"あなたの働き方に近いのは？",
-    a:{t:"目標を決めて逆算、きっちり管理する", s:"P"},
-    b:{t:"のびのび、その時のノリを大事にする", s:"M"}},
-
-  {axis:"EI", scene:"店外イベント", q:"お店のイベントやSNS用の集客・撮影があるとしたら？",
-    a:{t:"みんなでワイワイやれて楽しそう", s:"E"},
-    b:{t:"人前は緊張…できれば裏方がいい", s:"I"}},
-  {axis:"EI", scene:"体入初日", q:"初めてのお店に初出勤する朝の気分は？",
-    a:{t:"新しい出会いにわくわくする", s:"E"},
-    b:{t:"知らない人ばかりで少し気が重い", s:"I"}},
-
-  {axis:"DC", scene:"記念日", q:"常連さんが誕生日を覚えていて、プレゼントを持ってきてくれた",
-    a:{t:"すごく嬉しい。私も何かお返ししたい", s:"D"},
-    b:{t:"ありがたいけど、ちょっと重く感じる", s:"C"}},
-  {axis:"DC", scene:"キャラ作り", q:"お客様ごとに呼び方や雰囲気を変えるのは？",
-    a:{t:"相手に合わせて演じるのは得意", s:"D"},
-    b:{t:"できるだけ素の自分で接したい", s:"C"}},
-
-  {axis:"HL", scene:"オプション", q:"高収入につながる過激めなオプションを勧められたら？",
-    a:{t:"稼げるなら前向きに検討する", s:"H"},
-    b:{t:"ムリのない範囲なら断りたい", s:"L"}},
-  {axis:"HL", scene:"繁忙期", q:"稼ぎ時の連勤、どうする？",
-    a:{t:"体力の限り入って一気に稼ぐ", s:"H"},
-    b:{t:"ムリせずセーブして体を守る", s:"L"}},
-
-  {axis:"PM", scene:"目標設定", q:"『今月◯万円』のような目標について",
-    a:{t:"決めて逆算で動くとやる気が出る", s:"P"},
-    b:{t:"縛られたくない、ゆるく働きたい", s:"M"}},
-  {axis:"PM", scene:"お店選び", q:"働くお店を選ぶとき、より重視するのは？",
-    a:{t:"長く安定して働ける環境", s:"P"},
-    b:{t:"短期でも稼げて融通がきくこと", s:"M"}}
-];
-
-// --- タイプ辞書（16）: n=名前 c=キャッチ long=性格説明 str=強み care=注意点 tip=接客での活かし方 ---
 const TYPES = {
-  EDHP:{n:"王道No.1エース", c:"愛嬌で太客を育てる稼ぎ頭タイプ",
-    long:"明るくて距離を詰めるのが上手、しかも計画的に太客を育てられる万能型。ガンガン接客しながら指名を積み上げ、売上トップも狙える華のあるタイプです。人を惹きつける力と、数字を作る堅実さを両方持っています。",
-    str:["初対面でも一気に距離を縮められる","疑似恋愛で常連の心をつかむ","目標から逆算して数字を作れる"],
-    care:["頑張りすぎて燃え尽きないよう休息を","太客に感情移入しすぎない線引きを"],
-    tip:"指名客の記念日やイベントをこまめに押さえると、一気に売上が伸びます。",
-    real:"本当は疲れててもお客さんの前だと自然と笑顔になっちゃうよね。指名がついた瞬間の高揚感が好きで、つい自分から『また来てね』って言っちゃうタイプ。人と関わるほど元気が湧いてくるし、常連さんの誕生日や好みもちゃんと覚えてる気配り屋さん。数字を作ることにもやりがいを感じていて、『今月は先月より』ってつい自分と競争しちゃう。でも本当は頑張り屋すぎて、気づかないうちに無理を溜め込んでることも多いんだ。周りからは『いつも元気だね』って言われるけど、家に帰るとどっと疲れてる日もあるはず。休むのも大事な仕事のうちだよ。あなたの明るさは、ちゃんと選ばれる才能なんだからね。"},
-  EDHM:{n:"華のフリーダム", c:"勢いと明るさで大きく稼ぐ自由人タイプ",
-    long:"明るさと勢いで大きく稼ぐ瞬発型。ノリと愛嬌で新規もどんどん掴みますが、コツコツより一気に稼いで自由に動くのが性に合うタイプです。場の空気を一変させる華やかさが武器。",
-    str:["場を盛り上げる天性の明るさ","新規客をその場で掴む瞬発力","気分の切り替えが早い"],
-    care:["収入の波が出やすいので蓄えを意識","勢い任せで安請け合いしないよう注意"],
-    tip:"出稼ぎや短期イベントなど、一気に稼げる場面でこそ本領を発揮します。",
-    real:"『今日はいける気がする！』ってノリでガンガン攻めて、実際に大きく稼いじゃう日があるよね。細かい計画は正直苦手でも、その場の勢いと明るさは誰にも負けない自信がある。新しいお客さんでもすぐ打ち解けられて、場の空気を一瞬で自分の色に変えちゃうタイプ。じっとしてるより、動きながら結果を出すほうが性に合ってるんだよね。気分の切り替えも早いから、嫌なことがあってもすぐ立て直せる強さがある。ただ勢い任せで安請け合いしちゃったり、収入の波が出やすいのが玉にキズ。稼いだ日はちゃんと自分にご褒美をあげつつ、少しは貯えも意識してね。その華やかさは、あなたの大きな武器だよ。"},
-  EDLP:{n:"甘え上手リピメーカー", c:"癒やしで常連を離さない安定タイプ",
-    long:"明るく甘え上手で、無理なく長く働きながら常連を離さない安定型。ハードな稼ぎ方より、癒やしと関係づくりでコツコツ積むのが得意。お客様が『また会いたい』と思う空気を自然に作れます。",
-    str:["自然な甘えで常連を作れる","負担の少ない接客で長続き","マメな連絡で関係を保てる"],
-    care:["安売りしすぎず自分の価値を大事に","都合よく扱われないよう線引きを"],
-    tip:"リピーター向けのソフト系で、指名をじっくり育てると強さが出ます。",
-    real:"無理して背伸びするより、甘えたり甘えられたりの空気のほうが心地いいよね。ガツガツ稼ぐより、一人ひとりとゆっくり関係を育てていくのが得意なタイプ。常連さんに『君に会うとホッとする』って言われると、それが何よりの自信になる。マメに連絡できるし、相手の小さな変化にもすぐ気づいてあげられる優しさがある。派手さはなくても、その安心感で『またこの子がいい』ってちゃんと選ばれてるんだよ。ただ優しすぎて安売りしちゃったり、都合よく扱われそうになることもあるから、自分の価値はちゃんと大事にして、線引きだけは忘れないで。あなたの優しさは、ちゃんと選ばれる強さなんだよ。"},
-  EDLM:{n:"ゆる恋人系", c:"軽やかな密着で愛されるマイペースタイプ",
-    long:"明るく親しみやすい距離感で、肩の力を抜いて楽しく働くタイプ。ガツガツ稼ぐより、自分のペースで気楽に、けれど密着感のある接客が得意です。お客様がホッとできる存在になれます。",
-    str:["自然体で親しみやすい","お客様がリラックスできる空気を作る","気楽に長く続けられる"],
-    care:["ゆるさが指名の取りこぼしにならないよう","収入目標は軽く決めておくと安定"],
-    tip:"フリー中心のソフト系や気軽なメンエスで、無理なく愛されます。",
-    real:"ガツガツ稼ぐより、その日その日を楽しく働けたらいいなって思うタイプ。お客さんとゆるっと恋人みたいな空気を作るのが上手で、いつも肩の力が抜けてるよね。頑張りすぎないのに、なぜか相手はリラックスして『また会いたい』って思っちゃう、そんな自然体の魅力がある。無理な数はこなさなくても、あなたといる時間が心地いいって人はちゃんといるんだよ。気楽に長く続けられるのも大きな強み。ただ、ゆるさが指名の取りこぼしにつながることもあるから、月の目標だけは軽く決めておくと安定するよ。マイペースなあなたのままで大丈夫。その空気感が、一番の武器なんだからね。"},
-  ECHP:{n:"クール売上職人", c:"淡々と数字を積み上げる効率派タイプ",
-    long:"人当たりはいいのに情には流されず、淡々と数字を積む効率派。割り切った接客で高単価をこなし、計画的に売上を作れる仕事人タイプです。感情のブレが少なく、安定したパフォーマンスが強み。",
-    str:["感情に振り回されず安定した接客","高単価でも冷静にこなせる","数字管理が得意"],
-    care:["ドライさが冷たく映らない工夫を","たまには息抜きも大切に"],
-    tip:"回転の早い店舗型やソープで、効率よく稼ぐスタイルがハマります。",
-    real:"笑顔で接客しながらも、頭のどこかで冷静に売上を計算してるでしょ。情に流されず淡々とこなせるのは、実はすごく立派な才能なんだよ。感情のブレが少ないから、どんな日でも安定したパフォーマンスが出せるし、高単価の接客でも動じない強さがある。数字の管理も得意で、目標から逆算してきっちり動けるタイプ。周りが浮き沈みしてる中で、あなたはいつも冷静に結果を出してるんだよね。ただ、そのドライさが時々『冷たい』って誤解されちゃうことも。ほんの少し感情を見せるだけで、印象はぐっと柔らかくなるよ。本当は結構頑張ってるんだから、たまには誰かに労ってもらってね。"},
-  ECHM:{n:"短期集中ハンター", c:"ガッと稼いでサッと引く瞬発力タイプ",
-    long:"明るく割り切って、短期でガッと稼いでサッと引く瞬発ハンター型。じっくり関係を築くより、その場で高単価を掴むのが得意。ここぞという時の集中力と切り替えの速さが持ち味です。",
-    str:["割り切りの良さで高収入を掴む","新規客をテンポよくさばく","切り替えが早い"],
-    care:["短期集中の反動で無理しすぎない","稼いだ後の使い道も計画を"],
-    tip:"出稼ぎ・撮影系・イベントなど、短期高単価の現場が向いています。",
-    real:"だらだら続けるより、やるときは一気に、終わったらスパッと切り替えたい人だよね。短期でガッと稼いで、自由な時間をたっぷり作るのが理想。新しいお客さんもテンポよくさばけるし、ここぞという時の集中力はピカイチ。関係をじっくり築くより、その場で高単価を掴むほうが性に合ってる。割り切りが上手だから、仕事とプライベートもきっちり分けられるタイプだよね。ただ短期集中の反動で、稼いだあとに一気に気が抜けたり、無理しすぎたりしがち。稼いだお金の使い道も、少しだけ計画を立てておくと安心だよ。集中と切り替えの速さ、それがあなたの最大の武器だからね。"},
-  ECLP:{n:"さっぱり接客プロ", c:"程よい距離で長く愛される堅実タイプ",
-    long:"明るいけど程よい距離感、無理のない接客で長く愛される堅実プロ。ベタベタしすぎず、丁寧さと安定感でリピーターを積みます。派手さより信頼で勝負するタイプです。",
-    str:["ちょうどいい距離感の接客","無理なく長続きする働き方","丁寧さで信頼を得る"],
-    care:["淡白すぎて印象が薄くならないよう","小さな売り込みも取り入れて"],
-    tip:"店舗ヘルスやメンエスで、安定リピートを作るのが得意です。",
-    real:"近すぎず遠すぎず、ちょうどいい距離感を保つのが自然にできちゃうよね。ベタベタしすぎないぶん、丁寧さと安定感で『またこの子がいい』って思われるタイプ。派手なアピールは得意じゃなくても、その誠実さと落ち着きで、気づけばリピーターがちゃんと増えてる。無理なく長く続けられる働き方ができるのも大きな強み。感情に振り回されず、いつも一定の質で接客できるから、お店からの信頼も厚いはず。ただ、淡白すぎて印象が薄くならないように、小さな売り込みや一言を添えるとぐっと差がつくよ。地味に見えて一番信頼される、それがあなたの本当の強みなんだからね。"},
-  ECLM:{n:"気楽なマイペース", c:"軽やかにこなす自由なライトタイプ",
-    long:"明るく気さくだけど深入りせず、自分のペースで軽やかに働くタイプ。稼ぎも接客もほどほどに、ストレス少なく続けられるのが強みです。無理をしない働き方の達人。",
-    str:["ストレスをためにくい","気さくで話しやすい","自由に働ける柔軟さ"],
-    care:["ゆるさが収入の頭打ちにならないよう","たまに目標を決めると伸びる"],
-    tip:"融通のきくデリヘルやチャットなど、気楽に動ける現場が合います。",
-    real:"頑張りすぎず、でもちゃんと稼ぐ。ストレスをためない働き方が本当に上手だよね。気さくで話しやすいから、お客さんも自然とリラックスしてくれる。深入りしすぎず、自分のペースで軽やかに働けるのがあなたの持ち味。無理な数をこなさなくても、ちょうどいいバランスで続けられるのが強みなんだよ。周りが消耗していく中で、あなたは涼しい顔でマイペースを保ってる。ただ、そのゆるさが収入の頭打ちにつながることもあるから、たまには『今月ここまで』って目標を決めると一気に伸びるよ。無理しないあなたのペースが、実は一番長く続く秘訣。焦らず自分らしくいこうね。"},
-  IDHP:{n:"一途な指名職人", c:"少数の太客を深く育てる集中タイプ",
-    long:"大勢は苦手でも、少数の太客と深く濃い関係を築くのが抜群にうまい職人型。一人ひとりに丁寧に向き合い、高単価の固定客を育てます。量より質で勝負する誠実なタイプです。",
-    str:["深く濃い関係を築く力","少数の太客を大切に育てる","丁寧で誠実な接客"],
-    care:["新規開拓が手薄になりがち","一人の客に依存しすぎない"],
-    tip:"ソープや交際倶楽部で、太客をじっくり育てると本領を発揮します。",
-    real:"大勢とワイワイするより、気に入ってくれた人とじっくり向き合いたいタイプだよね。一人ひとりを本当に大切にするから、太客が『君じゃなきゃダメ』って離れなくなるんだ。数をこなすより質で勝負する誠実さがあって、その丁寧さはちゃんと相手に伝わってる。深く濃い関係を築くのが得意で、一度信頼されると長く続く。人見知りはあっても、慣れた相手には誰より心を尽くせるタイプ。ただ、新規開拓が手薄になりがちだったり、一人のお客さんに気持ちが偏りすぎることもあるから、少しだけ間口を広げるともっと安定するよ。あなたの一途さは、ちゃんと選ばれる強さなんだからね。"},
-  IDHM:{n:"秘めた情熱型", c:"内に濃さを持つ魅せる接客タイプ",
-    long:"物静かに見えて、接客では濃く深い一面を出せるギャップ型。多くをさばくより、ここぞで魅せて高単価を掴む、内に秘めた情熱家です。静かな色気で強く印象に残せます。",
-    str:["ギャップで印象に残る","一対一の濃い接客が得意","静かな色気を出せる"],
-    care:["自分から売り込むのが苦手なので工夫を","気分の波を上手に管理する"],
-    tip:"指名前提のソープや、単発でも魅せられる撮影系に適性があります。",
-    real:"普段は物静かなのに、接客モードに入ると別人みたいに色っぽくなる自分がいるでしょ。そのギャップに、お客さんは思わずドキッとしてるんだよ。たくさんさばくより、ここぞという場面で深く魅せて印象に残すのが得意なタイプ。多くを語らなくても、静かな色気で強烈に記憶に残せる才能がある。一対一の濃い時間を作るのがうまくて、一度ハマった相手はなかなか忘れられない。ただ、自分から売り込むのは苦手だし、気分の波も出やすいところがある。その日のコンディションを上手に整えられると、もっと安定して力を出せるよ。秘めた情熱は、あなただけの特別な武器なんだからね。"},
-  IDLP:{n:"癒やしのリピ職人", c:"静かに寄り添い信頼を積むタイプ",
-    long:"静かに寄り添い、安心感で常連を離さない癒やし型。派手さはなくても、丁寧さと落ち着きでコツコツ信頼を積み上げます。『この子だと落ち着く』と思わせる包容力が武器。",
-    str:["安心感を与える接客","静かに寄り添う優しさ","リピーターを堅実に作る"],
-    care:["おとなしさで埋もれないよう自己PRを","得意な癒やしで勝負すればOK"],
-    tip:"メンエスや癒やし系で、指名を長く育てるのが向いています。",
-    real:"静かに寄り添って、相手が安心できる空気を作るのが自然にできちゃうよね。『一緒にいると落ち着く』って言われること、きっと多いんじゃない?派手さはなくても、その優しさと落ち着きでコツコツ信頼を積み上げていくタイプ。相手の小さな疲れや変化にもそっと気づいてあげられるから、『この子だとホッとする』って常連さんが離れない。ガツガツしないぶん、じっくり長く愛される働き方ができるんだよ。ただ、おとなしさで埋もれてしまわないように、得意な癒やしをちゃんと自分の売りとして伝えていこう。あなたの優しさは、ちゃんと選ばれてる。その包容力を、もっと自信にしていいんだからね。"},
-  IDLM:{n:"おこもり密着型", c:"自分のペースで深い関係を築くタイプ",
-    long:"自分のペースを大切にしながら、限られた相手と深い関係を築くタイプ。無理な数はこなさず、心地よい距離で密度の高い接客をします。狭く深くの付き合いが得意です。",
-    str:["自分のペースを守れる","少数と深く付き合える","無理なく続けられる"],
-    care:["稼働が少なめだと収入も控えめに","指名が固定化しすぎないよう"],
-    tip:"在宅チャットや、少人数リピートのソフト系が心地よく働けます。",
-    real:"たくさんこなすより、自分のペースで深く付き合いたい人だよね。少ない指名でも、一人ひとりと濃くて心地いい時間を作れるのがあなたの魅力。無理に数を追わず、心地よい距離で密度の高い接客をするタイプ。ざわざわした場より、落ち着いた空間で自分らしくいられるほうが力を発揮できる。相手にとっても『特別扱いされてる』って感じられる、そんな深い関係を築けるんだよ。ただ、稼働が少なめだと収入も控えめになりがちだし、指名が固定化しすぎることもあるから、時々は新しい出会いも取り入れてみて。無理して数を追わなくても、あなたを求めてくれる人は必ずいる。狭く深く、それでいいんだからね。"},
-  ICHP:{n:"効率派の一匹狼", c:"黙々と高単価をこなす職人タイプ",
-    long:"群れずに黙々と、割り切って高単価をこなす職人肌。感情を挟まず淡々と、けれど計画的に稼ぎを積み上げるクールな実力派です。自分の世界を持ってブレずに働けます。",
-    str:["感情に流されない安定感","一人で黙々とこなせる","高単価でも冷静"],
-    care:["接客が事務的になりすぎないよう","孤立せず必要な相談は周りに"],
-    tip:"ソープや店舗型で、効率重視で数字を作るのが得意です。",
-    real:"群れるのはちょっと苦手だけど、一人で黙々とこなすのは全然平気だよね。感情を挟まず淡々と、でも気づけばちゃんと稼いでるタイプ。自分の世界とペースをしっかり持ってて、周りに流されないブレなさがある。高単価の接客でも冷静に対応できるし、計画的に数字を積み上げるのが得意。おしゃべりで盛り上げるより、実力で結果を出す職人肌なんだよね。その芯の強さは、実はすごい武器なんだよ。ただ、接客が事務的になりすぎたり、一人で抱え込みすぎることもあるから、必要なときは周りに相談してね。孤独が平気なあなたでも、味方は多いほうがいい。自分のスタイルを信じて進んでいこう。"},
-  ICHM:{n:"ドライなスポット型", c:"割り切って短期で稼ぐクールタイプ",
-    long:"深入りせず、短期でドライに高単価を掴んで引くタイプ。人付き合いを広げるより、必要な時にサクッと稼いで自由でいたい。人間関係のストレスが少なく、割り切りの潔さが強みです。",
-    str:["割り切りの潔さ","短期集中で稼げる","人間関係のストレスが少ない"],
-    care:["継続収入は作りにくいので計画を","素っ気なさが出すぎないよう"],
-    tip:"撮影系・出稼ぎなど、短期スポットの高単価が向いています。",
-    real:"深入りは正直面倒、必要なときにサクッと稼いで自由でいたいタイプだよね。人間関係に振り回されないのは、あなたの賢さでもあるんだよ。短期でドライに高単価を掴んで、パッと引く潔さがある。人付き合いを無理に広げないぶん、ストレスも少なくて、自分の時間をしっかり守れる。ここぞという時だけ集中して稼げるから、効率もいいタイプ。ただ、継続的な収入は作りにくいから、少し先まで計画を立てておくと安心だよ。それと、素っ気なさが出すぎると誤解されることもあるから、たまにはやわらかい一面も見せてね。割り切りが上手なあなたでも、素を出せる場所は大事に。自由でいいんだからね。"},
-  ICLP:{n:"省エネ堅実派", c:"無理なく安定を作るコツコツタイプ",
-    long:"無理をせず、負担の少ない範囲でコツコツ安定を作る堅実型。派手には稼がなくても、長く続けられる働き方が何より上手です。自己管理がしっかりしていて、息切れしにくいのが強み。",
-    str:["無理なく長続きする","堅実に安定を作る","自己管理がしっかり"],
-    care:["安定志向で収入が伸び悩みがち","たまに新しい挑戦も取り入れて"],
-    tip:"メンエスやチャットで、負担少なく安定を作るのが得意です。",
-    real:"無理せず、自分の体と心を守りながらコツコツ働けるタイプだよね。派手に稼がなくても、長く続けられるのが実は一番の才能なんだよ。自己管理がしっかりしてて、息切れせずに安定を作れる。周りが無理して燃え尽きていく中で、あなたは自分のペースを崩さず淡々と続けられる。負担の少ない範囲で堅実に積み上げていくから、気づけばちゃんと結果が出てるんだよね。ただ、安定志向が強いぶん、収入が伸び悩むこともあるかも。たまには少しだけ新しい挑戦を取り入れると、世界がぐっと広がるよ。堅実なあなたのやり方は、遠回りに見えて実は一番の近道。焦らず、自分を大切にしながら進んでいこうね。"},
-  ICLM:{n:"非対面の隠れ実力派", c:"ネット・チャットで輝くセルフ型タイプ",
-    long:"対面が得意じゃなくても、ネットや画面越しなら自分らしく輝けるセルフ型。一人でコツコツ作り込む作業が向いていて、意外としっかり稼げる隠れた実力派です。マイペースが武器になります。",
-    str:["非対面で本領を発揮","一人作業をコツコツ続けられる","自己プロデュースが得意"],
-    care:["対面前提の現場は無理をしない","発信の継続がカギになる"],
-    tip:"チャットレディやコンテンツ販売で、自分のペースがそのまま強みに。",
-    real:"対面でグイグイいくのは正直しんどい…でも画面越しやチャットなら、不思議と自分らしくいられるでしょ。一人でコツコツ作り込む作業が向いてて、意外としっかり稼げる隠れた実力派なんだよ。自己プロデュースが得意で、自分の見せ方をちゃんと分かってる。人前で緊張しちゃうぶん、非対面の世界では誰よりのびのびできるタイプ。マイペースがそのまま武器になる、あなたにぴったりの働き方があるんだ。ただ、発信を続けることがカギになるから、無理のないペースで少しずつ積み重ねてね。対面が苦手でも、それは弱みじゃない。あなたの居場所は、ちゃんとある。自分らしく輝ける場所で勝負しよう。"}
+  EPAK:{emoji:"👑",persona:"本気で頂点を狙う人",nameF:"高級クラブの女王型",nameM:"ホストクラブの帝王型",catch:"店を背負って立つ、生まれながらのトップ候補。",truth:"『どうせやるなら一番』——口には出さなくても、心のどこかでいつもそう思っている。負けず嫌いを隠すのが上手いだけで、本当は誰よりも悔しがり屋。その隠せない熱量こそ、あなたが選ばれてしまう理由です。",
+    desc:"場を一瞬で華やかにする求心力と、数字を追う勝負師の顔を併せ持つタイプ。攻めの営業で客を引き込み、目標から逆算して確実に結果を出せる、まさにナンバー気質。周りを巻き込むエネルギーがそのまま売上に変わります。",
+    strength:["空気を支配する圧倒的な華とオーラ","“会いたい”と思わせるリード力","目標を数字で管理する自己プロデュース力"],
+    caution:["飛ばしすぎて燃え尽きないよう休息も戦略に","下のスタッフへの気配りで敵を作らない"],
+    shopsF:["キャバクラ","高級クラブ","ラウンジ","スナック"],shopsM:["ホストクラブ","高級メンズラウンジ","会員制バー","メンズコンカフェ"],match:"IPRF",power:"S",style:"攻めの女王",grow:"番手を追うだけでなく、下のキャストを育てて“派閥”を作ると数字が跳ねます。",ng:"勢いで走り続け、休息を取らずに燃え尽きること。"},
+  EPAF:{emoji:"🔥",persona:"いるだけで場が明るい人",nameF:"キャバクラの太陽型",nameM:"メンズコンカフェの太陽型",catch:"いるだけで場が明るくなる、天性のムードメーカー。",truth:"明るく振る舞うほど、ふとした静けさで気持ちがしぼむ瞬間がある。みんなを楽しませている裏で、実は一番『楽しませてほしい』のはあなた自身。でもその甘えられる素直さは、弱さじゃなくちゃんと武器になっています。",
+    desc:"明るさと情熱で場を一気に温める、太陽のような存在。ノリと勢いで距離を詰め、細かい計算より“今この瞬間の楽しさ”で客の心を掴みます。自由奔放でも憎めない、愛されキャラの代表格。",
+    strength:["初対面でも壁を溶かす親しみやすさ","テンションで場を回すエンタメ力","裏表のない素直さで生まれる安心感"],
+    caution:["ノリ任せで指名固定化のフォローを忘れずに","感情の波が接客に出ないよう注意"],
+    shopsF:["ガールズバー","キャバクラ","コンカフェ","スナック"],shopsM:["メンズコンカフェ","ホストクラブ","ショットバー","コンセプトバー"],match:"ICRK",power:"A",style:"陽の太陽",grow:"楽しい席のあとに“次に会う約束”を一言添えると、指名が固定化します。",ng:"その日のノリ任せで、連絡のフォローを忘れること。"},
+  EPRK:{emoji:"🌹",persona:"気づけば人が集まる愛されキャラ",nameF:"ラウンジの愛され姫型",nameM:"メンズラウンジの愛されプリンス型",catch:"居心地の良さを設計する、通わせ上手。",truth:"誰にでも優しくできるぶん、『本命は誰?』と聞かれると答えに詰まる。嫌われたくない気持ちが強くて、つい全方位にいい顔をしてしまう。でもその細やかな気配りは、気づかないうちに確実に人を惹きつけています。",
+    desc:"明るく社交的でありながら、押しつけず“また来たい”空間を作る戦略家。表向きは受け身でも、裏では通ってもらう導線をしっかり計算。ふんわりした雰囲気と堅実な営業設計のギャップが強み。",
+    strength:["敵を作らない愛されコミュ力","自然に足を運ばせる導線設計","太く長い常連づくりが得意"],
+    caution:["八方美人になりすぎて本命を逃さない","尽くしすぎて自分がすり減らないように"],
+    shopsF:["ラウンジ","キャバクラ","スナック","ガールズバー"],shopsM:["メンズラウンジ","ホストクラブ","バー","メンズコンカフェ"],match:"ICAF",power:"A",style:"愛され戦略家",grow:"『あなたが一番』と特別感を伝える一言を、勇気を持って足すこと。",ng:"全員にいい顔をして、本命を作らせないこと。"},
+  EPRF:{emoji:"🎈",persona:"自然体で愛される甘え上手",nameF:"ガールズバーの妹分型",nameM:"メンズコンカフェの弟キャラ型",catch:"肩の力が抜ける、みんなの妹・弟キャラ。",truth:"頑張ってるアピールが苦手で、力を抜いているように見られがち。でも本当は、場の空気を読んで誰よりも気を遣っているのはあなた。その自然体は、計算では絶対に作れない天性の才能です。",
+    desc:"明るく親しみやすく、その場の空気に合わせて楽しませる天才。ガツガツせず自然体だからこそ、お客様がリラックスして通ってくれます。計算より“素の可愛げ”で愛されるナチュラル型。",
+    strength:["警戒心を解く天然の親しみやすさ","場のノリに乗る空気読み力","素直な感情表現で生まれる可愛げ"],
+    caution:["流されやすいので自分の軸を持つと強い","営業を“お願い”に変える一言を意識"],
+    shopsF:["ガールズバー","コンカフェ","スナック","カフェバー"],shopsM:["メンズコンカフェ","ショットバー","カジュアルバー","コンセプトカフェ"],match:"ICAK",power:"B",style:"ナチュラル愛され",grow:"甘えるだけでなく、営業を“お願い”に変える一言を覚えること。",ng:"周りに流されて、自分の軸を見失うこと。"},
+  ECAK:{emoji:"💼",persona:"冷静に結果を出す努力家",nameF:"ニュークラブのエース型",nameM:"ホストクラブのエース型",catch:"感情に流されず結果を出す、店の中核。",truth:"感情を切り離して考えられるぶん、『クールで冷たい』と誤解されることがある。でも本当は情に厚くて、見えないところで一番相手のことを考えている。その静かな努力を、そろそろ自分でも認めてあげていい頃です。",
+    desc:"クールな頭脳と攻めの姿勢を両立した、実力派の営業タイプ。データと戦略で客を分析し、狙った相手を確実に落とす切れ味が魅力。感情に振り回されないから、安定して数字を積み上げられます。",
+    strength:["客層を見極める分析力","狙いを外さない戦略的アプローチ","波のない安定した売上管理"],
+    caution:["クールさが冷たさに映らない温度感を","たまには素の感情を見せると刺さる"],
+    shopsF:["高級クラブ","ラウンジ","キャバクラ","会員制ラウンジ"],shopsM:["ホストクラブ","高級バー","メンズラウンジ","会員制バー"],match:"ICRF",power:"S",style:"戦略のエース",grow:"データの合間に“素の感情”を一瞬見せると、一気に刺さります。",ng:"クールさが冷たさに映り、距離を感じさせること。"},
+  ECAF:{emoji:"🎲",persona:"読みが鋭いマイペースな一匹狼",nameF:"クラブの勝負師型",nameM:"ホストクラブの勝負師型",catch:"読みの鋭さで勝負する、自由な一匹狼。",truth:"群れるのが少し苦手で、一人の時間で充電するタイプ。周りに合わせているようで、実は自分のルールを何より大事にしている。そのブレなさが、狙っていないのに逆に人を惹きつけてしまいます。",
+    desc:"冷静な観察眼と大胆な攻めを、自分のペースで両立するタイプ。ルールに縛られず、ここぞの勝負所を見極めて仕掛ける勝負師。ミステリアスな余裕が、逆に客を惹きつけます。",
+    strength:["瞬時に相手を読む観察眼","勝負所を逃さない大胆さ","媚びない自立したかっこよさ"],
+    caution:["マイペースが自己流の穴にならないよう","気分の浮き沈みを客に見せない工夫を"],
+    shopsF:["ラウンジ","高級クラブ","キャバクラ","バー"],shopsM:["ホストクラブ","メンズラウンジ","オーセンティックバー","会員制バー"],match:"IPRK",power:"A",style:"孤高の勝負師",grow:"勝負所以外でもマメな連絡を1本入れると、取りこぼしが減ります。",ng:"気分の波を客に見せ、掴みどころを失うこと。"},
+  ECRK:{emoji:"💠",persona:"デキる大人の知性派",nameF:"会員制クラブの才媛型",nameM:"会員制バーの切れ者型",catch:"静かに、しかし確実に。堅実系トップ狙い。",truth:"感情を表に出すのが得意じゃないぶん、『何を考えてるか分からない』と言われがち。でも頭の中では、常に相手を観察して気遣っている。その静かな有能さは、分かる人にはちゃんと刺さっています。",
+    desc:"落ち着いた佇まいの裏で、緻密に営業を組み立てる知性派。押しは強くないのに、居心地の良さと計算された気配りでいつの間にか常連を増やしている実力者。品のある“できる人”オーラが武器。",
+    strength:["品と知性を感じさせる立ち居振る舞い","静かに常連を積み上げる堅実さ","気配りを仕組み化する管理力"],
+    caution:["クールすぎて距離を感じさせない笑顔を","完璧主義で自分を追い込みすぎない"],
+    shopsF:["高級クラブ","ラウンジ","会員制ラウンジ","キャバクラ"],shopsM:["会員制バー","オーセンティックバー","高級ホストクラブ","メンズラウンジ"],match:"IPAF",power:"S",style:"知性派クール",grow:"完璧な気配りに“笑顔の隙”を足すと、ぐっと近づきやすくなります。",ng:"完璧主義で自分を追い込みすぎ、疲弊すること。"},
+  ECRF:{emoji:"🐈",persona:"余裕たっぷりのミステリアス",nameF:"ラウンジの小悪魔型",nameM:"メンズラウンジの小悪魔型",catch:"つかめそうでつかめない、余裕の魅力。",truth:"本音をあまり見せないから、いつも余裕そうに見られる。でも実は、心から気を許せる相手をずっと探している。その『簡単には落ちない感じ』が、逆に相手を沼らせてしまうのがあなたです。",
+    desc:"冷静で自由、そして受けの姿勢。ガツガツしないミステリアスな余裕が“もっと知りたい”を生む小悪魔タイプ。自分の世界を持ちながら、絶妙な距離感で客を沼にハメるのが得意。",
+    strength:["追いかけたくさせるミステリアスさ","媚びない自然体の色気","マイペースゆえの余裕と安定感"],
+    caution:["放置しすぎず“特別感”の一押しを","自由さが無関心に映らないよう注意"],
+    shopsF:["ラウンジ","バー","ガールズバー","キャバクラ"],shopsM:["メンズラウンジ","バー","ホストクラブ","メンズコンカフェ"],match:"IPAK",power:"B",style:"クール小悪魔",grow:"放置しすぎず“特別感”の一押しで、沼を確定させること。",ng:"自由さが無関心に映り、離れられてしまうこと。"},
+  IPAK:{emoji:"🎯",persona:"一人に本気で尽くす人",nameF:"クラブの一途な努力家型",nameM:"ホストクラブの一途エース型",catch:"深く狙って離さない、密着型ハンター。",truth:"好きになると一直線で、気づけば相手中心の毎日になっている。尽くしすぎて疲れることもあるのに、それでも本気になれる自分が嫌いじゃない。その一途さは、必ず誰かの『特別』になります。",
+    desc:"1対1でじっくり関係を深めるのが得意で、情熱的かつ計画的。狙った相手にまっすぐ向き合い、目標に向けて努力を積み重ねる職人肌。“この人だけ”という特別感を作る力に長けています。",
+    strength:["一人に深く刺さる密着コミュ力","情熱と計画性を両立する粘り強さ","特別感を演出する丁寧さ"],
+    caution:["一人に依存しすぎずリスク分散を","頑張りすぎのオーバーワークに注意"],
+    shopsF:["ラウンジ","高級クラブ","会員制ラウンジ","キャバクラ"],shopsM:["ホストクラブ","メンズラウンジ","会員制バー","オーセンティックバー"],match:"ECRF",power:"A",style:"一途な努力家",grow:"一人に集中しつつ、太い客を2〜3人に分散してリスクを減らすこと。",ng:"のめり込みすぎて、オーバーワークになること。"},
+  IPAF:{emoji:"💌",persona:"まっすぐな想いを届ける人",nameF:"クラブの情熱ロマンチスト型",nameM:"ホストクラブの情熱ロマンチスト型",catch:"まっすぐな想いで心を動かす、天然の口説き上手。",truth:"計算が下手で、気持ちがそのまま顔や態度に出てしまう。器用に立ち回れないことに悩む日もある。でもその嘘のなさこそが相手の心を動かす最大の武器で、だからこそ深く愛されます。",
+    desc:"感情豊かで一途、自分のペースで深い関係を築くタイプ。計算より“本気の気持ち”で相手に向き合うから、その熱量に絆される客が続出。マイペースだけど、いざとなると押せる情熱家。",
+    strength:["嘘のない熱量で心を掴む誠実さ","深く濃い信頼関係を作る力","自分らしさを貫く芯の強さ"],
+    caution:["感情移入しすぎて疲れないよう線引きを","マイペースが約束のルーズさに出ないよう"],
+    shopsF:["ラウンジ","スナック","キャバクラ","バー"],shopsM:["ホストクラブ","ショットバー","メンズコンカフェ","ダイニングバー"],match:"ECRK",power:"B",style:"情熱ロマンチスト",grow:"熱量に“計画”を少し足すと、勢い任せがしっかり実を結びます。",ng:"感情移入しすぎて、自分がすり減ること。"},
+  IPRK:{emoji:"🕊️",persona:"そっと寄り添う聞き上手",nameF:"スナックの若ママ型",nameM:"バーの若マスター型",catch:"寄り添いと計画性で、心の常連を作る。",truth:"自分の話より、相手の話を聞くほうが落ち着く。人の悩みは受け止められるのに、自分の弱音は誰にも言えず抱え込みがち。その優しさ、たまには自分自身にも向けてあげてください。",
+    desc:"聞き上手で献身的、そして裏では堅実に営業を設計するタイプ。悩みに寄り添う安心感で“ここが落ち着く”と思わせ、長く太い関係を計画的に育てます。癒しと戦略のハイブリッド。",
+    strength:["心を開かせる傾聴力と共感力","長期の信頼を育てる誠実さ","さりげなく通わせる設計力"],
+    caution:["尽くしすぎて自己犠牲にならないよう","たまには自分の要求も伝える勇気を"],
+    shopsF:["スナック","ラウンジ","会員制ラウンジ","キャバクラ"],shopsM:["ダイニングバー","ショットバー","バー","メンズコンカフェ"],match:"ECAF",power:"A",style:"癒しの戦略家",grow:"聞き役に徹しつつ、たまに自分の要望も伝える勇気を持つこと。",ng:"尽くしすぎて、自己犠牲になること。"},
+  IPRF:{emoji:"😇",persona:"隣にいると安心する人",nameF:"ガールズバーの癒し天使型",nameM:"メンズコンカフェの癒し王子型",catch:"そばにいるだけで安心する、究極の癒し系。",truth:"『一緒にいると落ち着く』とよく言われる。でも本当は、あなた自身が一番、安心できる居場所を探している。その穏やかさは狙って出せるものじゃない、生まれ持った特別な才能です。",
+    desc:"穏やかで受容的、自分のペースを大切にする天然の癒し系。無理に営業しなくても、そのやわらかい空気に惹かれて客が集まるタイプ。飾らない優しさが最大の武器です。",
+    strength:["張り詰めた心をほぐす包容力","飾らない自然体の優しさ","一緒にいて疲れさせない安心感"],
+    caution:["受け身すぎて埋もれないよう一押しを","優しさにつけ込まれない線引きを"],
+    shopsF:["スナック","ガールズバー","ラウンジ","カフェバー"],shopsM:["メンズコンカフェ","カジュアルバー","ショットバー","ダイニングバー"],match:"EPAK",power:"B",style:"癒しの天使",grow:"受け身のなかに“会いたい”の一押しを混ぜると、指名に繋がります。",ng:"優しさにつけ込まれ、線引きを失うこと。"},
+  ICAK:{emoji:"🖤",persona:"内に闘志を秘めた実力者",nameF:"クラブの静かな野心家型",nameM:"会員制バーの静かな野心家型",catch:"内に秘めた闘志で、確実に頂点へ。",truth:"多くを語らないから大人しく見られるけど、内側には誰にも負けたくない火がある。認められたい気持ちを隠すのが上手いだけ。その静かな野心、そろそろ表に出していい頃かもしれません。",
+    desc:"物静かに見えて、内側には強い上昇志向を持つタイプ。1対1で深く攻め、冷静に計画を実行する、隠れた実力者。多くを語らず結果で示す姿に、渋いファンがつきます。",
+    strength:["結果で語る静かな説得力","深く狙う集中力と冷静な戦略","ブレない目標管理の徹底"],
+    caution:["寡黙さが取っつきにくさにならないよう","感情表現を少し足すと一気に刺さる"],
+    shopsF:["高級クラブ","会員制ラウンジ","ラウンジ","キャバクラ"],shopsM:["会員制バー","オーセンティックバー","ホストクラブ","メンズラウンジ"],match:"EPRF",power:"A",style:"静かな野心家",grow:"結果だけでなく感情表現を少し足すと、一気にファンが増えます。",ng:"寡黙さが取っつきにくさになること。"},
+  ICAF:{emoji:"🌙",persona:"謎めいたマイワールドの持ち主",nameF:"オーセンティックバーの月型",nameM:"オーセンティックバーの月型",catch:"謎めいた余裕で沼らせる、月のような存在。",truth:"自分の世界を大事にしていて、踏み込まれすぎると疲れてしまう。『何を考えてるか分からない』と言われがちだけど、それはあなたの魅力そのもの。本当に分かってくれる一人がいれば、それで十分なはずです。",
+    desc:"内向的で冷静、自分の世界を持ちながらここぞで攻める神秘的なタイプ。多くを見せないからこそ想像を掻き立て、客が勝手にハマっていく。独特の間合いと空気感が最大の魅力。",
+    strength:["想像を掻き立てるミステリアスさ","自分の世界を持つ芯の強さ","狙った時だけ攻める緩急の妙"],
+    caution:["ミステリアスが放置に見えない工夫を","たまに素を見せると特別感が跳ね上がる"],
+    shopsF:["会員制ラウンジ","ラウンジ","バー","スナック"],shopsM:["オーセンティックバー","会員制バー","メンズラウンジ","バー"],match:"EPRK",power:"B",style:"月夜のミステリー",grow:"謎めきの合間に“素”を見せると、特別感が跳ね上がります。",ng:"ミステリアスが放置に見えてしまうこと。"},
+  ICRK:{emoji:"🔮",persona:"静かに寄り添う聞き役",nameF:"バーの聞き役職人型",nameM:"バーテンダーの聞き役職人型",catch:"静かな聞き役に徹する、通の常連製造機。",truth:"前に出るのは得意じゃないけど、隣で話を聞くのは誰よりも上手い。目立たなくても『この人がいると安心する』と思われている。その存在感の大きさに、自分だけが気づいていないのです。",
+    desc:"落ち着いた聞き役でありながら、堅実に関係を設計する職人肌。派手さはないが、深い安心感と丁寧な気配りで“わかってくれる人”のポジションを確立。玄人受けする実力タイプ。",
+    strength:["深く落ち着いた傾聴力","丁寧な気配りの積み重ね","長く続く信頼関係の設計力"],
+    caution:["控えめすぎて存在感が薄れないよう","自分の魅力を少しアピールする勇気を"],
+    shopsF:["スナック","会員制ラウンジ","ラウンジ","バー"],shopsM:["オーセンティックバー","ショットバー","バー","会員制バー"],match:"EPAF",power:"A",style:"職人肌の聞き役",grow:"聞き上手に“自分の魅力を少し出す”を足すと、存在感が増します。",ng:"控えめすぎて、存在が埋もれること。"},
+  ICRF:{emoji:"☕",persona:"ゆるっと安心できる隠れ家キャラ",nameF:"カフェバーの隠れ家マスター型",nameM:"カフェバーの隠れ家マスター型",catch:"ゆるっと自然体、隠れ家のような安心感。",truth:"無理して頑張るのが苦手で、自分のペースを崩されるのが何より疲れる。でもその肩の力の抜け方こそ、周りにとっての『癒し』になっている。飾らないでいられることが、あなたの一番の強みです。",
+    desc:"穏やかで受容的、そして何より自分のペースを大切にするタイプ。ガツガツせず自然体だからこそ、肩の力を抜きたい客の“隠れ家”になれます。無理をしない働き方で長く続けられるのも強み。",
+    strength:["ほっとさせる隠れ家的な空気感","背伸びしない等身大の魅力","無理なく長く続けられる安定感"],
+    caution:["受け身が過ぎると指名につながりにくい","時々“会いたい”の一言で差をつけて"],
+    shopsF:["スナック","カフェバー","ガールズバー","バー"],shopsM:["カフェバー","ショットバー","ダイニングバー","メンズコンカフェ"],match:"ECAK",power:"C",style:"自然体の癒し",grow:"自然体のまま“会いたい”の一言を添えると、差がつきます。",ng:"受け身が過ぎて、指名に繋がりにくいこと。"}
 };
 
-// --- 4つのグループ（本家MBTIのグループ分けを踏襲：接客の距離感×稼ぎ方） ---
-const GROUPS = {
-  strat:{name:"戦略系", en:"STRATEGY",    color:"#4f74d6", soft:"#e6ecfb", emoji:"💎",
-    desc:"さっぱり割り切って、効率よく数字を作るクールな実力派グループ"},
-  temp: {name:"魅了系", en:"TEMPTATION",  color:"#e14b8a", soft:"#ffe4ef", emoji:"💋",
-    desc:"深く濃く迫って高単価を掴む、情熱の魅了グループ"},
-  heal: {name:"癒やし系", en:"HEALING",   color:"#9b6dd6", soft:"#efe6fb", emoji:"🌷",
-    desc:"寄り添いと安心感で、じっくり愛される癒やしグループ"},
-  natu: {name:"ナチュラル系", en:"NATURAL", color:"#3aae90", soft:"#e2f5ef", emoji:"🍀",
-    desc:"無理なく気楽に、自分のペースで長く続けるナチュラルグループ"}
-};
-// タイプごとのキャラ設定（g:グループ, av:アバター絵文字, chara:ひとこと人物像）
-const CHARA = {
-  ECHP:{g:"strat", av:"💼", chara:"笑顔の裏でしっかり売上を計算。情に流されず淡々と数字を作る、クールな仕事人。"},
-  ECHM:{g:"strat", av:"⚡", chara:"やる時は一気に、終わればスパッと。短期集中でガッと稼ぐ切り替え上手。"},
-  ICHP:{g:"strat", av:"🐺", chara:"群れず黙々、実力で結果を出す職人肌。自分の世界を持つブレない稼ぎ手。"},
-  ICHM:{g:"strat", av:"🧊", chara:"深入りは面倒、必要な時だけサクッと稼ぐ。自由を何より大事にするクール派。"},
-  EDHP:{g:"temp",  av:"👑", chara:"負けず嫌いの努力家。愛嬌で太客を育てる、指名No.1製造機の稼ぎ頭。"},
-  EDHM:{g:"temp",  av:"🎆", chara:"ノリと勢いで一気に稼ぐ華の自由人。場の空気を一瞬で自分の色に染める。"},
-  IDHP:{g:"temp",  av:"🎯", chara:"静かだけど太客には一途。狭く深く、選んだ相手に全力を注ぐ濃厚職人。"},
-  IDHM:{g:"temp",  av:"🔥", chara:"普段は物静か、接客では別人。ギャップでドキッとさせる隠れ情熱家。"},
-  EDLP:{g:"heal",  av:"🍯", chara:"自然な甘えで常連を離さない。会うとホッとする空気を作る癒やし上手。"},
-  EDLM:{g:"heal",  av:"🎀", chara:"肩の力を抜いた密着で愛される。一緒にいると落ち着くマイペース。"},
-  IDLP:{g:"heal",  av:"☕", chara:"静かに寄り添い安心を届ける。『この子だと落ち着く』と言わせる包容力。"},
-  IDLM:{g:"heal",  av:"🐣", chara:"狭く深く、限られた相手と濃い時間を。特別扱いが上手な密着型。"},
-  ECLP:{g:"natu",  av:"🌿", chara:"近すぎず遠すぎず、丁寧さで信頼を積む。地味に一番愛される堅実派。"},
-  ECLM:{g:"natu",  av:"🍃", chara:"頑張りすぎず、でもちゃんと稼ぐ。ストレスをためない自由体質。"},
-  ICLP:{g:"natu",  av:"🌱", chara:"無理せずコツコツ長く続ける、自己管理の達人。息切れしない安定型。"},
-  ICLM:{g:"natu",  av:"💻", chara:"画面越しなら自分らしく輝ける。マイペースが武器のセルフ型。"}
-};
-function groupOf(code){ return GROUPS[(CHARA[code]||{}).g] || GROUPS.natu; }
-// 相性のいいタイプ（気の合う相棒＝内外反転／刺激をくれる相手＝働き方反転）
-function compatCodes(code){
-  const flip={E:"I",I:"E",D:"D",C:"C",H:"H",L:"L",P:"M",M:"P"};
-  const set=(i,ch)=>code.slice(0,i)+ch+code.slice(i+1);
-  return [ set(0,{E:"I",I:"E"}[code[0]]), set(3,{P:"M",M:"P"}[code[3]]) ];
-}
-// タイプ別のルック（髪型・前髪・目・口・小物・アクセントで16人を描き分け）
-// タイプごとの見た目（髪色/髪型/前髪/目/瞳色/口/衣装/衣装色/小物/アクセント）
-const LOOK = {
-  EDHP:{hc:"#ff9ec4",hb:"longwave",bg:"full", eye:"sparkle",ic:"#e34f86",mo:"open", of:"dress",     oc:"#ff5f8f",ac:"crown",     at:"sparkle"},
-  EDHM:{hc:"#ff6f6f",hb:"sidepony",bg:"side", eye:"wink",   ic:"#c0392b",mo:"open", of:"offshoulder",oc:"#ff4d6d",ac:"earring",   at:"sparkle"},
-  IDHP:{hc:"#b98cff",hb:"hime",    bg:"blunt",eye:"gentle", ic:"#7d4fd9",mo:"smile",of:"china",      oc:"#a06bff",ac:"star",      at:"none"},
-  IDHM:{hc:"#3a3346",hb:"longwave",bg:"side", eye:"sharp",  ic:"#b0426e",mo:"smirk",of:"camisole",   oc:"#4a3550",ac:"none",      at:"flame"},
-  ECHP:{hc:"#4fb3c9",hb:"bob",     bg:"blunt",eye:"gentle", ic:"#2b8aa0",mo:"smile",of:"blazer",     oc:"#3a5488",ac:"glasses",   at:"none"},
-  ECHM:{hc:"#ffd76b",hb:"highpony",bg:"split",eye:"sparkle",ic:"#e0a13a",mo:"smirk",of:"offshoulder",oc:"#4f74d6",ac:"none",      at:"bolt"},
-  ICHP:{hc:"#4a3f66",hb:"hime",    bg:"blunt",eye:"sharp",  ic:"#4f74d6",mo:"soft", of:"blouse",     oc:"#334066",ac:"none",      at:"none"},
-  ICHM:{hc:"#cdd6e6",hb:"bob",     bg:"side", eye:"sharp",  ic:"#6b7fb0",mo:"soft", of:"knit",       oc:"#8290b8",ac:"scarf",     at:"snow"},
-  EDLP:{hc:"#ffb0d1",hb:"twin",    bg:"full", eye:"sparkle",ic:"#ff6f9c",mo:"cat",  of:"frill",      oc:"#ff9dc0",ac:"heart",     at:"heart2"},
-  EDLM:{hc:"#d9a87e",hb:"longwave",bg:"full", eye:"gentle", ic:"#b07b4f",mo:"smile",of:"blouse",     oc:"#c88fd6",ac:"ribbon",    at:"none"},
-  IDLP:{hc:"#c9b3ff",hb:"longwave",bg:"blunt",eye:"closed", ic:"#9b6dd6",mo:"soft", of:"knit",       oc:"#b39ae0",ac:"flower",    at:"none"},
-  IDLM:{hc:"#ffe0b0",hb:"bob",     bg:"full", eye:"gentle", ic:"#c99a5f",mo:"soft", of:"sweater",    oc:"#b58fd6",ac:"none",      at:"none"},
-  ECLP:{hc:"#c69a6b",hb:"bob",     bg:"blunt",eye:"gentle", ic:"#8a5e3a",mo:"smile",of:"tee",        oc:"#3aae90",ac:"leaf",      at:"none"},
-  ECLM:{hc:"#7fd6a8",hb:"sidepony",bg:"split",eye:"sparkle",ic:"#3aae90",mo:"smile",of:"casual",     oc:"#4fb37f",ac:"none",      at:"none"},
-  ICLP:{hc:"#9be0c0",hb:"short",   bg:"full", eye:"closed", ic:"#3aae90",mo:"soft", of:"hoodie",     oc:"#6fc9a0",ac:"sprout",    at:"none"},
-  ICLM:{hc:"#5fc9c0",hb:"hime",    bg:"blunt",eye:"gentle", ic:"#3a9e90",mo:"soft", of:"hoodie",     oc:"#4a9e90",ac:"headphones",at:"none"}
-};
-function _shade(hex,d){ const n=parseInt(hex.slice(1),16);
-  const r=Math.max(0,Math.min(255,(n>>16)+d)), gg=Math.max(0,Math.min(255,((n>>8)&255)+d)), b=Math.max(0,Math.min(255,(n&255)+d));
-  return "#"+((r<<16)|(gg<<8)|b).toString(16).padStart(6,"0"); }
-function _spark(x,y,s){ return `<path d="M${x} ${y-s} Q${x} ${y} ${x+s} ${y} Q${x} ${y} ${x} ${y+s} Q${x} ${y} ${x-s} ${y} Q${x} ${y} ${x} ${y-s} Z" fill="#fff7c4" stroke="#ffdf85" stroke-width="1"/>`; }
-function _heart(x,y,s,f){ return `<path d="M${x} ${y+s*0.4} C${x-s} ${y-s*0.6} ${x-s*1.7} ${y+s*0.3} ${x} ${y+s} C${x+s*1.7} ${y+s*0.3} ${x+s} ${y-s*0.6} ${x} ${y+s*0.4} Z" fill="${f}"/>`; }
-function _star(cx,cy,r,f){ let p=""; for(let i=0;i<5;i++){const a=-Math.PI/2+i*2*Math.PI/5,a2=a+Math.PI/5;
-  p+=(i?"L":"M")+(cx+Math.cos(a)*r).toFixed(1)+" "+(cy+Math.sin(a)*r).toFixed(1)+"L"+(cx+Math.cos(a2)*r*0.45).toFixed(1)+" "+(cy+Math.sin(a2)*r*0.45).toFixed(1);}
-  return `<path d="${p}Z" fill="${f}" stroke="#f0a500" stroke-width="1"/>`; }
+const POWER_LABEL={S:"ナンバー級",A:"エース級",B:"人気株",C:"癒し枠"};
 
-// アニメ調バストアップ・アバター（16タイプを髪型/表情/衣装で描き分け・柔らかグラデ）
-// 画像は外部ファイル（img/CODE.jpg）を優先。読込失敗時はSVGへフォールバック
-function charaVisual(code){
-  var g=groupOf(code);
-  return `<img class="chara-img" src="img/${code}.jpg" alt="${g.name}のキャラクター（${code}）"
-    loading="lazy" decoding="async"
-    onerror="this.onerror=null;this.outerHTML=avatarSVG('${code}')">`;
+// 性格診断の追加項目（恋愛/プライベート/メンタル/あるある）
+const PERSONA_EXTRA={
+  EPAK:{love:"恋愛でも“本気”のスイッチが入ると一直線。追われるより追いたい派で、駆け引きより真っ向勝負。ただし負けず嫌いが出て、素直に甘えるのが少し苦手。",private:"オフでも向上心は消えず、気づけば自分磨きや目標づくりをしている。だらける日でも心のどこかで『このままでいいのか』と考えているタイプ。",mental:"落ち込むより悔しさが勝つタイプ。うまくいかない時は一人で立て直そうとし、弱音を人に見せない。頑張りすぎのサインは“急に無口になる”こと。",aruaru:["「どうせやるなら1番がいい」が口ぐせ","負けた悔しさをバネにこっそり努力する","人前では余裕なフリ、家で反省会"]},
+  EPAF:{love:"惚れっぽくて一途、好きになると態度に全部出る。一緒にいて楽しい人が好きだけど、本当は自分を思いきり甘やかしてくれる相手を求めている。",private:"一人の時間が続くと急に寂しくなり、つい誰かに連絡してしまう。テンションの波が大きく、ハイな日とどんより沈む日の差が激しい。",mental:"明るく振る舞うぶん、疲れは静かな時間にどっと出る。落ち込むと一気にネガティブになるが、人と話すと驚くほど早く回復する。",aruaru:["「ねえ聞いて！」から会話が始まる","楽しい約束があると一気に元気になる","一人になると急に静かで寂しがり"]},
+  EPRK:{love:"優しくて気配り上手だから好かれやすいが、本命を決めるのが苦手。嫌われたくなくて曖昧な態度になりがちで、相手を待たせてしまうことも。",private:"友達が多く誘いも多いが、断れずに予定を詰め込みすぎて疲れるタイプ。みんなの調整役になりやすい。",mental:"人の機嫌に敏感で、誰かが不機嫌だと自分のせいかと気に病む。ストレスは“気を遣いすぎた反動”でどっと来る。",aruaru:["「どっちでもいいよ〜」でつい合わせる","嫌われてないか後から気にする","気づけば場の調整役になっている"]},
+  EPRF:{love:"自然体で相手に合わせるのが得意。押しに弱く、好きになると尽くしがち。駆け引きは苦手で、気持ちがそのまま顔に出る。",private:"ゆるくマイペースで、休日はだらだら過ごすのが幸せ。頑張りアピールをしないぶん、実は周りをよく見て気を遣っている。",mental:"強く言われると流されやすく、断れずに抱え込む。疲れると“何もしたくない”モードに入り、一人でぼーっとして回復する。",aruaru:["「まあいっか」で流しがち","気づいたら相手のペースに合わせている","甘え上手だけど頼まれると断れない"]},
+  ECAK:{love:"感情表現が控えめで、好きでもクールに見られがち。でも一度心を許すと一途で誠実。言葉より行動で愛情を示すタイプ。",private:"オフは効率的に過ごしつつ、目標に向けた準備を怠らない。一人で計画を立てている時間が意外と好き。",mental:"感情を切り離して処理できるが、溜め込みやすい一面も。疲れても顔に出さないので、気づかぬうちに限界が来やすい。",aruaru:["「感情論より結果」と考えがち","本当は情に厚いのに冷たいと誤解される","一人で黙々と準備するのが好き"]},
+  ECAF:{love:"追われると冷め、追いたくなると一気に本気。束縛を嫌い、自分の時間を尊重してくれる相手と長続きする。ミステリアスさで惹きつける。",private:"一人の時間が何より大事な充電タイム。趣味や自分の世界に没頭し、群れる付き合いは最小限にしたい派。",mental:"気分の浮き沈みはあるが、一人になれば自分で立て直せる。人に合わせすぎるとストレスが溜まるので距離感が命。",aruaru:["「一人のほうが気楽」が本音","興味ないことには驚くほど無関心","マイルールを崩されるとイラッとする"]},
+  ECRK:{love:"感情を出すのが苦手で、恋愛も慎重派。軽い関係より、信頼を積み上げた深い関係を求める。尽くすより支える愛し方。",private:"オフも計画的で、無駄を嫌う。読書や自己投資など“身になる時間”を好み、だらける日でもどこか整えている。",mental:"完璧を求めるあまり自分を追い込みやすい。弱音を吐けず抱え込むタイプで、疲れると口数がさらに減る。",aruaru:["「ちゃんとしなきゃ」が口ぐせ","感情より段取りを先に考える","何を考えてるか読めないと言われる"]},
+  ECRF:{love:"簡単には心を開かず、余裕たっぷりに見える。でも本当は心から気を許せる相手を探し中。落ちにくいぶん、落ちたら深い。",private:"自分の世界と自由時間を大切にし、干渉されるのが苦手。ミステリアスに見えて、実は繊細で人をよく観察している。",mental:"余裕そうに振る舞うが、無関心を装って本音を隠しがち。ストレスは“一人になりたい”サインで出やすい。",aruaru:["「別に、大丈夫」でつい強がる","本音を見せるのに時間がかかる","余裕ありげでも内心はよく考えている"]},
+  IPAK:{love:"好きになると一直線で、相手中心の毎日に。尽くすことに幸せを感じるが、のめり込みすぎて疲れることも。一途さは唯一無二。",private:"オフでも“好きなこと・好きな人”に全力投球。趣味も恋も熱中型で、ハマると視野が狭くなりがち。",mental:"相手に尽くしすぎて自分を後回しにし、気づけば消耗している。頑張りすぎのサインは“見返りを求めて寂しくなる”こと。",aruaru:["「あなたのためなら」とつい頑張る","ハマると一直線で周りが見えない","尽くした反動でふと寂しくなる"]},
+  IPAF:{love:"気持ちがそのまま態度に出る、嘘のない恋愛派。駆け引きは大の苦手で、好きなら好きと伝えたい。その真っ直ぐさで愛される。",private:"マイペースで、感情の赴くままに動く日が多い。約束がややルーズになりがちだけど、憎めない愛嬌がある。",mental:"感情移入しやすく、人の痛みを自分ごとに感じて疲れる。落ち込むと引きずるが、好きなことに触れると立ち直る。",aruaru:["「好きなものは好き」と隠せない","気持ちが顔にすぐ出る","感動するとすぐ泣いてしまう"]},
+  IPRK:{love:"相手を支える愛し方が得意。尽くして安心感を与えるが、自分の要求は言えずに我慢しがち。頼られると弱い。",private:"人の相談に乗ることが多く、いつの間にか聞き役。自分の時間は静かに過ごして充電する内向タイプ。",mental:"人の悩みは受け止められるのに、自分の弱音は誰にも言えず抱え込む。限界まで我慢して急にダウンしやすい。",aruaru:["「わかるよ」と自然に共感してしまう","気づけば人の相談に乗っている","自分の弱音だけは言えない"]},
+  IPRF:{love:"穏やかで受け止め上手、一緒にいて落ち着く恋人タイプ。受け身なぶん、押してくれる相手と相性◎。安心できる関係を求める。",private:"のんびり過ごす時間が何より好き。自分から前に出るより、心地よい居場所でまったりしていたい。",mental:"穏やかな反面、ストレスを内に溜めやすい。無理をすると静かに元気を失うので、安心できる場所での休息が回復の鍵。",aruaru:["「一緒にいると落ち着く」と言われる","争いごとが苦手でそっと離れる","自分の居場所を無意識に探している"]},
+  ICAK:{love:"多くを語らないぶん、恋愛でも本心が伝わりにくい。でも決めた相手には一途で誠実。行動と結果で愛情を示すタイプ。",private:"一人で黙々と目標に向かう時間が好き。控えめに見えて、内側では負けたくない火が静かに燃えている。",mental:"感情を表に出さず抱え込むぶん、ストレスに気づかれにくい。頑張りすぎのサインは“さらに無口になる”こと。",aruaru:["「結果で見せる」が信条","本当は認められたいのに隠す","静かにライバル視している人がいる"]},
+  ICAF:{love:"自分の世界を大事にするぶん、恋愛も慎重。踏み込まれすぎると疲れるが、理解してくれる一人がいれば深く愛する。",private:"一人の時間と趣味の世界が生きがい。人付き合いは狭く深く、大人数より静かな空間を好む。",mental:"人といすぎると消耗するので、一人時間が回復薬。ストレスがたまると連絡を絶って“こもる”傾向がある。",aruaru:["「一人が一番落ち着く」が本音","何を考えてるか分からないと言われる","深く分かってくれる一人がいれば満足"]},
+  ICRK:{love:"派手さはないが、隣で話を聞いてくれる安心感が魅力。自分からアピールが苦手で、良さが伝わるのに時間がかかる奥手タイプ。",private:"落ち着いた時間を好み、静かな場所でくつろぐのが幸せ。目立たなくても、いると場が和む存在。",mental:"控えめゆえに我慢を溜め込みやすい。自分の魅力を過小評価しがちで、認められないと静かに落ち込む。",aruaru:["「うんうん」と聞き役に回りがち","自分の話は最後まで後回し","地味だけどいないと寂しいと言われる"]},
+  ICRF:{love:"肩の力が抜けた自然体の恋愛派。無理せず心地よい関係を好み、マイペースを尊重してくれる相手と長続きする。",private:"のんびりだらだらが至福。頑張りすぎず、自分のペースを崩されるのが何より苦手なマイペース王。",mental:"無理を続けると静かに消耗するタイプ。ストレスは“何もしたくない”に出る。ゆるく休むのが一番の回復法。",aruaru:["「無理はしない主義」","マイペースを乱されると疲れる","そばにいると癒されると言われる"]}
+};
+
+/* ===== 16タイプ 全身チビキャラ・アバター =====
+   本家16personalities風に、各タイプを全身のかわいいチビキャラで描き分け。
+   色(c1/c2)＋髪型(hair)＋小物(acc)＋表情で個性を出す。
+   外部の実写/AIイラストを使いたい場合は CHAR_IMG にURLを入れると、そちらを優先表示。 */
+const CHAR_IMG={
+  EPAK:"/EPAK.webp", EPAF:"/EPAF.webp", EPRK:"/EPRK.webp", EPRF:"/EPRF.webp",
+  ECAK:"/ECAK.webp", ECAF:"/ECAF.webp", ECRK:"/ECRK.webp", ECRF:"/ECRF.webp",
+  IPAK:"/IPAK.webp", IPAF:"/IPAF.webp", IPRK:"/IPRK.webp", IPRF:"/IPRF.webp",
+  ICAK:"/ICAK.webp", ICAF:"/ICAF.webp", ICRK:"/ICRK.webp", ICRF:"/ICRF.webp"
+}; // AI生成イラスト（WebP軽量版・女性）
+// 男性版イラスト（全16タイプ）
+const CHAR_IMG_M={
+  EPAK:"/EPAK_M.webp", EPAF:"/EPAF_M.webp", EPRK:"/EPRK_M.webp", EPRF:"/EPRF_M.webp",
+  ECAK:"/ECAK_M.webp", ECAF:"/ECAF_M.webp", ECRK:"/ECRK_M.webp", ECRF:"/ECRF_M.webp",
+  IPAK:"/IPAK_M.webp", IPAF:"/IPAF_M.webp", IPRK:"/IPRK_M.webp", IPRF:"/IPRF_M.webp",
+  ICAK:"/ICAK_M.webp", ICAF:"/ICAF_M.webp", ICRK:"/ICRK_M.webp", ICRF:"/ICRF_M.webp"
+};
+// 性別に応じて画像を選択（男性は男性版、無ければ女性版）
+function imgFor(code,g){ g=g||profile.gender; return (g==="M" && CHAR_IMG_M[code]) ? CHAR_IMG_M[code] : CHAR_IMG[code]; }
+const AVA={
+  EPAK:{c1:"#ffd24a",c2:"#ff2ea6",h:3}, EPAF:{c1:"#ff7a3c",c2:"#ff2ea6",h:4},
+  EPRK:{c1:"#ff4d7e",c2:"#a24bff",h:0}, EPRF:{c1:"#ff8ecf",c2:"#25e6ff",h:2},
+  ECAK:{c1:"#4d8cff",c2:"#25e6ff",h:5}, ECAF:{c1:"#a24bff",c2:"#2ee6a0",h:1},
+  ECRK:{c1:"#25e6ff",c2:"#4d8cff",h:5}, ECRF:{c1:"#b06bff",c2:"#ff8ecf",h:2},
+  IPAK:{c1:"#ff3d55",c2:"#ffd24a",h:0}, IPAF:{c1:"#ff6aa8",c2:"#a24bff",h:4},
+  IPRK:{c1:"#7ad9ff",c2:"#e8fbff",h:0}, IPRF:{c1:"#ffe08a",c2:"#7ad9ff",h:2},
+  ICAK:{c1:"#a24bff",c2:"#3a1d63",h:1}, ICAF:{c1:"#6c7bff",c2:"#a24bff",h:5},
+  ICRK:{c1:"#a24bff",c2:"#25e6ff",h:4}, ICRF:{c1:"#ffb24a",c2:"#ff8ecf",h:2}
+};
+// タイプごとの髪型(hair)と小物(acc)
+const CHIBI={
+  EPAK:{hair:6,acc:"crown"},  EPAF:{hair:1,acc:"star"},
+  EPRK:{hair:4,acc:"rose"},   EPRF:{hair:1,acc:"balloon"},
+  ECAK:{hair:3,acc:"glasses"},ECAF:{hair:2,acc:"cards"},
+  ECRK:{hair:0,acc:"glasses"},ECRF:{hair:4,acc:"cat"},
+  IPAK:{hair:3,acc:"heart"},  IPAF:{hair:2,acc:"letter"},
+  IPRK:{hair:0,acc:"note"},   IPRF:{hair:4,acc:"halo"},
+  ICAK:{hair:0,acc:"spark"},  ICAF:{hair:0,acc:"moon"},
+  ICRK:{hair:2,acc:"crystal"},ICRF:{hair:5,acc:"coffee"}
+};
+// 5角形スター生成
+function starPath(cx,cy,r,col){
+  var p="";for(var i=0;i<10;i++){var ang=Math.PI/5*i-Math.PI/2;var rr=(i%2)?r*0.45:r;p+=(i?"L":"M")+(cx+rr*Math.cos(ang)).toFixed(1)+" "+(cy+rr*Math.sin(ang)).toFixed(1);}
+  return '<path d="'+p+'Z" fill="'+col+'"/>';
 }
-// 保存カード用の画像データ（data URI）は必要になった時だけ遅延読込（初期表示を軽くする）
-var _charaImgP=null;
-function ensureCharaImages(){
-  if(window.CHARA_IMG) return Promise.resolve();
-  if(_charaImgP) return _charaImgP;
-  _charaImgP=new Promise(function(res){
-    var s=document.createElement("script"); s.src="chara-images.js";
-    s.onload=function(){res();}; s.onerror=function(){res();};
-    document.head.appendChild(s);
-  });
-  return _charaImgP;
+// 髪型（back=後ろ髪＋テール等、front=前髪＋サイド）
+function hairPaths(h,H,c1){
+  var BANGS='<path d="M120 50 C96 50 82 66 80 96 C92 76 104 74 120 74 C136 74 148 76 160 96 C158 66 144 50 120 50 Z" fill="'+H+'"/>';
+  var SIDE='<path d="M80 92 C78 118 82 142 88 152 C85 130 85 108 90 92 Z" fill="'+H+'"/><path d="M160 92 C162 118 158 142 152 152 C155 130 155 108 150 92 Z" fill="'+H+'"/>';
+  var BACKL='<path d="M76 98 C74 58 94 46 120 46 C146 46 166 58 166 98 C166 148 160 178 158 196 L138 196 C144 156 144 116 140 104 C135 86 130 80 120 80 C110 80 105 86 100 104 C96 116 96 156 102 196 L82 196 C80 178 76 148 76 98 Z" fill="'+H+'"/>';
+  var BACKB='<path d="M78 98 C76 60 96 48 120 48 C144 48 162 60 162 98 C162 122 158 136 152 146 L138 146 C144 126 142 112 138 104 C134 88 130 80 120 80 C110 80 106 88 102 104 C98 112 96 126 102 146 L88 146 C82 136 78 122 78 98 Z" fill="'+H+'"/>';
+  switch(h){
+    case 1: return {back:BACKB+'<path d="M82 96 C58 104 50 146 62 188 C72 168 82 152 98 146 C90 126 84 108 82 96 Z" fill="'+H+'"/><path d="M158 96 C182 104 190 146 178 188 C168 168 158 152 142 146 C150 126 156 108 158 96 Z" fill="'+H+'"/>',front:BANGS+'<circle cx="84" cy="106" r="7" fill="'+c1+'"/><circle cx="156" cy="106" r="7" fill="'+c1+'"/>'};
+    case 2: return {back:BACKB,front:BANGS+SIDE};
+    case 3: return {back:BACKB+'<path d="M156 92 C184 100 192 150 176 200 C162 178 152 150 142 136 C150 120 154 104 156 92 Z" fill="'+H+'"/>',front:BANGS+'<circle cx="150" cy="96" r="6" fill="'+c1+'"/>'};
+    case 4: return {back:'<path d="M76 98 C74 58 94 46 120 46 C146 46 166 58 166 98 C166 150 160 180 164 198 C155 194 150 202 142 196 C144 156 144 116 140 104 C135 86 130 80 120 80 C110 80 105 86 100 104 C96 116 96 156 98 196 C90 202 85 194 76 198 C80 180 76 150 76 98 Z" fill="'+H+'"/>',front:BANGS+SIDE};
+    case 5: return {back:'<path d="M80 96 C78 60 98 50 120 50 C142 50 160 60 160 96 C160 106 158 116 156 122 C152 100 144 88 120 88 C96 88 88 100 84 122 C82 116 80 106 80 96 Z" fill="'+H+'"/>',front:'<path d="M120 52 C98 52 84 68 82 94 C94 78 106 78 120 78 C134 78 146 78 158 94 C156 68 142 52 120 52 Z" fill="'+H+'"/>'};
+    case 6: return {back:BACKB,front:BANGS+'<circle cx="120" cy="46" r="15" fill="'+H+'"/><circle cx="120" cy="60" r="5" fill="'+c1+'"/>'};
+    default: return {back:BACKL,front:BANGS+SIDE};
+  }
 }
-// タイプ名（4文字）の早見表
-function codeLegendHtml(){
-  const rows=[
-    {p:"1", cap:"対人エネルギー", pairs:[["E","アクティブ外向・人といると元気"],["I","じっくり内向・ひとりで充電"]]},
-    {p:"2", cap:"お客さんとの距離感", pairs:[["D","密着・恋人型で深く迫る"],["C","さっぱりプロで割り切る"]]},
-    {p:"3", cap:"稼ぎ方・接触度", pairs:[["H","高単価・ガッと集中して稼ぐ"],["L","ライト・無理なく安定して稼ぐ"]]},
-    {p:"4", cap:"働き方・シフト", pairs:[["P","計画的・リピーターを育てる"],["M","自由・スポットで動く"]]}
-  ];
-  return `<div class="ref-sec">
-    <div class="sec-title">🔠 タイプ名の見かた（早見表）</div>
-    <p class="ref-lead">タイプ名の<b>4つの文字</b>が、あなたの接客スタイルを表します。<br>例：<b>EDHP</b> ＝ 外向(E)×密着(D)×高単価(H)×計画(P)。</p>
-    <div class="legend">${rows.map(r=>`
-      <div class="legend-row"><div class="legend-pos">${r.p}</div>
-      <div class="legend-body"><div class="legend-cap">${r.p}文字目・${r.cap}</div>
-      ${r.pairs.map(pr=>`<span class="lg-pair"><b>${pr[0]}</b> ${pr[1]}</span>`).join("")}</div></div>`).join("")}
-    </div></div>`;
+// 小物（クラウン・星・薔薇など）
+function accSVG(k,c1,c2,H){
+  switch(k){
+    case "crown": return '<path d="M96 58 L104 40 L112 54 L120 36 L128 54 L136 40 L144 58 Z" fill="#ffd24a" stroke="#ff9a00" stroke-width="1.5" stroke-linejoin="round"/><circle cx="120" cy="46" r="3" fill="#ff2ea6"/><circle cx="105" cy="52" r="2" fill="#25e6ff"/><circle cx="135" cy="52" r="2" fill="#25e6ff"/>';
+    case "star": return starPath(152,176,13,"#ffd24a")+starPath(58,118,7,c2);
+    case "rose": return '<circle cx="120" cy="158" r="8" fill="#ff3d6e"/><circle cx="117" cy="156" r="4" fill="#ff92ab"/><path d="M128 160 C136 158 140 164 138 170 C132 168 129 164 128 160 Z" fill="#2ee6a0"/>';
+    case "balloon": return '<path d="M152 178 C154 164 152 148 152 136" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.5"/><path d="M152 120 C152 112 160 108 164 114 C168 108 176 112 176 120 C176 130 164 138 152 146 C152 138 152 128 152 120 Z" fill="'+c1+'"/>';
+    case "glasses": return '<circle cx="105" cy="100" r="13" fill="none" stroke="#2a1533" stroke-width="2.4"/><circle cx="135" cy="100" r="13" fill="none" stroke="#2a1533" stroke-width="2.4"/><path d="M118 100 H122" stroke="#2a1533" stroke-width="2.4"/>';
+    case "cards": return '<g transform="translate(150,178)"><rect x="-8" y="-14" width="15" height="22" rx="3" fill="#fff" stroke="'+c2+'" transform="rotate(-18)"/><rect x="-4" y="-15" width="15" height="22" rx="3" fill="#fff" stroke="'+c2+'"/><rect x="0" y="-14" width="15" height="22" rx="3" fill="#fff" stroke="'+c2+'" transform="rotate(18)"/></g>';
+    case "cat": return '<path d="M90 66 L84 42 L106 58 Z" fill="'+H+'"/><path d="M93 60 L90 48 L101 57 Z" fill="#ff9bb5"/><path d="M150 66 L156 42 L134 58 Z" fill="'+H+'"/><path d="M147 60 L150 48 L139 57 Z" fill="#ff9bb5"/>';
+    case "heart": return '<path d="M168 76 C168 70 175 67 179 72 C183 67 190 70 190 76 C190 84 179 90 179 90 C179 90 168 84 168 76 Z" fill="'+c1+'"/>';
+    case "letter": return '<g transform="translate(140,168)"><rect x="0" y="0" width="26" height="18" rx="2" fill="#fff" stroke="'+c2+'"/><path d="M0 2 L13 11 L26 2" fill="none" stroke="'+c2+'"/></g><path d="M170 60 C170 55 176 53 179 57 C182 53 188 55 188 60 C188 67 179 72 179 72 C179 72 170 67 170 60 Z" fill="'+c1+'"/>';
+    case "note": return '<g fill="'+c2+'"><ellipse cx="166" cy="94" rx="6" ry="5"/><rect x="171" y="70" width="3.4" height="24"/><ellipse cx="180" cy="90" rx="6" ry="5"/><rect x="185" y="66" width="3.4" height="24"/><path d="M171 70 L188 66 L188 72 L171 76 Z"/></g>';
+    case "halo": return '<ellipse cx="120" cy="42" rx="26" ry="7" fill="none" stroke="#ffe08a" stroke-width="4"/>';
+    case "moon": return '<path d="M60 58 A17 17 0 1 0 60 92 A13 13 0 1 1 60 58 Z" fill="#ffe08a"/>'+starPath(182,72,6,"#ffffff");
+    case "crystal": return '<circle cx="120" cy="172" r="16" fill="'+c2+'" fill-opacity="0.45" stroke="'+c2+'"/><circle cx="114" cy="167" r="4" fill="#fff" opacity="0.8"/><path d="M104 186 h32 l-4 9 h-24 Z" fill="#3a1d63"/>';
+    case "coffee": return '<g transform="translate(140,166)"><rect x="0" y="4" width="20" height="16" rx="3" fill="#fff" stroke="'+c2+'"/><path d="M20 8 h4 a4 4 0 0 1 0 8 h-4" fill="none" stroke="'+c2+'"/><path d="M6 0 q3 -3 0 -6 M12 0 q3 -3 0 -6" fill="none" stroke="#fff" stroke-opacity="0.7"/></g>';
+    default: return starPath(58,116,7,c2)+starPath(182,150,6,"#ffd24a")+starPath(176,72,5,"#ffffff");
+  }
 }
-// 16タイプ一覧
-function allTypesHtml(current){
-  const order=["temp","strat","heal","natu"];
-  const body=order.map(gk=>{
-    const G=GROUPS[gk];
-    const codes=Object.keys(CHARA).filter(c=>CHARA[c].g===gk);
-    return `<div class="tg-group"><div class="tg-gh" style="color:${G.color}">${G.emoji} ${G.name}</div>
-      <div class="typegrid">${codes.map(c=>{
-        const T=TYPES[c];
-        const thumb=`<img class="tg-thumb" src="img/${c}.jpg" alt="${T.n}" loading="lazy" decoding="async"
-          onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('div'),{className:'tg-thumb tg-emo',textContent:'${CHARA[c].av}'}))">`;
-        const me = c===current? `<span class="tg-you">あなた</span>`:"";
-        return `<div class="tg-item${c===current?' on':''}" style="border-left-color:${G.color}">
-          ${thumb}<div class="tg-meta"><div class="tg-code" style="color:${G.color}">${c.split("").join(" ")}${me}</div>
-          <div class="tg-name">${T.n}</div></div></div>`;
-      }).join("")}</div></div>`;
+function avatarSVG(code,px,g){
+  px=px||200;
+  if(imgFor(code,g)) return '<img src="'+imgFor(code,g)+'" width="'+px+'" height="'+px+'" loading="lazy" decoding="async" alt="'+code+' タイプのキャラクター" style="border-radius:16%;object-fit:cover">';
+  const a=AVA[code]||{c1:"#ff2ea6",c2:"#a24bff"};
+  const cfg=CHIBI[code]||{hair:0,acc:"spark"};
+  const emoji=(TYPES[code]&&TYPES[code].emoji)||"✦";
+  const id=code; // グラデid衝突回避用
+  const H='url(#hair'+id+')';
+  const skin="#ffe1d0";
+  const hp=hairPaths(cfg.hair,H,a.c1);
+  return '<svg width="'+px+'" height="'+px+'" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+code+' タイプのキャラクター">'+
+    '<defs>'+
+      '<radialGradient id="bg'+id+'" cx="50%" cy="38%" r="65%"><stop offset="0" stop-color="'+a.c1+'" stop-opacity="0.5"/><stop offset="1" stop-color="'+a.c1+'" stop-opacity="0"/></radialGradient>'+
+      '<linearGradient id="ring'+id+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+a.c1+'"/><stop offset="1" stop-color="'+a.c2+'"/></linearGradient>'+
+      '<linearGradient id="hair'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+a.c1+'"/><stop offset="1" stop-color="'+a.c2+'"/></linearGradient>'+
+      '<linearGradient id="dress'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+a.c2+'"/><stop offset="1" stop-color="#180a2e"/></linearGradient>'+
+    '</defs>'+
+    '<rect x="6" y="6" width="228" height="228" rx="34" fill="#0b0512"/>'+
+    '<rect x="6" y="6" width="228" height="228" rx="34" fill="url(#bg'+id+')"/>'+
+    hp.back+
+    '<rect x="108" y="192" width="10" height="30" rx="5" fill="'+skin+'"/>'+
+    '<rect x="122" y="192" width="10" height="30" rx="5" fill="'+skin+'"/>'+
+    '<ellipse cx="112" cy="224" rx="9" ry="4.5" fill="'+a.c1+'"/>'+
+    '<ellipse cx="128" cy="224" rx="9" ry="4.5" fill="'+a.c1+'"/>'+
+    '<rect x="113" y="128" width="14" height="16" rx="5" fill="'+skin+'"/>'+
+    '<path d="M104 142 L136 142 C150 144 156 168 158 200 L82 200 C84 168 90 144 104 142 Z" fill="url(#dress'+id+')" stroke="'+a.c1+'" stroke-opacity="0.5"/>'+
+    '<path d="M106 148 C94 158 88 176 87 190" fill="none" stroke="'+skin+'" stroke-width="9" stroke-linecap="round"/>'+
+    '<path d="M134 148 C146 158 152 176 153 190" fill="none" stroke="'+skin+'" stroke-width="9" stroke-linecap="round"/>'+
+    '<circle cx="86" cy="191" r="5.5" fill="'+skin+'"/><circle cx="154" cy="191" r="5.5" fill="'+skin+'"/>'+
+    '<circle cx="120" cy="96" r="42" fill="'+skin+'"/>'+
+    '<ellipse cx="100" cy="112" rx="6" ry="3.4" fill="#ff9bb5" opacity="0.55"/>'+
+    '<ellipse cx="140" cy="112" rx="6" ry="3.4" fill="#ff9bb5" opacity="0.55"/>'+
+    '<ellipse cx="105" cy="100" rx="8.5" ry="11" fill="#241033"/>'+
+    '<ellipse cx="135" cy="100" rx="8.5" ry="11" fill="#241033"/>'+
+    '<ellipse cx="105" cy="101" rx="6" ry="8.5" fill="'+a.c2+'"/>'+
+    '<ellipse cx="135" cy="101" rx="6" ry="8.5" fill="'+a.c2+'"/>'+
+    '<circle cx="102.5" cy="97" r="3" fill="#fff"/><circle cx="132.5" cy="97" r="3" fill="#fff"/>'+
+    '<circle cx="107" cy="104" r="1.6" fill="#fff" opacity="0.85"/><circle cx="137" cy="104" r="1.6" fill="#fff" opacity="0.85"/>'+
+    '<path d="M114 116 Q120 122 126 116" fill="none" stroke="#c25a6b" stroke-width="2.2" stroke-linecap="round"/>'+
+    hp.front+
+    accSVG(cfg.acc,a.c1,a.c2,H)+
+    '<rect x="6" y="6" width="228" height="228" rx="34" fill="none" stroke="url(#ring'+id+')" stroke-width="4"/>'+
+    '<rect x="6" y="6" width="228" height="228" rx="34" fill="none" stroke="'+a.c1+'" stroke-opacity="0.18" stroke-width="9"/>'+
+    '<circle cx="196" cy="44" r="21" fill="#0c0718" stroke="url(#ring'+id+')" stroke-width="2.5"/>'+
+    '<text x="196" y="45" font-size="23" text-anchor="middle" dominant-baseline="central">'+emoji+'</text>'+
+    '<circle cx="30" cy="60" r="2.6" fill="'+a.c2+'"/>'+
+    '<circle cx="34" cy="182" r="2.2" fill="'+a.c1+'"/>'+
+    '<circle cx="208" cy="200" r="2.4" fill="#ffd24a"/>'+
+    '</svg>';
+}
+const codes=["EPAK","EPAF","EPRK","EPRF","ECAK","ECAF","ECRK","ECRF","IPAK","IPAF","IPRK","IPRF","ICAK","ICAF","ICRK","ICRF"];
+
+// 軸ごとの性質（相性理由の生成に使用）
+const AXDESC={
+  EI:{E:"場を華やかに回す外交派",I:"1対1でじっくり深める密着派"},
+  PC:{P:"感情と情熱で動く人",C:"計算と冷静さで動く人"},
+  AR:{A:"自分から攻める積極派",R:"相手を受け止める聞き役"},
+  KF:{K:"計画的に積み上げる努力家",F:"マイペースに自由に動く人"}
+};
+const AX_ORDER=["EI","PC","AR","KF"];
+// バー表示用の短いラベル
+const POLE_SHORT={
+  EI:{E:"外交派",I:"密着派"},
+  PC:{P:"情熱型",C:"計算型"},
+  AR:{A:"攻め型",R:"受け型"},
+  KF:{K:"計画型",F:"自由型"}
+};
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+// 各軸の傾向をバーで描画（scoresが無い＝シェア閲覧時は非表示）
+function renderScores(scores){
+  const sec=document.getElementById("rscoresec");
+  if(!scores){sec.style.display="none";return;}
+  sec.style.display="";
+  const box=document.getElementById("rscore");
+  box.innerHTML=AX_ORDER.map(k=>{
+    const sum=scores[k];                    // -10..+10
+    const plusPct=Math.round((sum+10)/20*100); // プラス極の割合
+    const domPlus=sum>=0;
+    const domName=POLE_SHORT[k][domPlus?AXES[k].plus:AXES[k].minus];
+    const domPct=domPlus?plusPct:100-plusPct;
+    const balanced=Math.abs(sum)<=1;
+    return '<div class="axrow"><div class="axhead"><span>'+AXES[k].label+'</span>'+
+      '<b>'+domName+' '+domPct+'%'+(balanced?'<em>ほぼ互角</em>':'')+'</b></div>'+
+      '<div class="axbar"><i style="width:'+plusPct+'%"></i></div>'+
+      '<div class="axpoles"><small>'+POLE_SHORT[k][AXES[k].plus]+'</small>'+
+      '<small>'+POLE_SHORT[k][AXES[k].minus]+'</small></div></div>';
   }).join("");
-  return `<details class="typelist"><summary>🗂 16タイプすべてを見る</summary>
-    <div class="tl-body">${body}</div></details>`;
 }
-function avatarSVG(code){
-  const L=LOOK[code]||LOOK.ECLP, g=groupOf(code), S=code;
-  const hc=L.hc, hL=_shade(hc,52), hD=_shade(hc,-26), hLine=_shade(hc,-40);
-  const oc=L.oc, oL=_shade(oc,30), oD=_shade(oc,-26);
-  const lash="#3a2836", brow=_shade(hc,-18);
-  // --- 後ろ髪 ---
-  const hairBack=(s)=>{ switch(s){
-    case "longwave": return `<path d="M56 112 Q44 52 120 46 Q196 52 184 112 L196 250 Q172 262 152 242 Q150 262 128 252 Q120 266 112 252 Q88 262 88 242 Q68 262 44 250 Z" fill="url(#hair${S})"/><path d="M70 78 Q60 150 78 226" stroke="${hLine}" stroke-width="5" fill="none" opacity=".5"/><path d="M170 78 Q180 150 162 226" stroke="${hLine}" stroke-width="5" fill="none" opacity=".5"/>`;
-    case "bob": return `<path d="M58 118 Q48 52 120 46 Q192 52 182 118 L178 182 Q120 166 62 182 Z" fill="url(#hair${S})"/>`;
-    case "short": return `<path d="M60 118 Q52 56 120 50 Q188 56 180 118 L178 158 Q120 146 62 158 Z" fill="url(#hair${S})"/>`;
-    case "hime": return `<path d="M54 112 Q50 52 120 46 Q190 52 186 112 L186 250 L160 250 L160 122 Q120 108 80 122 L80 250 L54 250 Z" fill="url(#hair${S})"/><path d="M67 118 L67 246 M173 118 L173 246" stroke="${hLine}" stroke-width="4" opacity=".4"/>`;
-    case "twin": return `<path d="M58 118 Q48 52 120 46 Q192 52 182 118 L178 176 Q120 160 62 176 Z" fill="url(#hair${S})"/><path d="M60 128 Q24 156 38 236 Q66 228 78 168 Z" fill="url(#hair${S})"/><path d="M180 128 Q216 156 202 236 Q174 228 162 168 Z" fill="url(#hair${S})"/><circle cx="66" cy="132" r="9" fill="${oc}"/><circle cx="174" cy="132" r="9" fill="${oc}"/>`;
-    case "sidepony": return `<path d="M58 116 Q48 52 120 46 Q192 52 182 116 L178 176 Q120 160 62 176 Z" fill="url(#hair${S})"/><path d="M176 100 Q222 140 202 244 Q180 244 168 182 Q160 138 168 110 Z" fill="url(#hair${S})"/><path d="M180 118 Q206 152 196 224" stroke="${hLine}" stroke-width="4" fill="none" opacity=".45"/><circle cx="174" cy="108" r="9" fill="${oc}"/>`;
-    case "highpony": return `<path d="M58 118 Q48 52 120 46 Q192 52 182 118 L178 176 Q120 160 62 176 Z" fill="url(#hair${S})"/><path d="M150 40 Q214 54 206 150 Q188 150 168 92 Q150 60 150 48 Z" fill="url(#hair${S})"/><circle cx="150" cy="46" r="9" fill="${oc}"/>`;
-    default: return ""; } };
-  // --- 前髪 ---
-  const bangs=(s)=>{ const b=(d)=>`<path d="${d}" fill="url(#hair${S})"/>`; switch(s){
-    case "full":  return b("M62 104 Q60 56 120 50 Q180 56 178 104 Q176 74 148 72 Q138 98 124 74 Q116 98 108 74 Q100 98 92 74 Q64 74 62 104 Z");
-    case "split": return b("M62 104 Q60 56 120 50 Q180 56 178 104 Q172 74 140 72 Q130 92 120 68 Q110 92 100 72 Q68 74 62 104 Z");
-    case "side":  return b("M62 106 Q60 56 120 50 Q180 56 178 104 Q178 68 132 68 Q104 68 92 104 Q74 116 62 104 Z");
-    case "blunt": return b("M64 98 Q64 56 120 52 Q176 56 176 98 Q176 78 120 78 Q64 78 64 98 Z");
-    default: return ""; } };
-  // 顔まわりの毛束（サイド）
-  const sideLocks=`<path d="M66 100 Q58 156 76 198 L88 194 Q72 154 78 106 Z" fill="url(#hair${S})"/><path d="M174 100 Q182 156 164 198 L152 194 Q168 154 162 106 Z" fill="url(#hair${S})"/>`;
-  // --- 目 ---
-  const eye=(x)=>{ const y=120, st=L.eye;
-    if(st==="closed") return `<path d="M${x-14} ${y+3} Q${x} ${y-9} ${x+14} ${y+3}" stroke="${lash}" stroke-width="4.6" fill="none" stroke-linecap="round"/><path d="M${x-12} ${y+6} l-3 4 M${x} ${y+7} l0 5 M${x+12} ${y+6} l3 4" stroke="${lash}" stroke-width="1.8" stroke-linecap="round"/>`;
-    const sharp=st==="sharp";
-    const topY=sharp?(y-13):(y-15), rY=sharp?(y-6):(y-1), botY=sharp?(y+9):(y+13);
-    const iR=sharp?9.5:11.4, iY=sharp?(y-1.5):y;
-    const wid=`M${x-16} ${y-1} Q${x} ${topY} ${x+16} ${rY} Q${x} ${botY} ${x-16} ${y-1} Z`;
-    return `<path d="${wid}" fill="#fdfbff"/>
-      <circle cx="${x}" cy="${iY}" r="${iR}" fill="url(#iris${S})"/>
-      <ellipse cx="${x}" cy="${iY+1}" rx="${iR*0.42}" ry="${iR*0.46}" fill="#241a2b"/>
-      <circle cx="${x-3.6}" cy="${iY-4.5}" r="3.3" fill="#fff"/>
-      <circle cx="${x+4}" cy="${iY+3.5}" r="1.8" fill="#fff" opacity=".85"/>
-      <path d="M${x-17} ${y-2} Q${x} ${topY-2} ${x+17} ${rY-1}" stroke="${lash}" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <path d="M${x+13} ${rY-2} q5 -1 8 2" stroke="${lash}" stroke-width="3.2" fill="none" stroke-linecap="round"/>
-      <path d="M${x-15} ${botY-2} Q${x} ${botY+2} ${x+13} ${botY-3}" stroke="#e6a58f" stroke-width="1.5" fill="none" opacity=".7"/>`; };
-  let eyes;
-  if(L.eye==="wink") eyes = eye(100) + `<path d="M126 122 Q140 112 154 122" stroke="${lash}" stroke-width="4.6" fill="none" stroke-linecap="round"/><path d="M128 125 l-2 4 M154 125 l2 4" stroke="${lash}" stroke-width="1.8" stroke-linecap="round"/>`;
-  else eyes = eye(100) + eye(140);
-  // --- 眉 ---
-  const oneBrow=(x)=> L.eye==="sharp"
-    ? `<path d="M${x-12} ${112-16} L${x+12} ${118-16}" stroke="${brow}" stroke-width="3.2" fill="none" stroke-linecap="round"/>`
-    : `<path d="M${x-12} ${104-8} Q${x} ${100-8} ${x+12} ${106-8}" stroke="${brow}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
-  const brows = oneBrow(100)+oneBrow(140);
-  // --- 口 ---
-  const mouth=(()=>{ switch(L.mo){
-    case "open":  return `<path d="M108 150 Q120 168 132 150 Q120 158 108 150 Z" fill="#d64c72"/><path d="M113 154 Q120 158 127 154 Z" fill="#ff9bb0"/>`;
-    case "smile": return `<path d="M110 151 Q120 162 130 151" stroke="#d5557a" stroke-width="3.8" fill="none" stroke-linecap="round"/>`;
-    case "smirk": return `<path d="M113 152 Q122 160 132 149" stroke="#d5557a" stroke-width="3.8" fill="none" stroke-linecap="round"/>`;
-    case "cat":   return `<path d="M109 150 Q115 156 120 150 Q125 156 131 150" stroke="#d5557a" stroke-width="3.4" fill="none" stroke-linecap="round"/>`;
-    default:      return `<path d="M113 151 Q120 157 127 151" stroke="#d5557a" stroke-width="3.4" fill="none" stroke-linecap="round"/>`; } })();
-  // --- 衣装（バストアップ） ---
-  const outfit=(()=>{ const base=`<path d="M50 280 Q56 214 120 204 Q184 214 190 280 Z" fill="url(#cloth${S})"/>`;
-    switch(L.of){
-    case "dress": return base+`<path d="M100 210 Q120 228 140 210 L148 232 Q120 250 92 232 Z" fill="${oL}"/><path d="M104 206 L110 232 M136 206 L130 232" stroke="${oL}" stroke-width="6" stroke-linecap="round"/><circle cx="120" cy="224" r="4" fill="#fff"/>`;
-    case "offshoulder": return `<path d="M46 280 Q54 220 120 206 Q186 220 194 280 Z" fill="url(#skin${S})"/><path d="M78 280 L72 244 Q120 234 168 244 L162 280 Z" fill="url(#cloth${S})"/><path d="M74 246 Q120 236 166 246" stroke="${oL}" stroke-width="3" fill="none"/>`;
-    case "china": return base+`<path d="M102 206 Q120 216 138 206 L140 224 Q120 230 100 224 Z" fill="${oL}"/><circle cx="124" cy="230" r="3" fill="#ffe6a0"/><circle cx="130" cy="240" r="3" fill="#ffe6a0"/><path d="M120 230 L120 280" stroke="${oD}" stroke-width="2.5" opacity=".5"/>`;
-    case "camisole": return `<path d="M46 280 Q54 222 120 208 Q186 222 194 280 Z" fill="url(#skin${S})"/><path d="M98 214 L92 250 M142 214 L148 250" stroke="${oL}" stroke-width="4" stroke-linecap="round"/><path d="M84 280 L88 250 Q120 242 152 250 L156 280 Z" fill="url(#cloth${S})"/><path d="M88 250 Q120 244 152 250" stroke="${_shade(oc,40)}" stroke-width="2.5" fill="none" opacity=".7"/>`;
-    case "blazer": return base+`<path d="M110 208 L88 244 L110 250 Z" fill="${oL}"/><path d="M130 208 L152 244 L130 250 Z" fill="${oL}"/><path d="M110 210 Q120 222 130 210 L130 280 L110 280 Z" fill="#fefefe"/><path d="M114 224 L120 236 L126 224 Z" fill="${_shade(oc,-40)}"/>`;
-    case "blouse": return base.replace(`url(#cloth${S})`,"#fbf7fb")+`<path d="M108 208 L96 230 L112 226 Z" fill="#fff" stroke="${oL}" stroke-width="1.5"/><path d="M132 208 L144 230 L128 226 Z" fill="#fff" stroke="${oL}" stroke-width="1.5"/><g transform="translate(120,228)"><path d="M0 0 L-15 -9 L-15 9 Z" fill="${oc}"/><path d="M0 0 L15 -9 L15 9 Z" fill="${oc}"/><circle r="5" fill="${oD}"/></g>`;
-    case "knit": return base+`<path d="M100 210 Q120 224 140 210" stroke="${oL}" stroke-width="7" fill="none"/><g stroke="${oD}" stroke-width="1.6" opacity=".5"><path d="M78 236 l6 12 M98 244 l6 12 M136 244 l6 12 M156 236 l6 12"/></g>`;
-    case "sweater": return base+`<path d="M100 204 Q120 214 140 204 L140 226 Q120 234 100 226 Z" fill="${oL}"/><path d="M100 226 Q120 234 140 226" stroke="${oD}" stroke-width="2" fill="none"/>`;
-    case "frill": return base+`<path d="M88 226 q9 -12 18 0 q9 -12 18 0 q9 -12 18 0" fill="none" stroke="${oL}" stroke-width="6" stroke-linecap="round"/><path d="M96 214 Q120 226 144 214" stroke="${_shade(oc,45)}" stroke-width="3" fill="none"/>`;
-    case "tee": return base+`<path d="M102 210 Q120 224 138 210" stroke="${oD}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
-    case "casual": return base+`<path d="M104 210 L120 236 L136 210" stroke="${oD}" stroke-width="5" fill="none" stroke-linejoin="round"/>`;
-    case "hoodie": return `<path d="M74 214 Q120 198 166 214 L172 250 Q120 236 68 250 Z" fill="${oL}"/>`+base+`<path d="M108 210 L104 246 M132 210 L136 246" stroke="#fafafa" stroke-width="4" stroke-linecap="round"/><path d="M100 212 Q120 222 140 212" stroke="${oD}" stroke-width="4" fill="none"/>`;
-    default: return base; } })();
-  // --- 小物 ---
-  const acc=(()=>{ switch(L.ac){
-    case "crown": return `<path d="M92 52 L100 26 L112 46 L120 22 L128 46 L140 26 L148 52 Q120 44 92 52 Z" fill="#ffcf4a" stroke="#eaa41c" stroke-width="2"/><circle cx="120" cy="30" r="3.6" fill="#ff5f8f"/><circle cx="102" cy="40" r="2.4" fill="#5fc8ff"/><circle cx="138" cy="40" r="2.4" fill="#5fc8ff"/>`;
-    case "glasses": return `<g fill="none" stroke="#3a3550" stroke-width="3.2"><rect x="80" y="106" width="38" height="28" rx="12"/><rect x="122" y="106" width="38" height="28" rx="12"/><path d="M118 120 h4"/></g>`;
-    case "earring": return `<circle cx="66" cy="150" r="4.5" fill="#ffd24a" stroke="#eaa41c" stroke-width="1"/><circle cx="174" cy="150" r="4.5" fill="#ffd24a" stroke="#eaa41c" stroke-width="1"/>`;
-    case "ribbon": return `<g transform="translate(78,86)"><path d="M0 0 L-20 -13 L-20 13 Z" fill="${oc}"/><path d="M0 0 L20 -13 L20 13 Z" fill="${oc}"/><circle r="6.5" fill="${oD}"/></g>`;
-    case "heart": return _heart(80,74,8,"#ff6f9c");
-    case "star": return _star(80,72,11,"#ffd24a");
-    case "flower": return `<g transform="translate(80,80)"><circle r="3.6" fill="#ffd24a"/>${[0,72,144,216,288].map(a=>`<ellipse cx="${(Math.cos(a*Math.PI/180)*8).toFixed(1)}" cy="${(Math.sin(a*Math.PI/180)*8).toFixed(1)}" rx="5" ry="3.4" fill="#ff9dc0" transform="rotate(${a})"/>`).join("")}</g>`;
-    case "leaf": return `<g transform="translate(80,76) rotate(-28)"><path d="M0 0 Q12 -9 24 0 Q12 9 0 0 Z" fill="#5fc27e"/><path d="M3 0 H21" stroke="#3f8f5a" stroke-width="1.4"/></g>`;
-    case "sprout": return `<g transform="translate(120,46)"><rect x="-2" y="0" width="4" height="13" rx="2" fill="#5fa06a"/><path d="M0 6 Q-16 2 -14 -10 Q-2 -8 0 4 Z" fill="#5fc27e"/><path d="M0 6 Q16 2 14 -10 Q2 -8 0 4 Z" fill="#7ad197"/></g>`;
-    case "headphones": return `<path d="M64 116 Q64 42 120 42 Q176 42 176 116" fill="none" stroke="#3f4a63" stroke-width="8"/><rect x="52" y="108" width="22" height="36" rx="10" fill="#3f4a63"/><rect x="166" y="108" width="22" height="36" rx="10" fill="#3f4a63"/><rect x="57" y="113" width="12" height="26" rx="6" fill="${oc}"/><rect x="171" y="113" width="12" height="26" rx="6" fill="${oc}"/>`;
-    case "scarf": return `<path d="M92 190 Q120 204 148 190 L152 210 Q120 222 88 210 Z" fill="${oD}"/>`;
-    default: return ""; } })();
-  // --- アクセント ---
-  const acat=(()=>{ switch(L.at){
-    case "sparkle": return _spark(202,54,10)+_spark(216,96,6)+_spark(34,150,8);
-    case "bolt": return `<path d="M204 40 l-18 34 l13 0 l-11 30 l30 -42 l-14 0 l12 -22 Z" fill="#ffd24a" stroke="#eaa41c" stroke-width="1.4"/>`;
-    case "snow": return `<g fill="#cfe0ff">${[[200,52],[212,88],[30,66],[36,168]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="3.6"/>`).join("")}</g>`;
-    case "flame": return `<path d="M32 214 Q20 192 35 180 Q31 202 46 196 Q56 182 46 168 Q72 186 60 218 Z" fill="#ff8a5c" opacity=".85"/>`;
-    case "heart2": return _heart(204,58,8,"#ff9dc0")+_heart(36,150,7,"#ff9dc0");
-    default: return ""; } })();
-  return `<svg class="chara-svg" viewBox="0 0 240 280" width="240" height="280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${g.name}のキャラクター（${code}）">
-    <defs>
-      <radialGradient id="bg${S}" cx="50%" cy="34%" r="80%"><stop offset="0" stop-color="#fffdff"/><stop offset="1" stop-color="${g.soft}"/></radialGradient>
-      <linearGradient id="hair${S}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${hL}"/><stop offset=".55" stop-color="${hc}"/><stop offset="1" stop-color="${hD}"/></linearGradient>
-      <linearGradient id="skin${S}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1e8"/><stop offset="1" stop-color="#ffd9c4"/></linearGradient>
-      <radialGradient id="iris${S}" cx="50%" cy="32%" r="75%"><stop offset="0" stop-color="${_shade(L.ic,85)}"/><stop offset=".6" stop-color="${L.ic}"/><stop offset="1" stop-color="${_shade(L.ic,-30)}"/></radialGradient>
-      <linearGradient id="cloth${S}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${oL}"/><stop offset="1" stop-color="${oc}"/></linearGradient>
-    </defs>
-    <rect width="240" height="280" fill="url(#bg${S})"/>
-    ${acat}
-    ${hairBack(L.hb)}
-    ${outfit}
-    <path d="M108 168 L108 200 Q120 210 132 200 L132 168 Z" fill="url(#skin${S})"/>
-    <path d="M108 170 Q120 182 132 170 L132 178 Q120 186 108 178 Z" fill="#00000012"/>
-    <circle cx="70" cy="124" r="11" fill="url(#skin${S})"/><circle cx="170" cy="124" r="11" fill="url(#skin${S})"/>
-    <path d="M70 66 Q70 60 120 58 Q170 60 170 106 Q170 152 120 176 Q70 152 70 106 Q70 74 70 66 Z" fill="url(#skin${S})"/>
-    <ellipse cx="98" cy="140" rx="12" ry="6.5" fill="#ff9db0" opacity=".5"/>
-    <ellipse cx="142" cy="140" rx="12" ry="6.5" fill="#ff9db0" opacity=".5"/>
-    ${sideLocks}
-    ${bangs(L.bg)}
-    ${brows}
-    ${eyes}
-    <path d="M118 130 q2 5 4 0" stroke="#e0a58f" stroke-width="2" fill="none" stroke-linecap="round"/>
-    ${mouth}
-    ${acc}
-  </svg>`;
+function relDetail(a,b){
+  const shared=[],diff=[];
+  AX_ORDER.forEach((k,i)=>{ if(a[i]===b[i])shared.push({k,l:a[i]}); else diff.push({k,al:a[i],bl:b[i]}); });
+  return {shared,diff};
+}
+function matchReason(a,b){
+  const {shared,diff}=relDetail(a,b);
+  const out=[];
+  if(shared.length)
+    out.push("お互い「"+shared.map(s=>AXDESC[s.k][s.l]).join("」「")+"」という共通点があり、価値観の根っこが似ているので一緒にいて疲れません。");
+  if(diff.length)
+    out.push("そのうえで、あなたの「"+diff.map(d=>AXDESC[d.k][d.al]).join("」「")+"」に対し、相手は「"+diff.map(d=>AXDESC[d.k][d.bl]).join("」「")+"」。真逆だからこそ自分にない魅力に惹かれ、足りない部分を自然に補い合えます。");
+  if(diff.length>=3)
+    out.push("スタイルが対照的なぶん強く引き合う、王道の名コンビです。");
+  return out.join("");
+}
+function clashReason(a,cl){
+  const same="「"+AXDESC.EI[a[0]]+"」「"+AXDESC.AR[a[2]]+"」「"+AXDESC.KF[a[3]]+"」";
+  const you=AXDESC.PC[a[1]], them=AXDESC.PC[cl[1]];
+  return "接客の型（"+same+"）はそっくりなのに、原動力だけが正反対。あなたは"+you+"、相手は"+them+"です。同じスタイルで動くぶん、この温度差が『なんで分かってくれないの?』と目につきやすいのが注意点。ただ、その違いを“役割分担”と捉え直せば、弱点を補い合える良き相棒にもなれます。";
 }
 
-// --- 軸ごとの解説（正=E/D/H/P） ---
-const AXIS_DESC = {
-  EI:{ sPos:"何人接客しても平気。人と関わるほど元気が湧く外向タイプ",
-       mPos:"どちらかといえば外向的で、接客を楽しめるタイプ",
-       bal:"外向と内向を状況で使い分けられるバランス型",
-       mNeg:"どちらかといえば内向的で、一人の時間で回復するタイプ",
-       sNeg:"静かな時間でエネルギーを取り戻す、しっかり内向タイプ" },
-  DC:{ sPos:"疑似恋愛や密着が得意で、深い関係づくりに向くタイプ",
-       mPos:"どちらかといえば距離を縮めるのが上手なタイプ",
-       bal:"近づきすぎず離れすぎず、距離感を調整できるタイプ",
-       mNeg:"どちらかといえば割り切って接客できるタイプ",
-       sNeg:"仕事と割り切り、ほどよい距離を保つプロ気質" },
-  HL:{ sPos:"多少ハードでも高単価を狙う、しっかり稼ぎたいタイプ",
-       mPos:"どちらかといえば稼ぎを重視するタイプ",
-       bal:"稼ぎと負担のバランスを取れるタイプ",
-       mNeg:"どちらかといえば負担の少なさを重視するタイプ",
-       sNeg:"体と心の負担を第一に、無理なく働きたいタイプ" },
-  PM:{ sPos:"目標から逆算し、計画的に働ける堅実タイプ",
-       mPos:"どちらかといえば計画的に動くタイプ",
-       bal:"計画と自由をバランスよく取れるタイプ",
-       mNeg:"どちらかといえば自由に動きたいタイプ",
-       sNeg:"その時の気分と体調で、自由に働きたいタイプ" }
+let step=0;
+const answers=[];
+const profile={gender:null,age:null,exp:null,drink:null,work:null,goal:null};
+// ▼ 相談窓口・求人・応募フォーム等のURLをここに設定すると、結果ページにCTAボタンが出ます（空欄なら非表示）
+const CTA_URL="";
+
+// 年齢帯 × タイプのワンポイント（ポテンシャル別に少し出し分け）
+const AGE_NOTE={
+  "18-19":"若さと初々しさが最大の武器。素直さとフレッシュさで一気にファンを掴める時期です。まずは楽しむ気持ちを大切に、無理せず基礎を固めましょう。",
+  "20-24":"勢いと伸びしろが噛み合うゴールデン期。ノリの良さで数を打ちつつ、指名を“固定”する一言を意識すると一気に伸びます。",
+  "25-29":"魅力と経験のバランスが整う充実期。会話の引き出しと気配りで単価を上げ、太く長い常連づくりに切り替えるフェーズです。",
+  "30-39":"大人の余裕と包容力が刺さる年代。落ち着いた接客で高単価層を狙え、ラウンジ・会員制など“質”で勝負する箱が向いています。",
+  "40+":"唯一無二の安心感と人間力が武器。ママ／マスター系で場を仕切り、長く愛される存在になれる年代です。"
 };
-function axisText(ax,score){
-  const d=AXIS_DESC[ax];
-  if(score>=67) return d.sPos;
-  if(score>=25) return d.mPos;
-  if(score>-25) return d.bal;
-  if(score>-67) return d.mNeg;
-  return d.sNeg;
+
+// 自己データ → パーソナライズ・コメント
+const EXP_NOTE={
+  none:"未経験スタートなら、まずは体入で“箱の空気”との相性を確かめて。最初の1〜2ヶ月は稼ぎより「慣れ」と「常連の作り方」を優先すると後で伸びます。",
+  u1:"まだ1年未満。今は指名を“固定客”に変える一言（次の約束・お礼連絡）を習慣化する時期。ここを丁寧にやると半年で数字が変わります。",
+  "1-3":"経験1〜3年の伸び盛り。接客はもう体に入っているはずなので、単価アップと太い常連づくりに舵を切ると次のステージに行けます。",
+  "3+":"ベテラン域。自分の“勝ちパターン”がある分、マンネリと燃え尽きに注意。後輩指導や高単価の会員制など、経験が武器になる箱を狙いましょう。"
+};
+const DRINK_NOTE={
+  none:"お酒が飲めないのは弱点ではありません。ソフトドリンクで長く飲める店や、会話・接客の質で勝負する昼職系・ガールズバー・コンカフェが相性◎。無理な飲酒は絶対に避けて。",
+  light:"少しだけ飲めるなら、ペースを守れる店を選ぶのが長続きのコツ。飲みを煽られにくいラウンジ・会員制や、体調管理しやすい環境がおすすめです。",
+  mid:"そこそこ飲めるなら選択肢は広め。ただし“飲める＝飲まされる”になりがちなので、自分の限界ラインを先に決めておくと安定して働けます。",
+  strong:"お酒に強いのは大きな武器。飲みの場を回せる分、キャバ・クラブでも重宝されます。ただし強い人ほど無理をしがちなので、休肝日と水分だけは死守を。"
+};
+const WORK_NOTE={
+  short:"短期・単発狙いなら、体入や日払い対応の店・イベント系が向いています。まずは複数の箱を試して、自分に合う空気を見つける“お試し期間”に。",
+  week12:"週1〜2日のペースなら、掛け持ちや副業として無理なく続けられる箱を。出勤が少ない分、来てくれた日に指名を確実に固定する動きが効きます。",
+  week34:"週3〜4日はちょうど伸びやすいペース。常連との接触頻度が保てるので、この頻度なら“太い指名”を育てて安定収入を作りにいけます。",
+  long:"本業でがっつりなら、還元率と客層の良い箱を腰を据えて選ぶ価値があります。売上目標から逆算した出勤・営業設計で、トップを狙えるフェーズです。"
+};
+const GOAL_NOTE={
+  "10":"月10万円目標なら、無理なく続けられることが最優先。週1〜2の掛け持ちでも十分届く範囲なので、体調と本業／学業とのバランスを大切に。",
+  "30":"月30万円は、指名を数人“固定”できれば見えてくるライン。単発の売上より、また会いに来てもらう関係づくりに投資すると安定します。",
+  "50":"月50万円を狙うなら、単価と出勤のバランスが鍵。太い常連を数人持ちつつ、営業連絡をルーティン化して指名本数を積み上げましょう。",
+  "100":"月100万円クラスは、太客の育成と指名管理が生命線。客ごとの来店ペースを把握し、記念日・同伴・イベントを計画的に仕込む“営業設計”が必要です。",
+  "100+":"月100万円超は、もはや個人事業。VIP層の管理・SNS集客・自己ブランディングまで踏み込む世界です。会員制や高単価店で“質”を突き詰めましょう。"
+};
+function renderPersonalize(scores){
+  const sec=document.getElementById("rpersonalizesec");
+  const box=document.getElementById("rpersonalize");
+  // シェア閲覧（scoresなし）や自己データ未取得のときは非表示
+  if(!scores||!(profile.exp||profile.drink||profile.work||profile.goal)){sec.style.display="none";return;}
+  sec.style.display="";
+  const lines=[];
+  if(profile.exp&&EXP_NOTE[profile.exp])lines.push(EXP_NOTE[profile.exp]);
+  if(profile.drink&&DRINK_NOTE[profile.drink])lines.push(DRINK_NOTE[profile.drink]);
+  if(profile.work&&WORK_NOTE[profile.work])lines.push(WORK_NOTE[profile.work]);
+  if(profile.goal&&GOAL_NOTE[profile.goal])lines.push(GOAL_NOTE[profile.goal]);
+  box.innerHTML=lines.map(t=>"<li>"+t+"</li>").join("");
 }
 
-// --- 業種データ ---
-// contact:high(フル) mid(ソフト) low(ほぼ接触なし) none(非接触)
-// face:true=顔出し必要 / overseas:true=海外/語学が前提
-// income:高収入ポテンシャル指標  pref:各極への寄り(正=E/D/H/P寄り, 負=I/C/L/M寄り)
-const JOBS = [
-  {id:"soap", name:"ソープ", emoji:"🛁", contact:"high", face:false, overseas:false, income:4.5,
-   pref:{EI:.1, DC:.3, HL:.9, PM:.4},
-   tags:["高収入","フルサービス","指名で伸びる"],
-   why:"高単価で一気に稼げる王道。密着接客と常連づくりが得意なタイプほど伸びます。",
-   detail:"💰日給の目安：5〜15万円／🕐1日3〜5名（1名60〜120分）、指名で単価アップ"},
-  {id:"deri", name:"デリヘル・ホテヘル", emoji:"🚗", contact:"high", face:false, overseas:false, income:3,
-   pref:{EI:.3, DC:.2, HL:.2, PM:-.2},
-   tags:["派遣型","自分のペース","バランス"],
-   why:"移動はあるけど自分のペースで働ける定番。接客スタイルを選ばず始めやすいのが強み。",
-   detail:"💰日給の目安：2〜6万円／🕐ホテル等へ派遣、1日3〜5名。移動時間も込み"},
-  {id:"health", name:"店舗型ヘルス・箱ヘル", emoji:"🏢", contact:"mid", face:false, overseas:false, income:3,
-   pref:{EI:.6, DC:-.4, HL:.3, PM:.2},
-   tags:["回転が早い","店舗常駐","効率重視"],
-   why:"テンポよく回転する現場。人と接して元気が出る&さっぱり割り切れるタイプに好相性。",
-   detail:"💰日給の目安：2〜5万円／🕐店舗待機で回転早め、1日4〜8名"},
-  {id:"mens", name:"メンズエステ・回春", emoji:"💆", contact:"mid", face:false, overseas:false, income:3,
-   pref:{EI:.1, DC:.6, HL:-.7, PM:.5},
-   tags:["ソフト","指名・リピート重視","癒やし"],
-   why:"直接的な行為が少なめで、密着と癒やしで指名を育てる世界。負担少なめで長く働きたい人に。",
-   detail:"💰日給の目安：2〜5万円／🕐120分前後の施術中心、1日2〜4名。指名で安定"},
-  {id:"av", name:"AV・撮影系", emoji:"🎬", contact:"high", face:true, overseas:false, income:5,
-   pref:{EI:.1, DC:-.2, HL:.6, PM:.6},
-   tags:["高単価","顔出し","単発・スポット"],
-   why:"1本の単価が大きく、スポットで区切って稼げる働き方。顔出しOK&割り切り派向け。",
-   detail:"💰単価の目安：1本3〜30万円（内容による）／🕐撮影は単発、拘束は半日〜1日"},
-  {id:"date", name:"交際倶楽部・デートクラブ", emoji:"🍽️", contact:"mid", face:false, overseas:false, income:4,
-   pref:{EI:-.1, DC:.5, HL:.2, PM:.3},
-   tags:["高収入層","上品な接客","会話・デート"],
-   why:"食事やデートから始まる上品な世界。疑似恋愛と丁寧な関係づくりが得意なタイプに。",
-   detail:"💰日給の目安：3〜8万円／🕐食事・デート主体、1日1〜3名。上客が多め"},
-  {id:"foreign", name:"外国人客デリヘル", emoji:"🌏", contact:"high", face:false, overseas:true, income:3,
-   pref:{EI:.5, DC:-.1, HL:.2, PM:.4},
-   tags:["語学が活きる","新規多め","フットワーク"],
-   why:"語学や海外への興味が武器になる現場。新規を明るく回せるフットワーク型に好相性。",
-   detail:"💰日給の目安：2〜6万円／🕐訪日客中心、簡単な英語ができると単価アップ"},
-  {id:"chat", name:"チャットレディ", emoji:"💻", contact:"none", face:false, overseas:false, income:3,
-   pref:{EI:-.4, DC:.2, HL:-.6, PM:.3},
-   tags:["非対面","在宅も可","トーク勝負"],
-   why:"身体の接触ゼロで、会話と演出で稼ぐ世界。一人でコツコツ&非対面が楽なタイプ向け。",
-   detail:"💰時給の目安：2,000〜5,000円／🕐在宅OK、ログイン時間が収入に直結"},
-  {id:"cabaret", name:"キャバ・ラウンジ", emoji:"🥂", contact:"none", face:false, overseas:false, income:4,
-   pref:{EI:.7, DC:.5, HL:-.3, PM:.4},
-   tags:["会話接客","指名・同伴","華やか"],
-   why:"接触なしで会話がメイン。外向的で疑似恋愛が得意、太客を育てられるタイプが輝きます。",
-   detail:"💰時給の目安：2,500〜8,000円＋指名/同伴バック／🕐同伴・アフターで変動"},
-  {id:"tiktok", name:"ライブ配信・TikTok", emoji:"📱", contact:"none", face:true, overseas:false, income:2,
-   pref:{EI:.6, DC:.1, HL:-.5, PM:.5},
-   tags:["非接触","顔出し","自己プロデュース"],
-   why:"身体を使わず自分の魅力を発信して稼ぐ道。明るく発信好き&自由に動けるタイプに。",
-   detail:"💰収入の目安：投げ銭・時給制など幅広い／🕐配信時間と固定ファンが鍵"},
-  {id:"overseas", name:"海外出稼ぎ", emoji:"✈️", contact:"high", face:false, overseas:true, income:5,
-   pref:{EI:.2, DC:-.1, HL:.5, PM:.7},
-   tags:["超高単価","環境の変化","短期集中"],
-   why:"環境の変化を楽しめる人には破格の高収入も。フットワークと稼ぐ意欲が両輪のタイプ向け。",
-   detail:"💰日給の目安：10〜30万円超も／🕐渡航・滞在込みの短期集中。環境変化あり"},
-  {id:"fantia", name:"コンテンツ販売（ファンティア等）", emoji:"⭐", contact:"none", face:false, overseas:false, income:2,
-   pref:{EI:-.5, DC:.1, HL:-.5, PM:.4},
-   tags:["非対面","顔出し","マイペース制作"],
-   why:"写真や動画を自分のペースで販売するセルフ型。一人でコツコツ作れるタイプにぴったり。",
-   detail:"💰収入の目安：月数千〜数十万円／🕐写真・動画のファン課金。制作量とファン数次第"}
+function goProfile(){switchScreen("profile");window.scrollTo({top:0,behavior:"smooth"});}
+function startQuiz(){
+  if(!profile.gender||!profile.age||!profile.exp||!profile.drink||!profile.work||!profile.goal)return;
+  shuffle(QUESTIONS);
+  switchScreen("quiz");step=0;answers.length=0;render();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+// チップ選択の配線（data属性→profileキー）
+[["#genderChips","g","gender"],["#ageChips","a","age"],["#expChips","exp","exp"],["#drinkChips","drink","drink"],["#workChips","work","work"],["#goalChips","goal","goal"]].forEach(([sel,dk,pk])=>{
+  document.querySelectorAll(sel+" .pchip").forEach(c=>{
+    c.onclick=()=>{profile[pk]=c.dataset[dk];
+      document.querySelectorAll(sel+" .pchip").forEach(x=>x.classList.remove("on"));
+      c.classList.add("on");checkProfile();};
+  });
+});
+function checkProfile(){document.getElementById("toQuizBtn").disabled=!(profile.gender&&profile.age&&profile.exp&&profile.drink&&profile.work&&profile.goal);}
+
+function render(){
+  const Q=QUESTIONS[step];
+  document.getElementById("qnum").textContent=step+1;
+  document.getElementById("qaxis").textContent=AXES[Q.axis].label;
+  document.getElementById("progress").style.width=((step)/QUESTIONS.length*100)+"%";
+  document.getElementById("qtext").innerHTML=Q.q;
+  const box=document.getElementById("opts");box.innerHTML="";
+  LIKERT.forEach((o,idx)=>{
+    const b=document.createElement("button");
+    b.className="opt likert"+(answers[step]===o.v?" selected":"");
+    b.innerHTML='<span class="dot">'+SCALE_ICON[idx]+'</span><span>'+o.t+'</span>';
+    b.onclick=()=>choose(o.v);
+    box.appendChild(b);
+  });
+  document.getElementById("backBtn").style.visibility=step===0?"hidden":"visible";
+}
+function choose(v){answers[step]=v;step++;if(step<QUESTIONS.length){render();}else{finish();}}
+function back(){if(step>0){step--;render();}}
+function finish(){
+  window.__browse=false;
+  const s={EI:0,PC:0,AR:0,KF:0};
+  QUESTIONS.forEach((Q,i)=>{
+    const v=answers[i]||0;
+    s[Q.axis]+=(Q.lean===AXES[Q.axis].plus? v : -v);
+  });
+  const code=
+    (s.EI>=0?AXES.EI.plus:AXES.EI.minus)+
+    (s.PC>=0?AXES.PC.plus:AXES.PC.minus)+
+    (s.AR>=0?AXES.AR.plus:AXES.AR.minus)+
+    (s.KF>=0?AXES.KF.plus:AXES.KF.minus);
+  try{location.hash=code+"."+(profile.gender||"N")+"."+encodeURIComponent(profile.age||"");}catch(e){}
+  showResult(code,s);
+}
+// 体入・面接で気をつけること（面接・体入は全員共通、タイプ別は軸から生成）
+const INTERVIEW_TIPS=[
+  "「週何日・何時から入れるか」を先に整理して伝える。シフトの融通は最大の評価ポイント。",
+  "体入時給・日払いの有無・送りの範囲・ノルマは、その場で確認してOK。曖昧なまま入らない。",
+  "清潔感のある服装とメイクで。派手すぎるより「一緒に働くイメージが湧く」見た目が通りやすい。",
+  "スマホは通知を切り、相手の話を最後まで聞く。面接での第一印象＝接客力とみなされている。"
 ];
-
-/* ============================================================
-   アプリ本体
-   ============================================================ */
-const app = {
-  idx:0, pre:{}, ansAxis:[], // ansAxis: per QUES 'a'|'b'
-  total: PRE.length + QUES.length,
-
-  start(){ this.idx=0; this.pre={}; this.moving=false;
-    this.ansAxis=new Array(QUES.length).fill(null);
-    show("intro",false); show("quiz",true); this.render(); },
-
-  isPre(){ return this.idx < PRE.length; },
-  qIndex(){ return this.idx - PRE.length; },
-
-  render(){
-    const bar=document.getElementById("bar");
-    bar.style.width = ((this.idx)/this.total*100)+"%";
-    document.getElementById("stepLabel").textContent =
-      `Q${this.idx+1} / ${this.total}`;
-    const body=document.getElementById("qbody");
-    const hint=document.getElementById("hint");
-    document.getElementById("backBtn").textContent = this.idx===0?"← はじめの画面にもどる":"← 前の質問にもどる";
-
-    const cheer = this.cheerText();
-    const cheerHtml = cheer? `<div class="cheer">${cheer}</div>` : "";
-
-    if(this.isPre()){
-      const p=PRE[this.idx];
-      hint.textContent="※ タップするだけで次に進みます";
-      body.innerHTML = cheerHtml+
-        `<div class="q"><span class="scene">${p.scene}</span>${p.q}</div>`+
-        p.opts.map(o=>`<button class="opt ${this.pre[p.key]===o.v?'sel':''}"
-          onclick="app.pick('pre','${p.key}','${o.v}')"><span class="dot"></span>${o.t}</button>`).join("");
-    } else {
-      const gi=this.qIndex(); const qq=QUES[gi]; const cur=this.ansAxis[gi];
-      hint.textContent="※ 近いほうの大きい○を、ぴったりなほどタップ";
-      // -2..+2（正=Aに当てはまる）
-      const scale=[
-        {v:2, side:"a", s:2, lbl:"Aに強く当てはまる"},
-        {v:1, side:"a", s:1, lbl:"ややAに当てはまる"},
-        {v:0, side:"n", s:0, lbl:"どちらでもない"},
-        {v:-1, side:"b", s:1, lbl:"ややBに当てはまる"},
-        {v:-2, side:"b", s:2, lbl:"Bに強く当てはまる"}
-      ];
-      body.innerHTML = cheerHtml+
-        `<div class="q"><span class="scene">シーン：${qq.scene}</span>${qq.q}</div>`+
-        `<div class="pole pa"><b>A.</b>${qq.a.t}</div>`+
-        `<div class="dots" role="radiogroup" aria-label="AかBか、当てはまる度合いを選択">`+
-        scale.map(o=>`<button type="button" class="d ${o.side} s${o.s} ${cur===o.v?'sel':''}"
-          role="radio" aria-checked="${cur===o.v}" aria-label="${o.lbl}"
-          onclick="app.pick('q',${gi},${o.v})"><span></span></button>`).join("")+
-        `</div>`+
-        `<div class="dlbl"><span>Aが近い</span><span></span><span>どちらでも</span><span></span><span>Bが近い</span></div>`+
-        `<div class="pole pb"><b>B.</b>${qq.b.t}</div>`;
-    }
-  },
-
-  cheerText(){
-    const n=this.idx, tot=this.total;
-    if(n===PRE.length) return "ここから相性診断スタート！直感でどうぞ 💫";
-    const half=Math.floor(tot/2);
-    if(n===half) return "ちょうど半分！その調子です 🌸";
-    if(n===tot-3) return "ラスト3問！あと少しで結果が出ます ✨";
-    return "";
-  },
-
-  pick(kind,k,v){
-    if(this.moving) return;
-    if(kind==='pre'){ this.pre[k]=v; } else { this.ansAxis[k]=v; }
-    this.render(); // 選択を一瞬見せる
-    this.moving=true;
-    setTimeout(()=>{ this.moving=false; this.advance(); }, 260);
-  },
-
-  advance(){
-    if(this.idx===this.total-1){ this.finish(); return; }
-    this.idx++; this.render(); scrollTop();
-  },
-  back(){ if(this.moving) return;
-    if(this.idx>0){ this.idx--; this.render(); scrollTop(); }
-    else { show("quiz",false); show("intro",true); scrollTop(); } },
-  backToQuiz(){ show("result",false); show("quiz",true);
-    this.idx=this.total-1; this.moving=false; this.render(); scrollTop(); },
-
-  finish(){
-    // --- 軸スコア算出（各軸 -100..100, 正=E/D/H/P） ---
-    // ansAxis[i]: -2..+2（正=Aに当てはまる）
-    const raw={EI:0,DC:0,HL:0,PM:0}, cnt={EI:0,DC:0,HL:0,PM:0};
-    QUES.forEach((qq,i)=>{
-      const v = (this.ansAxis[i]==null)? 0 : this.ansAxis[i]; // -2..2, +はA寄り
-      const pos = qq.axis[0]; // 正極の文字
-      const dirA = (qq.a.s===pos)? 1 : -1; // Aが正極なら+
-      cnt[qq.axis]++;
-      raw[qq.axis] += v * dirA; // +で正極(E/D/H/P)寄り
-    });
-    const score={}; // -100..100（1問の最大振れ幅は2）
-    for(const ax in raw){ score[ax]= cnt[ax]? Math.round(raw[ax]/(cnt[ax]*2)*100):0; }
-
-    // --- タイプコード（0はランダムで偏りを防ぐ） ---
-    const pick2=(s,pos,neg)=> s>0?pos : s<0?neg : (Math.random()<0.5?pos:neg);
-    const code =
-      pick2(score.EI,"E","I")+pick2(score.DC,"D","C")+
-      pick2(score.HL,"H","L")+pick2(score.PM,"P","M");
-    // バランス型判定（全軸の振れが小さい）
-    const balanced = Object.values(score).every(v=>Math.abs(v)<=20);
-
-    // --- 業種スコアリング ---
-    const list = JOBS.map(j=>{
-      let feasible=true, penalty=0, reasons=[];
-      // 接触許容度フィルタ
-      const cRank={none:0,low:1,mid:2,high:3};
-      const userMax = this.pre.contact==='full'?3 : this.pre.contact==='soft'?2 : 0;
-      if(cRank[j.contact] > userMax){ feasible=false; }
-      // 顔出しNG
-      if(this.pre.faceout==='ng' && j.face){ feasible=false; }
-      // 海外前提の業種
-      let overseasBonus=0;
-      if(j.overseas && this.pre.overseas!=='yes'){
-        if(j.id==='overseas'){ feasible=false; } else { penalty+=18; }
-      }
-      if(j.overseas && this.pre.overseas==='yes'){
-        overseasBonus=12; reasons.push("語学・海外意欲が活きる");
-      }
-      // 出稼ぎ/スポット志向
-      if((j.id==='overseas'||j.id==='av') && this.pre.mobility==='spot'){ overseasBonus+=6; }
-      // 接触許容と業種の一致ボーナス（本人が望んだ接客レベルに合う業種を優先）
-      let contactFit=0;
-      if(userMax===3){ if(j.contact==='high'){ contactFit=7; } else if(j.contact==='mid'){ contactFit=4; } }
-      else if(userMax===2 && j.contact==='mid'){ contactFit=5; }
-
-      // 性格マッチ（各軸 score/100 * 業種pref）
-      let match=0, maxpos=0;
-      for(const ax in j.pref){
-        match += (score[ax]/100) * j.pref[ax];
-        maxpos += Math.abs(j.pref[ax]);
-      }
-      let pMatch = maxpos? (match/maxpos) : 0; // -1..1
-      // 収入希望の合わせ込み
-      const incMap={low:1,mid:2.5,high:4,vhigh:5};
-      const want=incMap[this.pre.income]||2.5;
-      const incFit = 1 - Math.min(Math.abs(j.income-want),4)/4*0.7; // 0.3..1（収入希望を強めに反映）
-      // 年齢の軽い補正（若年→配信/AV微増、年齢層高→メンエス/チャット微増）
-      let ageAdj=0;
-      if((this.pre.age==='a1'||this.pre.age==='a2') && (j.id==='tiktok'||j.id==='av')) ageAdj+=4;
-      if((this.pre.age==='a4'||this.pre.age==='a5') && (j.id==='mens'||j.id==='chat'||j.id==='fantia')) ageAdj+=5;
-
-      // 0..100 に整形
-      let pct = 50 + pMatch*36 + (incFit-0.65)*55 + ageAdj + overseasBonus + contactFit - penalty;
-      pct = Math.max(20, Math.min(99, Math.round(pct)));
-      return {job:j, feasible, pct, reasons};
-    });
-
-    const ok = list.filter(x=>x.feasible).sort((a,b)=>b.pct-a.pct);
-    const top = ok.slice(0,5);
-    const alt = list.filter(x=>!x.feasible).sort((a,b)=>b.pct-a.pct).slice(0,3);
-
-    this.showResult(code, score, top, alt, balanced);
-  },
-
-  showResult(code, score, top, alt, balanced){
-    const T=TYPES[code];
-    const G=groupOf(code);
-    const compat=compatCodes(code);
-    const compatHtml = `
-      <div class="sec-title">相性のいいタイプ</div>
-      <div class="compat">
-        ${[{c:compat[0],role:"気の合う相棒"},{c:compat[1],role:"刺激をくれる人"}].map(o=>{
-          const ct=TYPES[o.c], cg=groupOf(o.c);
-          return `<div class="cc"><div class="cc-emo">${cg.emoji}</div><div class="cc-role">${o.role}</div>
-            <div class="cc-name">${ct.n}</div><div class="cc-code">${o.c.split("").join(" ")}</div></div>`;
-        }).join("")}
-      </div>`;
-    const axisView = [
-      {ax:"EI", L:"じっくり内向", R:"アクティブ外向"},
-      {ax:"DC", L:"さっぱりプロ", R:"密着・恋人型"},
-      {ax:"HL", L:"ライト・安定", R:"高単価・集中"},
-      {ax:"PM", L:"自由・スポット", R:"計画・リピート"}
-    ];
-    // score正=E/D/H/P。表示は右がP/E/D/H側になるよう調整
-    const axisHtml = axisView.map(v=>{
-      const s=score[v.ax]; // -100..100 (正=E/D/H/P)
-      const pctRight = (s+100)/2; // 0..100
-      return `<div class="axis"><div class="axis-row"><span>${v.L}</span><span>${v.R}</span></div>
-        <div class="axis-bar"><span style="left:${Math.min(pctRight,94)}%;width:6%;border-radius:999px"></span></div>
-        <div class="axis-desc">${axisText(v.ax, s)}</div></div>`;
-    }).join("");
-
-    // --- 性格の詳しい分析 ---
-    const persHtml = `
-      <div class="sec-title">あなたの性格タイプ、詳しく</div>
-      <p class="pers-real">${T.real}</p>
-      <p class="pers-long">${T.long}</p>
-      <div class="pbox"><div class="pbox-h">💪 あなたの強み</div>
-        <ul class="plist good">${T.str.map(x=>`<li>${x}</li>`).join("")}</ul></div>
-      <details class="pbox"><summary>🌿 気をつけたいこと</summary>
-        <div class="pbody"><ul class="plist warn">${T.care.map(x=>`<li>${x}</li>`).join("")}</ul></div></details>
-      <details class="pbox tip"><summary>💡 接客での活かし方</summary>
-        <div class="pbody"><p class="pers-tip">${T.tip}</p></div></details>`;
-
-    const rankLabel=["🥇 いちばん向いてる","🥈 相性◎","🥉 こちらも◎","4位 候補","5位 候補"];
-    const jobHtml = top.map((x,i)=>`
-      <div class="job ${i===0?'top':''}">
-        <div class="job-head">
-          <span class="job-name">${x.job.emoji} ${x.job.name}</span>
-          <span class="match">${x.pct}%</span>
-        </div>
-        <div><span class="rank ${i>0?'g':''}">${rankLabel[i]}</span></div>
-        <div class="job-why">${x.job.why}${x.reasons.length?"<br>▶ "+x.reasons.join("／"):""}</div>
-        ${x.job.detail?`<div class="job-detail">${x.job.detail}</div>`:""}
-        <div>${x.job.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
-      </div>`).join("");
-
-    const altHtml = alt.length? `
-      <div class="sec-title">条件を広げると候補になるお仕事</div>
-      <p class="mini" style="text-align:left;color:var(--sub)">今の希望条件（接触や顔出しなど）では対象外ですが、条件を変えれば相性が良いものです。</p>
-      ${alt.map(x=>`<div class="job"><div class="job-head">
-        <span class="job-name">${x.job.emoji} ${x.job.name}</span>
-        <span class="match" style="color:#b39aa3">${x.pct}%</span></div>
-        <div class="job-why">${x.job.why}</div></div>`).join("")}` : "";
-
-    const el=document.getElementById("result");
-    el.innerHTML = `
-      <div class="center"><span class="badge">あなたの接客タイプ</span></div>
-      <div class="chara-wrap">
-        ${charaVisual(code)}
-        <span class="group-tag" style="background:${G.color}">${G.emoji} ${G.name} <small>${G.en}</small></span>
-      </div>
-      <div class="type-code">${code.split("").join(" ")}</div>
-      <div class="type-name">${T.n}</div>
-      <div class="type-catch">${T.c}</div>
-      <div class="group-desc">${G.desc}</div>
-      <div class="chara-box" style="background:${G.soft};border-left:5px solid ${G.color}">${CHARA[code].av} ${CHARA[code].chara}</div>
-      ${balanced?`<div class="balanced">🌈 あなたはどの軸もほどよいバランス型。特定のスタイルに偏らず、いろいろな業種に柔軟に対応できる強みがあります。上位の候補をベースに、お店の雰囲気で選んでみてください。</div>`:""}
-      ${axisHtml}
-      ${persHtml}
-      ${compatHtml}
-      <div class="sec-title">あなたに向いてるお仕事 BEST5</div>
-      ${jobHtml}
-      ${altHtml}
-      <div class="note">💡 これはあなたの<strong>希望条件</strong>と<strong>接客タイプ</strong>から出したおすすめです。実際の待遇やお店の雰囲気は、体験入店などで直接確かめるのがいちばん。<br>※ 表示の収入目安は一般的な参考値で、お店や個人により大きく変わります。</div>
-      <div class="safety">
-        <div class="safety-h">🍀 はたらく前に、ひとつだけ</div>
-        働くうえで不安なこと（体調・お金・人間関係・お店とのトラブルなど）があれば、一人で抱えず信頼できる窓口に相談してくださいね。無理は禁物。あなたの心と体がいちばん大切です。
-        ${CONFIG.safetyUrl?`<br><a href="${CONFIG.safetyUrl}" target="_blank" rel="noopener">▶ 相談窓口・安全情報はこちら</a>`:""}
-      </div>
-      <div class="cta-wrap">
-        <div class="cta-h">気になる業種が見つかったら</div>
-        <div class="cta-sub">プロに無料で相談・お仕事探しができます</div>
-        <a class="btn cta-line" href="${CONFIG.lineUrl}" target="_blank" rel="noopener" onclick="track('cta_line',{type:'${code}'})">LINEで気軽に相談する 💬</a>
-        <button class="btn share-btn" onclick="app.saveCard()">結果を画像で保存 📸</button>
-        <div class="cta-sub" style="margin:12px 0 0">結果をシェアする</div>
-        <div class="sns-row">
-          <button class="sns-btn sns-line" onclick="app.shareTo('line')">LINE</button>
-          <button class="sns-btn sns-x" onclick="app.shareTo('x')">X</button>
-          <button class="sns-btn sns-ig" onclick="app.shareTo('instagram')">Instagram</button>
-        </div>
-      </div>
-      ${codeLegendHtml()}
-      ${allTypesHtml(code)}
-      <button class="btn ghost" onclick="app.backToQuiz()">← 質問にもどって回答を修正する</button>
-      <button class="btn ghost" onclick="app.start()">もう一度診断する 🔄</button>
-      <p class="disc">※ 18歳以上（高校生を除く）の方が対象です。本診断は職業選びの一般的な参考情報であり、収入や採用を保証するものではありません。安全・健康を第一に、信頼できるお店を選んでください。</p>`;
-    show("quiz",false); show("result",true); scrollTop();
-    ensureCharaImages(); // 保存カード用データを裏で先読み（表示はブロックしない）
-    this._shareText=`私のお仕事タイプは「${T.n}」だった！あなたも診断してみて→`;
-    this._card={ code, name:T.n, tagline:T.c,
-      grpName:G.name, grpColor:G.color, grpEmoji:G.emoji, av:CHARA[code].av,
-      jobs: top.slice(0,3).map(x=>({name:x.job.name, emoji:x.job.emoji, pct:x.pct})) };
-    track("diagnosis_complete", {type:code, name:T.n});
-    document.getElementById("bar").style.width="100%";
-  },
-
-  // 結果を画像カード化して保存/シェア
-  async saveCard(){
-    const c=this._card; if(!c) return;
-    track("save_card",{type:c.code});
-    await ensureCharaImages(); // タイントなしの画像データで確実に描画
-    const W=1080,H=1350, cv=document.createElement("canvas"); cv.width=W; cv.height=H;
-    const g=cv.getContext("2d");
-    // 背景グラデ
-    const bg=g.createLinearGradient(0,0,0,H); bg.addColorStop(0,"#ffe3ef"); bg.addColorStop(1,"#fff1e8");
-    g.fillStyle=bg; g.fillRect(0,0,W,H);
-    // カード
-    const m=70; roundRect(g,m,m,W-m*2,H-m*2,48); g.fillStyle="#ffffff"; g.fill();
-    g.lineWidth=6; g.strokeStyle="#ff8ab0"; g.stroke();
-    const cx=W/2;
-    g.textAlign="center";
-    // バッジ
-    g.font="700 40px sans-serif";
-    const bt="あなたの接客タイプ", bw=g.measureText(bt).width;
-    roundRect(g,cx-bw/2-34,150,bw+68,74,37); g.fillStyle="#ff6f9c"; g.fill();
-    g.fillStyle="#fff"; g.fillText(bt,cx,200);
-    // キャラアバター（アニメ調バストアップのSVGを縦長フレームに描画）
-    const pw=272, ph=Math.round(pw*280/240), px=cx-pw/2, py=210;
-    const avImg=await new Promise((res)=>{
-      const img=new Image();
-      img.onload=()=>res(img); img.onerror=()=>res(null);
-      img.src=(window.CHARA_IMG&&window.CHARA_IMG[c.code]) || ("data:image/svg+xml;charset=utf-8,"+encodeURIComponent(avatarSVG(c.code)));
-    });
-    g.save(); roundRect(g,px,py,pw,ph,28);
-    g.fillStyle=c.grpColor||"#ffb0cd"; g.globalAlpha=0.12; g.fill(); g.globalAlpha=1; g.clip();
-    if(avImg){ var iw=avImg.width,ih=avImg.height,ir=iw/ih,fr=pw/ph,sw,sh,sx,sy;
-      if(ir>fr){ sh=ih; sw=ih*fr; sx=(iw-sw)/2; sy=0; } else { sw=iw; sh=iw/fr; sx=0; sy=(ih-sh)/2; }
-      g.drawImage(avImg,sx,sy,sw,sh,px,py,pw,ph); }
-    else { g.textAlign="center"; g.font="150px sans-serif"; g.fillText(c.av||"🌸",cx,py+ph/2+55); }
-    g.restore();
-    roundRect(g,px,py,pw,ph,28); g.lineWidth=7; g.strokeStyle=c.grpColor||"#ff8ab0"; g.stroke();
-    // グループタグ
-    g.textAlign="center"; g.font="800 38px sans-serif";
-    const gt=(c.grpEmoji||"")+" "+(c.grpName||""), gw=g.measureText(gt).width;
-    roundRect(g,cx-gw/2-30,py+ph+16,gw+60,60,30); g.fillStyle=c.grpColor||"#ff6f9c"; g.fill();
-    g.fillStyle="#fff"; g.fillText(gt,cx,py+ph+56);
-    // タイプコード
-    g.fillStyle="#ff4f86"; g.font="800 42px sans-serif";
-    g.fillText(c.code.split("").join("  "),cx,626);
-    // タイプ名（長い場合は縮小）
-    g.fillStyle="#3d2b33";
-    let ns=68; g.font=`900 ${ns}px sans-serif`;
-    while(g.measureText(c.name).width>W-220 && ns>42){ ns-=4; g.font=`900 ${ns}px sans-serif`; }
-    g.fillText(c.name,cx,694);
-    // キャッチ
-    g.fillStyle="#8a7079"; g.font="600 32px sans-serif";
-    wrapText(g,c.tagline,cx,750,W-240,42);
-    // 見出し
-    g.fillStyle="#ff6f9c"; g.font="900 42px sans-serif";
-    g.fillText("向いてるお仕事 BEST3",cx,818);
-    // ジョブ3件
-    let y=856;
-    c.jobs.forEach((j,i)=>{
-      roundRect(g,150,y,W-300,116,24); g.fillStyle=i===0?"#fff4f8":"#fff8fb"; g.fill();
-      g.lineWidth=3; g.strokeStyle="#ffd9e5"; g.stroke();
-      g.textAlign="left"; g.fillStyle="#3d2b33"; g.font="800 40px sans-serif";
-      const medal=["🥇","🥈","🥉"][i];
-      let nm=j.name; g.font="800 38px sans-serif";
-      while(g.measureText(medal+" "+nm).width>W-540 && nm.length>4){ nm=nm.slice(0,-1); }
-      g.fillText(medal+" "+nm,190,y+72);
-      g.textAlign="right"; g.fillStyle="#ff4f86"; g.font="900 46px sans-serif";
-      g.fillText(j.pct+"%",W-190,y+74);
-      g.textAlign="center";
-      y+=122;
-    });
-    // フッター
-    g.fillStyle="#b39aa3"; g.font="600 28px sans-serif";
-    g.fillText("お仕事タイプ診断  |  あなたに向いてる業種、見つけます",cx,H-64);
-    // 出力
-    cv.toBlob(async (blob)=>{
-      const file=new File([blob],"shindan-result.png",{type:"image/png"});
-      try{
-        if(navigator.canShare && navigator.canShare({files:[file]})){
-          await navigator.share({files:[file], text:this._shareText, url:CONFIG.shareUrl}); return;
-        }
-      }catch(e){ if(e && e.name==='AbortError') return; }
-      const a=document.createElement("a");
-      a.href=URL.createObjectURL(blob); a.download="shindan-result.png";
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(()=>URL.revokeObjectURL(a.href),4000);
-    },"image/png");
-  },
-
-  async shareTo(platform){
-    track("share_click",{platform});
-    const text=this._shareText||"お仕事タイプ診断";
-    const url=CONFIG.shareUrl;
-    const et=encodeURIComponent(text), eu=encodeURIComponent(url);
-    if(platform==="line"){
-      window.open("https://line.me/R/msg/text/?"+encodeURIComponent(text+" "+url),"_blank","noopener");
-      return;
-    }
-    if(platform==="x"){
-      window.open("https://twitter.com/intent/tweet?text="+et+"&url="+eu,"_blank","noopener");
-      return;
-    }
-    if(platform==="instagram"){
-      // Instagramは外部URLの直接シェアに対応していないため、画像を保存してから投稿する導線にする
-      try{ await navigator.clipboard.writeText(text+" "+url); }catch(e){}
-      alert("Instagramは画像での投稿になります。\nこのあと結果画像を保存するので、Instagramのストーリーズや投稿に貼り付けてね。\n（キャプション用のテキストはコピー済みです）");
-      this.saveCard();
-      return;
-    }
-  }
+const TRIAL_TIPS=[
+  "体入は“お店を見極める場”。ノルマ・罰金・送り・給料日は必ずメモして帰る。",
+  "無理にお酒は飲まない。「弱いので」で断ってOK。飲ませようとする店は要注意。",
+  "実際に接客させてもらい、スタッフの雰囲気や客層が自分に合うかを体で確かめる。",
+  "体入給が出るか・当日払いかを、入店前にはっきり確認しておく。"
+];
+const TAIKEN_AXIS={
+  E:"盛り上げが得意な分、面接では“聞く姿勢”も見せると好印象。しゃべりすぎ注意。",
+  I:"1対1の丁寧さが武器。面接官にも落ち着いて目を見て話すと信頼されやすい。",
+  P:"情に厚いぶん体入で店の雰囲気に流されがち。条件面は感情抜きで冷静に確認を。",
+  C:"条件をシビアに見られる強み。ただし数字の話ばかりだと引かれるので人柄も見せて。",
+  A:"自分から動けるので体入でも積極的に接客を。ただしグイグイ行きすぎない加減も見られている。",
+  R:"受け身が心地よいタイプ。面接では“自分から質問する”を1つ用意すると熱意が伝わる。",
+  K:"計画性が武器。面接でシフトや目標を具体的に語れると即戦力に見える。",
+  F:"自由なノリが魅力。ただし「無理なく続けられるか」を体入でしっかり見極めて。"
 };
-
-/* ---- utils ---- */
-function show(id,on){ document.getElementById(id).classList.toggle("hidden",!on); }
-function scrollTop(){ window.scrollTo({top:0,behavior:"smooth"}); }
-function roundRect(g,x,y,w,h,r){
-  g.beginPath(); g.moveTo(x+r,y);
-  g.arcTo(x+w,y,x+w,y+h,r); g.arcTo(x+w,y+h,x,y+h,r);
-  g.arcTo(x,y+h,x,y,r); g.arcTo(x,y,x+w,y,r); g.closePath();
+function renderTaiken(code){
+  fillList("rinterview",INTERVIEW_TIPS);
+  fillList("rtrial",TRIAL_TIPS);
+  const tips=code.split("").map(l=>TAIKEN_AXIS[l]).filter(Boolean);
+  fillList("rtaikentype",tips);
 }
-function wrapText(g,text,cx,y,maxW,lh){
-  const chars=[...text]; let line="", yy=y;
-  for(const ch of chars){
-    if(g.measureText(line+ch).width>maxW && line){ g.fillText(line,cx,yy); line=ch; yy+=lh; }
-    else line+=ch;
+function showResult(code,scores){
+  const t=TYPES[code];
+  const cta=document.getElementById("sharedcta");
+  if(scores){cta.style.display="none";}
+  else if(window.__browse){
+    cta.style.display="block";
+    cta.innerHTML='図鑑からタイプ解説を見ています。<button onclick="restart()">自分を診断する ▶</button> <button onclick="openGallery()">図鑑にもどる ◀</button>';
+  }else{
+    cta.style.display="block";
+    cta.innerHTML='シェアされた診断結果を見ています。<button onclick="restart()">あなたも診断する ▶</button>';
   }
-  if(line) g.fillText(line,cx,yy);
+  document.getElementById("rtype").textContent=code+" TYPE";
+  document.getElementById("ravatar").innerHTML=avatarSVG(code,190);
+  document.getElementById("rpersona").innerHTML='<span>“'+t.persona+'”タイプ</span>';
+  document.getElementById("rname").textContent=pickName(t);
+  document.getElementById("rcatch").textContent="“"+t.catch+"”";
+  document.getElementById("rdesc").textContent=t.desc;
+  document.getElementById("rtruth").textContent=t.truth;
+  document.getElementById("rmeta").innerHTML=
+    '<div class="box"><small>ポテンシャル</small><span>'+POWER_LABEL[t.power]+'</span></div>'+
+    '<div class="box"><small>営業スタイル</small><span>'+t.style+'</span></div>';
+  renderScores(scores);
+  renderPersonalize(scores);
+  renderBias(scores);
+  fillList("rstrength",t.strength);
+  fillList("rcaution",t.caution);
+  const ex=PERSONA_EXTRA[code]||{};
+  document.getElementById("rlove").textContent=ex.love||"";
+  document.getElementById("rprivate").textContent=ex.private||"";
+  document.getElementById("rmental").textContent=ex.mental||"";
+  fillList("raruaru",ex.aruaru||[]);
+  document.getElementById("rgrow").textContent=t.grow;
+  document.getElementById("rng").textContent=t.ng;
+  renderTaiken(code);
+  const chosen=pickShops(t);
+  window.__shops=chosen;
+  document.getElementById("rshopstitle").textContent=
+    profile.gender==="M"?"向いてる業態（男性向け）":profile.gender==="F"?"向いてる業態（女性向け）":"向いてる業態";
+  const chips=document.getElementById("rshops");chips.innerHTML="";
+  chosen.forEach(s=>{const c=document.createElement("span");c.className="chip";c.textContent=s;chips.appendChild(c);});
+  document.getElementById("ragenote").textContent=AGE_NOTE[profile.age]||"";
+  const m=TYPES[t.match];
+  document.getElementById("rmatch").innerHTML=
+    '<span class="mi">'+m.emoji+'</span><div><b>'+pickName(m)+'</b><p>'+m.catch+'</p></div>';
+  document.getElementById("rmatchwhy").textContent=matchReason(code,t.match);
+  const clashCode=code[0]+(code[1]==="P"?"C":"P")+code[2]+code[3];
+  const cl=TYPES[clashCode];
+  document.getElementById("rclash").innerHTML=
+    '<span class="mi">'+cl.emoji+'</span><div><b>'+pickName(cl)+'</b><p>'+cl.catch+'</p></div>';
+  document.getElementById("rclashwhy").textContent=clashReason(code,clashCode);
+  // CTA導線リンク（CTA_URLを設定すると「相談・お店を探す」ボタンが表示される）
+  const ctaEl=document.getElementById("ctaLink");
+  if(CTA_URL){ctaEl.href=CTA_URL;ctaEl.style.display="flex";}else{ctaEl.style.display="none";}
+  window.__result=t;
+  window.__code=code;
+  // 本人の診断結果（実スコアあり）は復帰用に保存しておく
+  if(scores){window.__myResult={code:code,scores:scores};window.__myGender=profile.gender;}
+  switchScreen("result");
+  window.scrollTo({top:0,behavior:"smooth"});
 }
-function flash(){
-  const b=document.getElementById("qbody");
-  b.animate([{transform:"translateX(0)"},{transform:"translateX(-6px)"},
-    {transform:"translateX(6px)"},{transform:"translateX(0)"}],{duration:260});
-  const h=document.getElementById("hint"); h.textContent="▲ 選択肢を選んでね";
-  h.style.color="#ff4f86";
-  setTimeout(()=>{h.style.color=""},1200);
+// 図鑑から自分の診断結果へもどす
+function backToResult(){
+  if(window.__myResult){window.__browse=false;if(window.__myGender)profile.gender=window.__myGender;showResult(window.__myResult.code,window.__myResult.scores);}
+  else{switchScreen("intro");window.scrollTo({top:0,behavior:"smooth"});}
 }
+// 回答の偏りチェック（同じ選択肢に偏っていないか）
+function renderBias(scores){
+  const el=document.getElementById("rbiasnote");
+  if(!scores||!answers.length){el.style.display="none";return;}
+  const cnt={};answers.forEach(v=>{cnt[v]=(cnt[v]||0)+1;});
+  let max=0;Object.keys(cnt).forEach(k=>{if(cnt[k]>max)max=cnt[k];});
+  const ratio=max/answers.length;
+  const allNeutral=(cnt["0"]||0)===answers.length;
+  if(allNeutral){
+    el.style.display="";el.textContent="※すべて「どちらでもない」で回答されています。もう少し直感で選ぶと、あなたらしいタイプがはっきり出ます。";
+  }else if(ratio>=0.8){
+    el.style.display="";el.textContent="※回答が同じ選択肢に大きく偏っています。もう少し正直に選び直すと、診断の精度がぐっと上がります。";
+  }else{el.style.display="none";}
+}
+function fillList(id,arr){const u=document.getElementById(id);u.innerHTML="";arr.forEach(x=>{const li=document.createElement("li");li.textContent=x;u.appendChild(li);});}
+// お酒の強さ・働き方でおすすめ業態の“並び”を最適化（型に合う候補内での優先度調整）
+function shopScore(name){
+  let sc=0;
+  const alcohol=/キャバ|クラブ|スナック|ラウンジ|パブ/.test(name);
+  const lowAlc=/ガールズバー|コンカフェ|カフェ|ショットバー/.test(name);
+  if(profile.drink==="none"){if(alcohol)sc-=3;if(lowAlc)sc+=3;}
+  else if(profile.drink==="light"){if(alcohol)sc-=1;if(lowAlc)sc+=2;}
+  else if(profile.drink==="strong"){if(alcohol)sc+=1;}
+  const casual=/ガールズバー|コンカフェ|カフェ|ショットバー|カジュアル/.test(name);
+  const heavy=/高級|会員制|クラブ|ラウンジ/.test(name);
+  if(profile.work==="short"){if(casual)sc+=2;if(heavy)sc-=2;}
+  else if(profile.work==="week12"){if(casual)sc+=1;if(heavy)sc-=1;}
+  else if(profile.work==="long"){if(heavy)sc+=2;}
+  return sc;
+}
+function pickShops(t){
+  let base;
+  if(profile.gender==="M")base=t.shopsM.slice();
+  else if(profile.gender==="F")base=t.shopsF.slice();
+  else base=[...new Set([...t.shopsF.slice(0,2),...t.shopsM.slice(0,2)])];
+  // 自己データ（お酒/働き方）があるときだけ並べ替え。シェア閲覧時は元の順のまま
+  if(profile.drink||profile.work){
+    base=base.map((n,i)=>({n,i,sc:shopScore(n)})).sort((a,b)=>b.sc-a.sc||a.i-b.i).map(o=>o.n);
+  }
+  return base;
+}
+function pickName(t){return profile.gender==="M"?t.nameM:t.nameF;}
+function switchScreen(id){document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));document.getElementById(id).classList.add("active");}
+// 16タイプ図鑑
+var galleryGender="F"; // 図鑑の表示性別（F=女性 / M=男性）
+function renderGallery(){
+  const grid=document.getElementById("galleryGrid");
+  grid.innerHTML=codes.map(function(c){
+    var t=TYPES[c];
+    var nm=(galleryGender==="M")?t.nameM:t.nameF;
+    return '<div class="gcard" onclick="openType(\''+c+'\')">'+
+      '<div class="gav">'+avatarSVG(c,96,galleryGender)+'</div>'+
+      '<div class="gcode">'+c+'</div>'+
+      '<div class="gname">'+t.emoji+' '+nm+'</div>'+
+      '<div class="gpersona">'+t.persona+'</div>'+
+    '</div>';
+  }).join("");
+}
+function setGalleryGender(g){
+  galleryGender=(g==="M")?"M":"F";
+  var f=document.getElementById("galFemaleBtn"),m=document.getElementById("galMaleBtn");
+  if(f)f.classList.toggle("on",galleryGender==="F");
+  if(m)m.classList.toggle("on",galleryGender==="M");
+  renderGallery();
+}
+function openGallery(){
+  setGalleryGender(profile.gender==="M"?"M":"F");
+  var gb=document.getElementById("galBackResult");
+  if(gb)gb.style.display=window.__myResult?"block":"none";
+  switchScreen("gallery");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function openType(code){
+  if(!TYPES[code])return;
+  window.__browse=true;
+  profile.gender=galleryGender; // 図鑑で選んだ性別で詳細を表示
+  showResult(code,null);
+}
+function restart(){
+  window.__browse=false;window.__myResult=null;
+  try{history.replaceState(null,"",location.pathname+location.search);}catch(e){location.hash="";}
+  switchScreen("intro");window.scrollTo({top:0,behavior:"smooth"});
+}
+// シェアされたURL（#コード.性別.年齢）から結果を復元
+function restoreFromHash(){
+  const h=decodeURIComponent((location.hash||"").replace(/^#/,""));
+  if(!h)return;
+  const p=h.split(".");
+  const code=p[0];
+  if(!code||!TYPES[code])return;
+  profile.gender=p[1]||"N";
+  profile.age=p[2]||null;
+  window.__browse=false;
+  showResult(code,null);
+}
+window.addEventListener("DOMContentLoaded",restoreFromHash);
+function buildShareText(){
+  const t=window.__result,code=window.__code;
+  const shops=(window.__shops||t.shopsF).join("・");
+  const link=(location.protocol.indexOf("http")===0)?("\n"+location.href):"";
+  return "【水商売適性タイプ診断】\n私は "+code+"｜"+t.emoji+pickName(t)+"！\n＝“"+t.persona+"”タイプ\n“"+t.catch+"”\n向いてる業態: "+shops+"\n#水商売適性診断 #水商売"+link;
+}
+function copyResult(){
+  navigator.clipboard.writeText(buildShareText())
+    .then(()=>toast("結果をコピーしました！")).catch(()=>toast("コピーできませんでした"));
+}
+function shareX(){
+  const url="https://twitter.com/intent/tweet?text="+encodeURIComponent(buildShareText());
+  window.open(url,"_blank","noopener");
+}
+function shareLine(){
+  // LINEのテキスト共有。URLはテキストに内包されるので text だけ渡す
+  const url="https://line.me/R/msg/text/?"+encodeURIComponent(buildShareText());
+  window.open(url,"_blank","noopener");
+}
+function shareIG(){
+  // Instagramは投稿文の事前入力に非対応のため、キャプションをコピーしてから起動する
+  const txt=buildShareText();
+  const openIG=()=>window.open("https://www.instagram.com/","_blank","noopener");
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt)
+      .then(()=>{toast("キャプションをコピー！Instagramに貼り付けてね");openIG();})
+      .catch(openIG);
+  }else{openIG();}
+}
+
+/* ===== 結果を画像化（Instagram用） ===== */
+function drawGlow(ctx,cx,cy,r,color){
+  const rg=ctx.createRadialGradient(cx,cy,0,cx,cy,r);
+  rg.addColorStop(0,color);rg.addColorStop(1,"rgba(0,0,0,0)");
+  ctx.fillStyle=rg;ctx.beginPath();ctx.arc(cx,cy,r,0,7);ctx.fill();
+}
+function wrapText(ctx,text,cx,y,maxW,lh){
+  const chars=[...text];let line="";
+  for(const ch of chars){
+    const test=line+ch;
+    if(ctx.measureText(test).width>maxW&&line!==""){ctx.fillText(line,cx,y);y+=lh;line=ch;}
+    else line=test;
+  }
+  if(line)ctx.fillText(line,cx,y);
+  return y+lh;
+}
+function saveImage(format){
+  const t=window.__result,code=window.__code;
+  const name=pickName(t);
+  const shops=(window.__shops||t.shopsF);
+  const story=(format==="story");
+  const W=1080,H=story?1920:1080;
+  const cv=document.createElement("canvas");cv.width=W;cv.height=H;
+  const x=cv.getContext("2d");
+  const F='"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif';
+  // 背景
+  let g=x.createLinearGradient(0,0,W,H);
+  g.addColorStop(0,"#160a24");g.addColorStop(.5,"#0a0410");g.addColorStop(1,"#1a0b30");
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+  drawGlow(x,W*0.2,H*0.12,640,"rgba(162,75,255,.38)");
+  drawGlow(x,W*0.88,H*0.14,520,"rgba(37,230,255,.22)");
+  drawGlow(x,W*0.5,H*0.92,640,"rgba(255,46,166,.22)");
+  for(let i=0;i<70;i++){x.globalAlpha=Math.random()*0.7+0.2;x.fillStyle="#fff";
+    x.beginPath();x.arc(Math.random()*W,Math.random()*H,Math.random()*2.2,0,7);x.fill();}
+  x.globalAlpha=1;x.textAlign="center";x.textBaseline="top";
+  // 枠線
+  x.strokeStyle="rgba(162,75,255,.5)";x.lineWidth=3;x.strokeRect(34,34,W-68,H-68);
+  let cy=story?260:120;
+  x.fillStyle="#25e6ff";x.font="600 30px "+F;
+  x.fillText("夜 職 適 性 タ イ プ 診 断",W/2,cy);cy+=story?70:56;
+  x.fillStyle="#25e6ff";x.font="700 42px "+F;
+  x.fillText(code+"  TYPE",W/2,cy);cy+=story?120:88;
+  // キャラクターアバター（後段でImage読み込み後に描画するため領域だけ確保）
+  const avSize=story?320:250;const avX=(W-avSize)/2;const avY=cy;
+  cy+=avSize+(story?36:24);
+  // タイプ名（グラデ）
+  const ng=x.createLinearGradient(W*0.15,0,W*0.85,0);
+  ng.addColorStop(0,"#ffd24a");ng.addColorStop(1,"#ff2ea6");
+  x.fillStyle=ng;x.font="800 "+(story?66:58)+"px "+F;
+  cy=wrapText(x,name,W/2,cy,W-170,story?82:74)+(story?16:10);
+  // 共感あだ名
+  x.fillStyle="#ff8ecf";x.font="700 "+(story?38:33)+"px "+F;
+  cy=wrapText(x,"“"+t.persona+"”タイプ",W/2,cy,W-180,story?52:46)+(story?18:12);
+  // キャッチ
+  x.fillStyle="#c9b3e6";x.font="italic "+(story?36:32)+"px "+F;
+  cy=wrapText(x,"“"+t.catch+"”",W/2,cy,W-190,story?52:46)+(story?40:26);
+  // ネオンライン
+  const lg=x.createLinearGradient(W*0.18,0,W*0.82,0);
+  lg.addColorStop(0,"rgba(255,46,166,0)");lg.addColorStop(.5,"#ff2ea6");lg.addColorStop(1,"rgba(37,230,255,0)");
+  x.fillStyle=lg;x.fillRect(W*0.18,cy,W*0.64,4);cy+=story?70:50;
+  // 向いてる業態
+  x.fillStyle="#ffd24a";x.font="700 "+(story?34:30)+"px "+F;
+  const shopLabel=profile.gender==="M"?"向いてる業態（男性向け）":profile.gender==="F"?"向いてる業態（女性向け）":"向いてる業態";
+  x.fillText(shopLabel,W/2,cy);cy+=story?58:48;
+  x.fillStyle="#f4eaff";x.font="600 "+(story?40:34)+"px "+F;
+  cy=wrapText(x,shops.join("  ・  "),W/2,cy,W-150,story?56:48);
+  // フッター
+  x.fillStyle="rgba(183,159,214,.85)";x.font="500 "+(story?30:26)+"px "+F;
+  x.fillText("#水商売適性診断",W/2,H-(story?110:80));
+  // 保存確定処理（アバター描画後に呼ぶ）
+  const fname="水商売適性診断_"+code+"_"+(story?"story":"square")+".png";
+  // canvasを同期でFile化（iOS等で共有ジェスチャを維持するためtoDataURL経由）
+  const cvToFile=function(){
+    const d=cv.toDataURL("image/png");const b=atob(d.split(",")[1]);
+    const u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
+    return new File([u],fname,{type:"image/png"});
+  };
+  // PC等はファイルとしてダウンロード
+  const doDownload=function(){
+    const a=document.createElement("a");
+    a.href=cv.toDataURL("image/png");
+    a.download=fname;
+    document.body.appendChild(a);a.click();a.remove();
+    toast(story?"ストーリー画像を保存しました！":"正方形画像を保存しました！");
+  };
+  // スマホ等では共有シートを開き、そこから端末の「写真」に保存してもらう
+  const finalize=function(){
+    try{
+      const file=cvToFile();
+      if(navigator.canShare&&navigator.canShare({files:[file]})){
+        navigator.share({files:[file],title:"水商売適性タイプ診断",text:"私は"+code+"タイプでした！ #水商売適性診断"})
+          .then(function(){toast("共有メニューの「画像を保存」で写真に保存できます📸");})
+          .catch(function(err){if(!err||err.name!=="AbortError")doDownload();});
+        return;
+      }
+    }catch(e){}
+    doDownload();
+  };
+  // 角丸クリップでアバターを描画するヘルパー
+  const drawAvatarRounded=function(img){
+    const r=avSize*0.16;
+    x.save();
+    x.beginPath();
+    x.moveTo(avX+r,avY);
+    x.arcTo(avX+avSize,avY,avX+avSize,avY+avSize,r);
+    x.arcTo(avX+avSize,avY+avSize,avX,avY+avSize,r);
+    x.arcTo(avX,avY+avSize,avX,avY,r);
+    x.arcTo(avX,avY,avX+avSize,avY,r);
+    x.closePath();x.clip();
+    x.drawImage(img,avX,avY,avSize,avSize);
+    x.restore();
+  };
+  const drawEmoji=function(){
+    x.textAlign="center";x.textBaseline="top";
+    x.font=(story?"200px":"156px")+' "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",serif';
+    x.fillText(t.emoji,W/2,avY+avSize*0.12);finalize();
+  };
+  // キャラクター画像を確保した領域に描画してから保存
+  try{
+    // 画面に表示中のキャラ画像はロード済み。同期描画して共有ジェスチャを維持する（スマホの写真保存対策）
+    const domImg=document.querySelector('#ravatar img');
+    if(domImg&&domImg.complete&&domImg.naturalWidth>0){
+      drawAvatarRounded(domImg);finalize();
+    }else if(imgFor(code)){
+      // 差し替え済みのAI/実写イラスト（WebP）を性別に応じて読み込んで描画
+      const img=new Image();
+      img.onload=function(){drawAvatarRounded(img);finalize();};
+      img.onerror=drawEmoji;
+      img.src=imgFor(code);
+    }else{
+      const svg=avatarSVG(code,avSize).replace(/^<img[\s\S]*$/,"");
+      if(svg.indexOf("<svg")===0){
+        const img=new Image();
+        img.onload=function(){x.drawImage(img,avX,avY,avSize,avSize);finalize();};
+        img.onerror=drawEmoji;
+        img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);
+      }else{finalize();}
+    }
+  }catch(e){finalize();}
+}
+/* ===== シェア用OGP画像を日本語で生成（1200×630）。ブラウザのフォントで描画 ===== */
+function makeOgImage(){
+  const W=1200,H=630;
+  const cv=document.createElement("canvas");cv.width=W;cv.height=H;
+  const x=cv.getContext("2d");
+  const F='"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif';
+  // 背景グラデ
+  let g=x.createLinearGradient(0,0,W,H);
+  g.addColorStop(0,"#160a24");g.addColorStop(.5,"#0a0410");g.addColorStop(1,"#1a0b30");
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+  drawGlow(x,W*0.15,H*0.2,360,"rgba(255,46,166,.5)");
+  drawGlow(x,W*0.87,H*0.22,340,"rgba(162,75,255,.5)");
+  drawGlow(x,W*0.82,H*0.88,360,"rgba(37,230,255,.4)");
+  drawGlow(x,W*0.18,H*0.9,300,"rgba(255,210,74,.3)");
+  for(let i=0;i<50;i++){x.globalAlpha=Math.random()*0.6+0.2;x.fillStyle="#fff";
+    x.beginPath();x.arc(Math.random()*W,Math.random()*H,Math.random()*2,0,7);x.fill();}
+  x.globalAlpha=1;x.textAlign="center";x.textBaseline="middle";
+  // 枠
+  x.strokeStyle="rgba(255,46,166,.6)";x.lineWidth=3;x.strokeRect(26,26,W-52,H-52);
+  // タイトル（グラデ）
+  const tg=x.createLinearGradient(W*0.2,0,W*0.8,0);
+  tg.addColorStop(0,"#ffd24a");tg.addColorStop(.5,"#ff2ea6");tg.addColorStop(1,"#a24bff");
+  x.fillStyle=tg;x.font="800 108px "+F;
+  x.fillText("水商売適性タイプ診断",W/2,H*0.32);
+  // サブ
+  x.fillStyle="#25e6ff";x.font="600 40px "+F;
+  x.fillText("あなたの“光り方”が分かる16タイプ",W/2,H*0.52);
+  // タグ
+  x.fillStyle="#ffd24a";x.font="700 34px "+F;
+  x.fillText("★ 全24問 ・ 無料 ・ 登録不要 ★",W/2,H*0.66);
+  // ネオンライン
+  const lg=x.createLinearGradient(W*0.2,0,W*0.8,0);
+  lg.addColorStop(0,"rgba(255,46,166,0)");lg.addColorStop(.5,"#ff2ea6");lg.addColorStop(1,"rgba(37,230,255,0)");
+  x.fillStyle=lg;x.fillRect(W*0.2,H*0.76,W*0.6,4);
+  x.fillStyle="#c9b3e6";x.font="italic 30px "+F;
+  x.fillText("あなたは、どのタイプ？",W/2,H*0.84);
+  // ダウンロード
+  const a=document.createElement("a");
+  a.href=cv.toDataURL("image/png");
+  a.download="og-image.png";
+  document.body.appendChild(a);a.click();a.remove();
+  toast("OGP画像(og-image.png)を保存しました！");
+}
+function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),1800);}
 </script>
 </body>
 </html>
